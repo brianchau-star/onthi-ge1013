@@ -25,12 +25,14 @@
   const fmtClock = t => new Date(t).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
 
   /* ---------------- session / deadline ---------------- */
-  function ensureDeadline() { return st.session.deadline && st.session.deadline > now() - 12 * H; }
-  function setDeadline(ms) {
-    st.session.deadline = ms; st.session.startedAt = st.session.startedAt || now(); st.session.length = Math.max(30 * MIN, ms - now());
-    save();
-  }
-  const deadline = () => st.session.deadline || (now() + 6 * H);
+  // Fixed exam schedule (local time): study from 16:00 on 15/12, exam at 07:00 on 16/12/2026.
+  const EXAM_AT = new Date(2026, 11, 16, 7, 0, 0).getTime();
+  const STUDY_FROM = new Date(2026, 11, 15, 16, 0, 0).getTime();
+  const SESSION_LEN = EXAM_AT - STUDY_FROM;
+  const deadline = () => now() < EXAM_AT ? EXAM_AT : now() + 6 * H;   // after the exam: rolling 6h window
+  function ensureDeadline() { return true; }
+  if (!st.session.startedAt || st.session.startedAt < STUDY_FROM - 12 * H) st.session.startedAt = Math.max(now(), 0);
+  st.session.deadline = deadline(); st.session.length = SESSION_LEN;
 
   /* ---------------- core actions ---------------- */
   function itemOf(id) { return model.byId.get(id); }
@@ -39,7 +41,7 @@
     destroyViz();
     if (st.session.filterFn === 'examWrong' && !(st.session.examWrong || []).length) { st.session.filterFn = null; st.session.notice = 'Đã ôn xong các câu sai của bài thi thử ✓'; }
     const pick = SCH.pickNext(model, { items: st.items, recent: st.session.recent, pickHistory: st.session.pickHistory }, now(), deadline(), schedSettings(),
-      { sessionLength: st.session.length || 6 * H, filter: filter || st.session.filterFn && FILTERS[st.session.filterFn] });
+      { sessionLength: SESSION_LEN, filter: filter || st.session.filterFn && FILTERS[st.session.filterFn] });
     if (!pick) { st.session.current = { phase: 'empty' }; save(); render(); return; }
     if (pick.reason === 'early' && pick.waitMs > 0 && !st.session.allowEarly && st.session.filterFn !== 'examWrong') {
       st.session.current = { phase: 'idle', nextAt: now() + pick.waitMs, candidate: pick.id }; save(); render(); return;
@@ -86,7 +88,6 @@
     cur.phase = 'feedback'; cur.picked = picked; cur.ok = ok; cur.confident = r.confident; cur.skipped = r.skipped; cur.lat = lat;
     armedUnsure = false;
     save(); render();
-    if (ok && r.confident && st.settings.autoAdvance && !hasTrapInfo(q, item)) autoTimer = setTimeout(() => nextCard(), 900);
   }
   function revealOptions() { const cur = st.session.current; cur.stemOnly = false; cur.shownAt = now(); save(); render(); }
 
@@ -167,20 +168,7 @@
       <nav>${[['cram', 'Học'], ['dash', 'Tổng quan'], ['exam', 'Thi thử'], ['traps', 'Bẫy'], ['set', '⚙ Cài đặt']].map(([k, t]) => `<button class="${mode === k ? 'on' : ''}" data-mode="${k}">${t}</button>`).join('')}<a href="legacy.html">Thư viện</a></nav>`;
   }
 
-  function renderSetup() {
-    const def = new Date(now() + 6 * H);
-    const v = `${String(def.getHours()).padStart(2, '0')}:${String(def.getMinutes()).padStart(2, '0')}`;
-    return `<div class="card setup"><h2>Bạn còn bao lâu tới giờ thi?</h2>
-      <p class="hint">Lịch ôn sẽ tự co giãn theo thời gian còn lại. Có thể đổi sau trong ⚙.</p>
-      <div class="row">${[2, 4, 6, 8].map(h => `<button class="btn ${h === 6 ? 'pri' : ''}" data-hours="${h}">${h} giờ</button>`).join('')}</div>
-      <div class="row"><label>Hoặc giờ thi cụ thể: <input type="time" id="examTime" value="${v}"></label><button class="btn" data-act="setTime">Đặt</button></div>
-      ${st.migratedFrom ? `<p class="hint">Đã chuyển tiến độ cũ từ phiên bản trước (${Object.keys(st.q).length} câu đã làm) — các câu đó cần ôn lại cách quãng mới được tính là "thuộc".</p>` : ''}
-      <div class="how"><b>Cách học:</b> chọn đáp án = <b>chắc chắn</b>. Giữ <kbd>Shift</kbd> khi chọn (hoặc bật nút "Chưa chắc") = <b>chưa chắc</b>. <kbd>0</kbd> = không biết.
-      Hệ thống tự xếp câu mới & câu đến hạn; chỉ tính <b>đã thuộc</b> khi bạn trả lời đúng & chắc chắn ở lần ôn <i>cách quãng</i>.</div></div>`;
-  }
-
   function renderCram() {
-    if (!ensureDeadline()) return renderSetup();
     const cur = st.session.current;
     if (!cur || !cur.phase) { setTimeout(() => nextCard(), 0); return '<div class="card">Đang chuẩn bị…</div>'; }
     if (cur.phase === 'empty') return `<div class="card empty"><h2>🎉 Không còn gì để học trong phạm vi này</h2><button class="btn pri" data-act="exam">Làm bài thi thử</button></div>`;
@@ -228,7 +216,8 @@
         ${detailsBlock(q, item)}
         <div class="actions nextbar"><button class="btn pri" data-act="next" autofocus>Tiếp <kbd>Enter</kbd></button><span class="hint">${cur.lat ? (cur.lat / 1000).toFixed(1) + 's' : ''}</span></div>`;
     }
-    return `${banner}<div class="card ${fbk ? 'done' : ''}"><div class="meta">${badge}${topic}${(q.diffAnswer || []).length && !fbk ? '<span class="tag warn">Đọc kỹ câu chữ</span>' : ''}</div>
+    const intro = st.log.length < 3 && !fbk ? `<div class="banner info">Chọn đáp án = <b>chắc chắn</b> · <kbd>Shift</kbd>+chọn hoặc 🤔 = <b>chưa chắc</b> · <kbd>0</kbd> = không biết · <kbd>Enter</kbd> = câu tiếp (luôn tự bấm, không tự chuyển)${st.migratedFrom ? ` · đã chuyển ${Object.keys(st.q).length} câu từ app cũ` : ''}</div>` : '';
+    return `${banner}${intro}<div class="card ${fbk ? 'done' : ''}"><div class="meta">${badge}${topic}${(q.diffAnswer || []).length && !fbk ? '<span class="tag warn">Đọc kỹ câu chữ</span>' : ''}</div>
       <p class="stem">${esc(q.stem)}</p>${opts}${controls}${fb}</div>`;
   }
 
@@ -355,12 +344,10 @@
   /* ---------------- settings ---------------- */
   function renderSet() {
     const I = Object.assign({}, SCH.DEFAULTS, st.settings.intervals || {});
-    const dl = new Date(deadline());
-    const tv = `${String(dl.getHours()).padStart(2, '0')}:${String(dl.getMinutes()).padStart(2, '0')}`;
     const cb = (k, t) => `<label class="chk"><input type="checkbox" data-setting="${k}" ${st.settings[k] ? 'checked' : ''}> ${t}</label>`;
     return `<div class="card"><h2>Cài đặt</h2>
-      <div class="row"><label>Giờ thi: <input type="time" id="examTime" value="${tv}"></label><button class="btn" data-act="setTime">Đặt</button>${[1, 2, 4, 6].map(h => `<button class="btn sm" data-hours="${h}">còn ${h}h</button>`).join('')}</div>
-      ${cb('shuffle', 'Xáo thứ tự đáp án (không xáo câu có "Both B and C", "All of the above"…)')}${cb('autoAdvance', 'Tự qua câu khi đúng & chắc chắn')}${cb('stemFirst', 'Đọc đề trước, tự nhớ rồi mới hiện lựa chọn')}${cb('showViz', 'Hiện hình minh hoạ theo ngữ cảnh')}
+      <p>Giờ thi: <b>7:00 sáng 16/12</b> · bắt đầu học 16:00 hôm nay. Lịch ôn tự gói gọn trước giờ thi.</p>
+      ${cb('shuffle', 'Xáo thứ tự đáp án (không xáo câu có "Both B and C", "All of the above"…)')}${cb('stemFirst', 'Đọc đề trước, tự nhớ rồi mới hiện lựa chọn')}${cb('showViz', 'Hiện hình minh hoạ theo ngữ cảnh')}
       <h3>Khoảng ôn (heuristic, chỉnh được)</h3><div class="row">
       ${[['iWrong', 'Sai'], ['iUnsure', 'Đúng–chưa chắc'], ['iConfident', 'Đúng–chắc']].map(([k, t]) => `<label>${t}: <input type="number" min="1" max="240" data-interval="${k}" value="${Math.round(I[k] / MIN)}" style="width:4em"> phút</label>`).join('')}</div>
       <h3>Dữ liệu</h3><div class="row"><button class="btn" data-act="export">Xuất tiến độ</button><label class="btn">Nhập tiến độ<input type="file" id="importFile" accept=".json" hidden></label><button class="btn" data-act="reset">Xoá tiến độ</button></div>
@@ -380,10 +367,9 @@
   }
 
   document.addEventListener('click', e => {
-    const t = e.target.closest('button, [data-mode], [data-hours], [data-exam], [data-go]');
+    const t = e.target.closest('button, [data-mode], [data-exam], [data-go]');
     if (!t) return;
     if (t.dataset.mode) { mode = t.dataset.mode; render(); return; }
-    if (t.dataset.hours) { setDeadline(now() + (+t.dataset.hours) * H); mode = 'cram'; render(); return; }
     if (t.dataset.opt !== undefined) { answer(+t.dataset.opt, !(e.shiftKey || armedUnsure), false); return; }
     if (t.dataset.exam) { st.session.exam = buildExam(+t.dataset.exam); save(); render(); return; }
     if (t.dataset.go !== undefined) { st.session.exam.i = +t.dataset.go; st.session.exam.shownAt = now(); save(); render(); return; }
@@ -397,7 +383,6 @@
     else if (a === 'early') { st.session.allowEarly = true; nextCard(); st.session.allowEarly = false; }
     else if (a === 'exam') { mode = 'exam'; render(); }
     else if (a === 'showviz') { const h = $('#vizHost'); if (h) mountViz(h, t.dataset.viz, 'study'); t.remove(); }
-    else if (a === 'setTime') { const v = $('#examTime').value; if (v) { const [hh, mm] = v.split(':').map(Number); const d = new Date(); d.setHours(hh, mm, 0, 0); if (d.getTime() < now()) d.setDate(d.getDate() + 1); setDeadline(d.getTime()); mode = 'cram'; render(); } }
     else if (a === 'eprev') { const E = st.session.exam; E.i = Math.max(0, E.i - 1); render(); }
     else if (a === 'enext') { const E = st.session.exam; E.i = Math.min(E.qs.length - 1, E.i + 1); E.shownAt = now(); render(); }
     else if (a === 'esubmit') submitExam();

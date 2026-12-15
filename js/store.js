@@ -8,7 +8,7 @@
   function blank(now) {
     return {
       v: VERSION, createdAt: now,
-      settings: { shuffle: true, autoAdvance: true, stemFirst: false, showViz: true },
+      settings: { shuffle: true, stemFirst: false, showViz: true },
       session: { deadline: 0, startedAt: 0, length: 0, current: null, recent: [], pickHistory: [] },
       items: {},   // itemId -> item state (scheduler)
       q: {},       // qid -> question stats
