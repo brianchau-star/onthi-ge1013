@@ -164,7 +164,7 @@
     const mas = model.items.filter(it => st.items[it.id] && st.items[it.id].state === 'MASTERED').length;
     $('#top').innerHTML = `<div class="brand">GE1013 <span>Cram</span></div>
       <div class="clock ${rem < H ? 'low' : ''}" title="Thời gian còn lại tới hạn">⏳ ${fmtDur(rem)}</div>
-      <div class="mini"><span title="Đã gặp / tổng đơn vị kiến thức">👁 ${enc}/${model.items.length}</span><span title="Đã thuộc (đã kiểm chứng bằng lần ôn cách quãng)">✅ ${mas}</span><span title="Đến hạn ôn">🔁 ${due}</span></div>
+      <div class="mini"><span title="Ý (concept) đã gặp / tổng — mỗi ý gom các câu cùng kiến thức">💡 ${enc}/${model.items.length} ý</span><span title="Câu hỏi đã làm / tổng số câu">📝 ${Object.keys(st.q).filter(id => model.qById.has(id)).length}/${DATA.length} câu</span><span title="Đã thuộc (đã kiểm chứng bằng lần ôn cách quãng)">✅ ${mas}</span><span title="Đến hạn ôn">🔁 ${due}</span></div>
       <nav>${[['cram', 'Học'], ['dash', 'Tổng quan'], ['exam', 'Thi thử'], ['traps', 'Bẫy'], ['set', '⚙ Cài đặt']].map(([k, t]) => `<button class="${mode === k ? 'on' : ''}" data-mode="${k}">${t}</button>`).join('')}<a href="legacy.html">Thư viện</a></nav>`;
   }
 
