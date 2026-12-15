@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn thi trắc nghiệm</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#6b7280; --line:#e3e6eb;
+  --acc:#2f5bea; --acc-soft:#e8eefe; --ok:#15803d; --ok-soft:#dcfce7; --bad:#b91c1c; --bad-soft:#fee2e2;
+  --warn:#a16207; --warn-soft:#fef3c7; --r:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#11141a; --card:#1a1f28; --ink:#e7eaf0; --mute:#9aa3b2; --line:#2a313d;
+    --acc:#7b9bff; --acc-soft:#22305a; --ok:#4ade80; --ok-soft:#173a26; --bad:#f87171; --bad-soft:#421d1d;
+    --warn:#facc15; --warn-soft:#3b3214; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:900px;margin:0 auto;padding:14px 16px 40px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+h1{font-size:17px;margin:0;white-space:nowrap}
+h1 small{font-weight:400;color:var(--mute);font-size:13px;margin-left:6px}
+.tabs{display:flex;gap:3px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;margin-left:auto}
+.tabs button{border:0;background:none;padding:5px 12px;border-radius:7px;font-size:14px}
+.tabs button.on{background:var(--acc);color:#fff}
+details.set{position:relative}
+details.set summary{list-style:none;border:1px solid var(--line);background:var(--card);border-radius:9px;padding:5px 10px;cursor:pointer;font-size:14px;user-select:none}
+details.set summary::-webkit-details-marker{display:none}
+details.set[open] summary{border-color:var(--acc)}
+.pop{position:absolute;right:0;top:calc(100% + 6px);z-index:20;width:290px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.15);display:flex;flex-direction:column;gap:8px;font-size:14px}
+.pop label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.pop hr{border:0;border-top:1px solid var(--line);margin:2px 0;width:100%}
+.pop .row{display:flex;gap:6px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 10px;cursor:pointer;text-align:left}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums;line-height:1.2}
+.stat span{font-size:12px;color:var(--mute)}
+.stat.on{outline:2px solid var(--acc);outline-offset:-1px}
+.stat.m b{color:var(--ok)} .stat.h b{color:var(--bad)}
+.barw{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:12px;color:var(--mute)}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:2px 10px;font-size:13px;white-space:nowrap}
+.chip em{font-style:normal;color:var(--mute);font-size:12px;margin-left:3px}
+.chip.on{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.chip.on em{color:var(--acc)}
+.sep{width:1px;height:18px;background:var(--line);margin:0 2px}
+.sp{flex:1}
+.toggle{font-size:13px;color:var(--mute);display:flex;gap:5px;align-items:center;user-select:none;cursor:pointer}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--mute);margin-bottom:10px}
+.tag{border-radius:6px;padding:1px 7px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.tag.bad{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.tag.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.tag.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.tag.acc{background:var(--acc-soft);color:var(--acc);border-color:transparent}
+.stem{font-size:21px;font-weight:600;line-height:1.45;margin:0 0 16px}
+.stem img,.opt img{max-width:100%;border-radius:6px;display:block;margin:8px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:11px 14px;font-size:17px;transition:border-color .1s,background .1s}
+.opt:hover{border-color:var(--acc)}
+.opt .k{flex:none;width:26px;height:26px;border-radius:7px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--mute)}
+.opt.picked{border-color:var(--acc);background:var(--acc-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .k{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .k{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt.dim{opacity:.45}
+.done .opt{cursor:default}
+.done .opt:hover{border-color:var(--line)}
+.done .opt.right:hover{border-color:var(--ok)} .done .opt.wrong:hover{border-color:var(--bad)}
+.fb{margin-top:12px;padding:9px 12px;border-radius:10px;font-size:14px}
+.fb.ok{background:var(--ok-soft);color:var(--ok)}
+.fb.bad{background:var(--bad-soft);color:var(--bad)}
+.fb.warn{background:var(--warn-soft);color:var(--warn)}
+.bigans{margin-top:12px;border:2px solid var(--ok);background:var(--ok-soft);border-radius:12px;padding:12px 16px}
+.bigans .l{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--ok);font-weight:700}
+.bigans .v{font-size:22px;font-weight:700;line-height:1.35}
+.bigans.ai{border-color:var(--warn);background:var(--warn-soft)} .bigans.ai .l{color:var(--warn)}
+.note{margin-top:10px;padding:9px 12px;border-radius:10px;background:var(--bg);border-left:3px solid var(--acc);font-size:14.5px}
+.ref{border:0;background:var(--acc-soft);color:var(--acc);border-radius:5px;padding:0 5px;font-size:12px;font-family:ui-monospace,monospace}
+.sim{margin-top:12px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.simh{font-size:12px;font-weight:700;color:var(--mute);padding:6px 12px;background:var(--bg);text-transform:uppercase;letter-spacing:.03em}
+.si{padding:8px 12px;border-top:1px solid var(--line);font-size:14px}
+.si .ss{color:var(--ink)}
+.si .sa{color:var(--ok);font-weight:600}
+.si.diff{background:var(--bad-soft)}
+.si.diff .sa{color:var(--bad)}
+.wl{font-weight:800;color:var(--bad);font-size:13px}
+details.var{margin-top:10px;font-size:14px;border:1px dashed var(--line);border-radius:10px;padding:6px 12px}
+details.var summary{cursor:pointer;color:var(--acc);font-weight:600}
+details.var .vi{padding:5px 0;border-top:1px solid var(--line)}
+details.var .vi:first-of-type{border-top:0}
+.list details.var{font-size:13px;margin-top:6px;padding:4px 10px}
+mark.d{background:#fde047;color:#000;border-radius:3px;padding:0 1px}
+.actions{display:flex;gap:8px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:9px;padding:7px 15px;font-size:14px}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.sm{padding:4px 10px;font-size:13px}
+.hint{font-size:12px;color:var(--mute)}
+kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--bg);color:var(--mute)}
+.btn.pri kbd{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.session{font-size:13px;color:var(--mute);margin-bottom:8px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.grid{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px;max-height:150px;overflow:auto}
+.grid button{width:34px;height:28px;border:1px solid var(--line);background:var(--card);border-radius:6px;font-size:12px}
+.grid button.a{background:var(--acc-soft);border-color:var(--acc)}
+.grid button.cur{outline:2px solid var(--acc)}
+.grid button.r{background:var(--ok-soft);border-color:var(--ok)}
+.grid button.w{background:var(--bad-soft);border-color:var(--bad)}
+.list .item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin-bottom:8px}
+.list .item.inclu{border-left:4px solid var(--acc)}
+.list .grp{font-size:12px;color:var(--acc);font-weight:700;margin:14px 0 4px}
+.list .q{font-weight:600}
+.list .ans{color:var(--ok);font-weight:700;margin-top:3px}
+.list .ans.ai{color:var(--warn)}
+.list .ans::before{content:"→ "}
+.list .others{font-size:13px;color:var(--mute);margin-top:2px}
+.list .others span{margin-right:12px;display:inline-block}
+.list .note,.list .sim,.list details.var{clear:both}
+.list .note{font-size:13.5px;margin-top:6px;padding:6px 10px}
+.list .sim{margin-top:6px} .list .si{font-size:13px;padding:5px 10px}
+.list .edit .opt{font-size:14px;padding:6px 10px}
+.more{display:block;margin:10px auto}
+mark{background:var(--warn-soft);color:inherit;border-radius:3px}
+input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:8px 12px;font:inherit}
+.empty{text-align:center;padding:36px 20px;color:var(--mute)}
+.big{font-size:40px;font-weight:700;color:var(--ink)}
+#refpop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));z-index:30;background:var(--card);border:1px solid var(--acc);border-radius:12px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;display:none}
+#refpop.on{display:block}
+@media (max-width:640px){
+  .wrap{padding:10px 10px 40px}
+  .tabs{margin-left:0;order:3;width:100%} .tabs button{flex:1;padding:6px 4px}
+  h1{flex:1;white-space:normal} h1 small{display:block;margin:0;font-size:12px}
+  .stats{gap:5px} .stat{padding:5px 6px} .stat b{font-size:17px} .stat span{font-size:10.5px}
+  .stem{font-size:18px} .opt{font-size:16px;padding:10px 11px} .card{padding:14px}
+  .bigans .v{font-size:19px}
+  .hide-m{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Ôn thi trắc nghiệm<small id="dcount"></small></h1>
+    <div class="tabs" id="tabs">
+      <button data-m="practice">Luyện</button>
+      <button data-m="browse">Lướt</button>
+      <button data-m="exam">Thi thử</button>
+      <button data-m="list">Danh sách</button>
+    </div>
+    <details class="set" id="set"><summary>⚙</summary>
+      <div class="pop">
+        <label><input type="checkbox" data-opt="dedupe"><b>Gộp câu trùng</b>&nbsp;<span class="hint">(cùng nghĩa + cùng đáp án)</span></label>
+        <label><input type="checkbox" data-opt="shuffle">Xáo thứ tự đáp án</label>
+        <label><input type="checkbox" data-opt="auto">Tự qua câu khi trả lời đúng</label>
+        <label><input type="checkbox" data-opt="group">Gom các câu gần giống cạnh nhau (Lướt, Danh sách)</label>
+        <hr>
+        <div class="row"><button class="btn sm" id="exp">⬇ Xuất tiến độ</button><button class="btn sm" id="impb">⬆ Nhập tiến độ</button>
+          <input type="file" id="imp" accept=".json,application/json" hidden></div>
+        <div class="row"><button class="btn sm" id="reset">Xoá tiến độ</button></div>
+        <hr>
+        <div class="hint">Phím tắt: <kbd>1</kbd>–<kbd>5</kbd>/<kbd>A</kbd>–<kbd>E</kbd> chọn · <kbd>Enter</kbd>/<kbd>Space</kbd> tiếp · <kbd>F</kbd> đánh dấu · <kbd>←</kbd><kbd>→</kbd> Lướt · <kbd>K</kbd> đã thuộc (Lướt)</div>
+        <div class="hint">Dữ liệu cập nhật liên tục — tải lại trang để thấy câu mới. Tiến độ lưu trong trình duyệt.</div>
+      </div>
+    </details>
+  </header>
+  <div class="stats" id="stats"></div>
+  <div class="barw" id="barw"></div>
+  <div class="filters" id="filters"></div>
+  <main id="main"></main>
+</div>
+<div id="refpop"></div>
+<script src="data.js"></script>
+<script>
+'use strict';
+const DATA = (window.QUIZ_DATA || []).filter(q => q && q.id && Array.isArray(q.options));
+DATA.forEach(q => { q.sources = q.sources || []; q.similar = q.similar || []; q.diffAnswer = q.diffAnswer || []; q.stemImgs = q.stemImgs || []; q.options.forEach(o => o.imgs = o.imgs || []); });
+const BYID = new Map(DATA.map(q => [q.id, q]));
+/* duplicate clusters (q.group = representative id) */
+const GROUP = new Map();
+DATA.forEach(q => { const g = BYID.has(q.group) ? q.group : q.id; q.group = g; if (!GROUP.has(g)) GROUP.set(g, []); GROUP.get(g).push(q); });
+GROUP.forEach((mem, g) => { const r = BYID.get(g); mem.sort((a, b) => (a === r ? -1 : b === r ? 1 : 0)); r.allSources = [...new Set(mem.flatMap(m => m.sources || []))]; });
+const membersOf = q => GROUP.get(q.group) || [q];
+const REPS = DATA.filter(q => q.id === q.group);
+const KEY = 'onthi_v1';
+const MASTER = 2; // đúng liên tiếp N lần = đã thuộc
+const DEF = {p:{}, ov:{}, mode:'practice', src:[], status:'notmastered', auto:true, shuffle:true, group:true, dedupe:true, onlyAns:false, hideAns:false};
+let S;
+try { S = Object.assign({}, DEF, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = Object.assign({}, DEF); }
+if (!S.p || typeof S.p !== 'object') S.p = {};
+if (!S.ov || typeof S.ov !== 'object') S.ov = {};
+if (!Array.isArray(S.src)) S.src = [];
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const shuffleArr = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const LETTERS = 'ABCDEFGH';
+const norm = t => String(t).toLowerCase().replace(/\s+/g, ' ').trim();
+const sameSet = (a, b) => { const A = new Set(a.map(norm)), B = new Set(b.map(norm)); return A.size === B.size && [...A].every(x => B.has(x)); };
+
+/* ---------- similar / clusters ---------- */
+const SIM = new Map(DATA.map(q => [q.id, new Set()]));
+DATA.forEach(q => [...q.similar, ...q.diffAnswer].forEach(s => { if (BYID.has(s) && s !== q.id) { SIM.get(q.id).add(s); SIM.get(s).add(q.id); } }));
+const DIFF = new Map(DATA.map(q => [q.id, new Set()]));
+DATA.forEach(q => q.diffAnswer.forEach(s => { if (BYID.has(s)) { DIFF.get(q.id).add(s); DIFF.get(s).add(q.id); } }));
+const ROOT = new Map(DATA.map(q => [q.id, q.id]));
+const find = x => { while (ROOT.get(x) !== x) { ROOT.set(x, ROOT.get(ROOT.get(x))); x = ROOT.get(x); } return x; };
+SIM.forEach((set, a) => set.forEach(b => { const ra = find(a), rb = find(b); if (ra !== rb) ROOT.set(ra, rb); }));
+DATA.forEach(q => { const ra = find(q.id), rb = find(q.group); if (ra !== rb) ROOT.set(ra, rb); });
+// related questions of the whole duplicate cluster (other clusters only); in dedupe mode plain-similar ones collapse to their representative
+function simsOf(q) {
+  const mem = membersOf(q), out = new Map();
+  mem.forEach(m => SIM.get(m.id).forEach(id => {
+    const s = BYID.get(id); if (s.group === q.group) return;
+    const isDiff = mem.some(x => DIFF.get(x.id).has(id));
+    const key = (S.dedupe && !isDiff) ? s.group : id;
+    if (!out.has(key)) out.set(key, BYID.get(key));
+  }));
+  return [...out.values()];
+}
+const lmsDiff = (q, s) => membersOf(q).some(x => DIFF.get(x.id).has(s.id));
+const groupOrder = list => { // keep first-appearance order, pull cluster mates together
+  const by = new Map();
+  list.forEach(q => { const r = find(q.id); if (!by.has(r)) by.set(r, []); by.get(r).push(q); });
+  return [...by.values()].flat();
+};
+
+/* ---------- answers ---------- */
+const prog = id => S.p[id] || (S.p[id] = {r:0, w:0, s:0});
+const correctOf = q => (S.ov[q.id] && S.ov[q.id].length) ? S.ov[q.id] : (q.correct && q.correct.length) ? q.correct : (q.ai || []);
+const level = q => (S.ov[q.id] && S.ov[q.id].length) ? 'ov' : (q.correct && q.correct.length) ? ((q.deduced && !q.byScore) ? 'ded' : 'lms') : (q.ai && q.ai.length) ? 'ai' : 'none';
+const known = q => level(q) !== 'none';
+const BADGE = {
+  lms: '<span class="tag ok">✓ LMS xác nhận</span>',
+  ded: '<span class="tag ok">✓ Suy ra (loại trừ)</span>',
+  ai: '<span class="tag warn">AI – chưa xác minh</span>',
+  none: '<span class="tag bad">Chưa rõ</span>',
+  ov: '<span class="tag acc">✎ Bạn tự đặt</span>',
+};
+const badge = q => BADGE[level(q)] + (q.byScore && level(q) === 'lms' ? '<span class="tag ok hide-m">điểm 50/50</span>' : '');
+// different answer = LMS-flagged near-identical pair, or same option set with a different key (covers AI answers / overrides)
+const diffAns = (q, s) => { if (lmsDiff(q, s)) return true; const a = correctOf(q), b = correctOf(s); return a.length > 0 && b.length > 0 && !sameSet(a, b) && sameOpts(q, s); };
+const sameOpts = (q, s) => sameSet(q.options.map(o => o.text), s.options.map(o => o.text));
+const hasTrap = q => simsOf(q).some(s => diffAns(q, s));
+
+/* ---------- progress status ---------- */
+const isMastered = q => ((S.p[q.id] && S.p[q.id].s) || 0) >= MASTER;
+const attempted = q => { const p = S.p[q.id]; return !!p && (p.r + p.w) > 0; };
+const isNew = q => !attempted(q);
+const isLearning = q => attempted(q) && !isMastered(q);
+const isHard = q => { const p = S.p[q.id]; return !!p && p.w >= 1 && !isMastered(q); };
+const STATUS = {
+  all:        ['Tổng câu', q => true],
+  mastered:   ['Đã thuộc', isMastered],
+  learning:   ['Đang học', isLearning],
+  new:        ['Chưa học', isNew],
+  hard:       ['Hay sai', isHard],
+  notmastered:['Chưa thuộc', q => !isMastered(q)],
+  flag:       ['★ Đánh dấu', q => !!(S.p[q.id] && S.p[q.id].flag)],
+  trap:       ['⚠ Bẫy na ná', hasTrap],
+  ai:         ['AI chưa xác minh', q => level(q) === 'ai'],
+  unknown:    ['Chưa rõ đáp án', q => level(q) === 'none'],
+};
+if (!STATUS[S.status]) S.status = 'notmastered';
+const SOURCES = [...new Set(DATA.flatMap(q => q.sources))].sort();
+const base = () => S.dedupe ? REPS : DATA;
+const srcsOf = q => S.dedupe ? (q.allSources || q.sources) : q.sources;
+S.src = S.src.filter(s => SOURCES.includes(s));
+const srcPool = () => S.src.length ? base().filter(q => srcsOf(q).some(s => S.src.includes(s))) : base();
+const filtered = () => srcPool().filter(STATUS[S.status][1]);
+const answerable = () => filtered().filter(known);
+// options that point at other options by position -> never shuffle
+const POS_RE = /\b(all|none) of (the )?(above|these|them)\b|\btất cả (các )?(đáp án|câu|ý) trên\b|\bkhông (có )?(đáp án|câu|ý) nào\b|\bcả [A-E] (và|lẫn) [A-E]\b|\bcả (hai|ba) (đáp án|câu|ý)/i;
+const POS_RE_CS = /^(both |either |neither )?[A-E](,? ?(and|or|nor|và|hoặc|&|,) ?[A-E])+\b|\b(Both|Either|Neither|both|either|neither) [A-E] (and|or|nor) [A-E]\b|\b[A-E] (and|và|&) [A-E]\b/;
+const noShuffle = q => q.options.some(o => POS_RE.test(o.text) || POS_RE_CS.test(o.text));
+const optOrder = q => (S.shuffle && !noShuffle(q)) ? shuffleArr(q.options.map((_, i) => i)) : q.options.map((_, i) => i);
+const imgs = a => (a || []).map(s => `<img src="${esc(s)}" alt="" loading="lazy">`).join('');
+
+function record(q, right) { // credit the whole duplicate cluster when "Gộp câu trùng" is on
+  const now = Date.now();
+  (S.dedupe ? membersOf(q) : [q]).forEach(m => {
+    const p = prog(m.id);
+    if (right) { p.r++; p.s++; } else { p.w++; p.s = 0; }
+    p.t = now;
+  });
+  save();
+}
+
+/* ---------- shared html pieces ---------- */
+function noteHtml(q) {
+  if (!q.note) return '';
+  const body = esc(q.note).replace(/\b([0-9a-f]{12})\b/g, (m, id) => BYID.has(id) ? `<button class="ref" data-ref="${id}">#${id.slice(0, 6)}</button>` : m);
+  return `<div class="note">💡 ${body}</div>`;
+}
+// highlight words of b that are not in a (LCS word diff)
+function diffStem(a, b) {
+  const ta = a.split(/\s+/).filter(Boolean), tb = b.split(/\s+/).filter(Boolean);
+  const n = ta.length, m = tb.length;
+  if (!n || !m || n * m > 60000) return esc(b);
+  const A = ta.map(x => x.toLowerCase()), Bt = tb.map(x => x.toLowerCase());
+  const dp = Array.from({length: n + 1}, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = A[i] === Bt[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while (j < m) {
+    if (i < n && A[i] === Bt[j]) { out.push(esc(tb[j])); i++; j++; }
+    else if (i < n && dp[i + 1][j] >= dp[i][j + 1]) i++;
+    else { out.push(`<mark class="d">${esc(tb[j])}</mark>`); j++; }
+  }
+  return out.join(' ');
+}
+function simHtml(q, onlyDiff) {
+  let sims = simsOf(q).map(s => ({s, diff: diffAns(q, s)}));
+  if (onlyDiff) sims = sims.filter(x => x.diff);
+  if (!sims.length) return '';
+  sims.sort((x, y) => y.diff - x.diff);
+  const rows = sims.map(({s, diff}) => {
+    const c = correctOf(s), lv = level(s);
+    return `<div class="si ${diff ? 'diff' : ''}">${diff ? `<div class="wl">⚠ Câu gần giống – đáp án KHÁC${sameOpts(q, s) ? ' (cùng các lựa chọn — đọc kỹ đề!)' : ''}</div>` : ''}
+      <div class="ss">${diffStem(q.stem, s.stem)}</div>
+      <div class="sa">→ ${c.length ? esc(c.join(' | ')) : '<span style="color:var(--warn)">chưa rõ</span>'} ${lv === 'ai' ? '<span class="tag warn">AI</span>' : lv === 'ded' ? '<span class="tag ok">suy ra</span>' : ''}</div></div>`;
+  }).join('');
+  const nd = sims.filter(x => x.diff).length;
+  return `<div class="sim"><div class="simh">${onlyDiff ? 'Cẩn thận — câu na ná nhưng đáp án khác' : `Câu gần giống (${sims.length}) — nhớ theo cụm${nd ? ` · ${nd} câu đáp án khác` : ''}`}</div>${rows}</div>`;
+}
+function optsHtml(q, order, cls) {
+  return `<div class="opts">${order.map((oi, k) => {
+    const o = q.options[oi];
+    return `<button class="opt ${cls(o, oi) || ''}" data-oi="${oi}"><span class="k">${LETTERS[k]}</span><span>${esc(o.text)}${imgs(o.imgs)}</span></button>`;
+  }).join('')}</div>`;
+}
+function metaHtml(q, extra = '', showTrap = true) {
+  const p = S.p[q.id] || {r:0, w:0, s:0};
+  return `<div class="meta">${extra}${badge(q)}${S.dedupe && membersOf(q).length > 1 ? `<span class="tag acc">×${membersOf(q).length} biến thể</span>` : ''}${srcsOf(q).map(s => `<span class="tag hide-m">${esc(s.replace('Mock Test', 'Mock'))}</span>`).join('')}
+    ${q.type === 'multi' ? '<span class="tag warn">Chọn nhiều đáp án</span>' : ''}
+    ${q.conflict ? '<span class="tag bad">Đáp án xung đột</span>' : ''}
+    ${showTrap && hasTrap(q) ? '<span class="tag bad">⚠ Có câu na ná đáp án khác — đọc kỹ</span>' : ''}
+    ${p.w ? `<span class="tag bad">Sai ${p.w}</span>` : ''}${p.r ? `<span class="tag ok">Đúng ${p.r}</span>` : ''}
+    ${isMastered(q) ? '<span class="tag ok">Đã thuộc</span>' : ''}${p.flag ? '<span class="tag warn">★</span>' : ''}</div>`;
+}
+function variantsHtml(q) {
+  const mem = membersOf(q);
+  if (!S.dedupe || mem.length < 2) return '';
+  const others = mem.filter(m => m !== q);
+  return `<details class="var"><summary>×${mem.length} biến thể <span class="hint">— cùng đáp án, xem các cách hỏi khác</span></summary>${others.map(m => `<div class="vi">${diffStem(q.stem, m.stem)}<span class="hint"> · ${esc(m.sources.map(s => s.replace('Mock Test', 'M')).join(' '))}</span></div>`).join('')}</details>`;
+}
+function bigAns(q, label = 'Đáp án đúng') {
+  const c = correctOf(q), ai = level(q) === 'ai';
+  if (!c.length) return '<div class="fb warn">Chưa rõ đáp án — có thể đặt ở tab Danh sách.</div>';
+  return `<div class="bigans ${ai ? 'ai' : ''}"><div class="l">${label}${ai ? ' · AI dự đoán, chưa xác minh' : ''}</div><div class="v">${esc(c.join(' | '))}</div></div>`;
+}
+
+/* ---------- header ---------- */
+function renderTop() {
+  const pool = srcPool();
+  const cnt = k => pool.filter(STATUS[k][1]).length;
+  const m = cnt('mastered'), l = cnt('learning'), n = cnt('new'), h = cnt('hard');
+  const cells = [['all', pool.length, 'Tổng'], ['mastered', m, 'Đã thuộc', 'm'], ['learning', l, 'Đang học'], ['new', n, 'Chưa học'], ['hard', h, 'Hay sai', 'h']];
+  $('#stats').innerHTML = cells.map(([k, v, t, c]) => `<button class="stat ${c || ''} ${S.status === k ? 'on' : ''}" data-st="${k}"><b>${v}</b><span>${t}</span></button>`).join('');
+  const pc = x => pool.length ? (x / pool.length * 100).toFixed(2) + '%' : '0';
+  $('#barw').innerHTML = `<div class="bar"><i style="width:${pc(m)};background:var(--ok)"></i><i style="width:${pc(l)};background:var(--acc)"></i></div><span>${pool.length ? Math.round(m / pool.length * 100) : 0}% đã thuộc</span>`;
+  $('#tabs').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.m === S.mode));
+  const srcChips = `<button class="chip ${!S.src.length ? 'on' : ''}" data-src="*">Tất cả đề</button>` + SOURCES.map(s => `<button class="chip ${S.src.includes(s) ? 'on' : ''}" data-src="${esc(s)}">${esc(s.replace('Mock Test', 'Mock'))}<em>${base().filter(q => srcsOf(q).includes(s)).length}</em></button>`).join('');
+  const stChips = ['notmastered', 'flag', 'trap', 'ai', 'unknown'].map(k => `<button class="chip ${S.status === k ? 'on' : ''}" data-st="${k}">${STATUS[k][0]}<em>${cnt(k)}</em></button>`).join('');
+  $('#filters').innerHTML = `${srcChips}<span class="sep"></span>${stChips}`;
+  $('#dcount').textContent = S.dedupe ? `${DATA.length} câu (${REPS.length} sau gộp trùng)` : `${DATA.length} câu`;
+  document.querySelectorAll('[data-opt]').forEach(i => i.checked = !!S[i.dataset.opt]);
+}
+
+/* ---------- PRACTICE ---------- */
+let P = null;
+function newPractice(list, review) {
+  const hard = shuffleArr(list.filter(isHard)), rest = shuffleArr(list.filter(q => !isHard(q)));
+  P = {queue: [...hard, ...rest], cur: null, order: [], picked: new Set(), done: false, ok: false, right: 0, wrong: 0, review: !!review, timer: 0};
+  nextPractice();
+}
+function buildPractice() {
+  const pool = answerable();
+  const todo = pool.filter(q => !isMastered(q));
+  newPractice(todo.length ? todo : pool, !todo.length && pool.length);
+}
+function nextPractice() {
+  clearTimeout(P.timer);
+  P.cur = P.queue.shift() || null;
+  if (P.cur) { P.order = optOrder(P.cur); P.picked = new Set(); P.done = false; P.ok = false; }
+  render(); window.scrollTo(0, 0);
+}
+function checkPractice() {
+  const q = P.cur, corr = correctOf(q);
+  P.done = true;
+  const picked = [...P.picked].map(i => q.options[i].text);
+  const right = sameSet(picked, corr);
+  P.ok = right;
+  record(q, right);
+  right ? P.right++ : P.wrong++;
+  const pos = n => Math.min(n, P.queue.length);
+  if (!right) P.queue.splice(pos(3), 0, q);
+  else if (!isMastered(q)) P.queue.splice(pos(7 + (Math.random() * 5 | 0)), 0, q);
+  render();
+  if (right && S.auto) P.timer = setTimeout(nextPractice, (q.note || hasTrap(q)) ? 1800 : 600);
+}
+function pickPractice(oi) {
+  if (P.done) return;
+  if (P.cur.type === 'multi') { P.picked.has(oi) ? P.picked.delete(oi) : P.picked.add(oi); render(); }
+  else { P.picked = new Set([oi]); checkPractice(); }
+}
+function renderPractice() {
+  if (!P) buildPractice();
+  const q = P.cur;
+  const sess = `<div class="session"><span>Còn trong lượt: <b>${P.queue.length + (q ? 1 : 0)}</b></span><span style="color:var(--ok)">Đúng ${P.right}</span><span style="color:var(--bad)">Sai ${P.wrong}</span>${P.review ? '<span>(ôn lại câu đã thuộc)</span>' : ''}</div>`;
+  if (!q) {
+    const nf = filtered().length, na = answerable().length;
+    return `${sess}<div class="card empty"><div class="big">🎉</div><p>Xong lượt này${!nf ? ' — không có câu nào trong bộ lọc hiện tại' : !na ? ' — các câu trong bộ lọc này chưa có đáp án (xem Danh sách)' : ''}.</p><button class="btn pri" id="again">Làm lượt mới</button></div>`;
+  }
+  const corr = correctOf(q);
+  const cls = (o, oi) => {
+    if (!P.done) return P.picked.has(oi) ? 'picked' : '';
+    if (corr.includes(o.text)) return 'right';
+    if (P.picked.has(oi)) return 'wrong';
+    return 'dim';
+  };
+  let fb = '';
+  if (P.done) {
+    if (P.ok) {
+      fb = `<div class="fb ok">Đúng ✓ ${isMastered(q) ? '— đã thuộc câu này' : `— đúng thêm ${MASTER - prog(q.id).s} lần nữa là thuộc`}${level(q) === 'ai' ? ' · <b style="color:var(--warn)">đáp án theo AI, chưa xác minh</b>' : ''}</div>`;
+      fb += noteHtml(q) + simHtml(q, true);
+    } else {
+      fb = `<div class="fb bad">Sai — câu này sẽ quay lại sau vài câu.</div>${bigAns(q)}${noteHtml(q)}${simHtml(q, false)}`;
+    }
+    if (q.feedback) fb += `<div class="note">${esc(q.feedback)}</div>`;
+  }
+  const actions = !P.done
+    ? (q.type === 'multi' ? `<button class="btn pri" id="check">Kiểm tra <kbd>Enter</kbd></button>` : '')
+    : `<button class="btn pri" id="next">Câu tiếp <kbd>Enter</kbd></button>`;
+  return `${sess}<div class="card ${P.done ? 'done' : ''}">${metaHtml(q)}<p class="stem">${esc(q.stem)}${imgs(q.stemImgs)}</p>
+    ${optsHtml(q, P.order, cls)}${P.done ? variantsHtml(q) : ''}${fb}
+    <div class="actions">${actions}<button class="btn sm" id="flag">${S.p[q.id]?.flag ? '★ Bỏ đánh dấu' : '☆ Đánh dấu'} <kbd>F</kbd></button><span class="sp"></span>
+    <span class="hint hide-m"><kbd>1</kbd>–<kbd>${q.options.length}</kbd> / <kbd>A</kbd>–<kbd>${LETTERS[q.options.length - 1]}</kbd> chọn</span></div></div>`;
+}
+
+/* ---------- BROWSE (lướt có đáp án) ---------- */
+let B = null;
+function renderBrowse() {
+  if (!B) { const f = filtered(); B = {list: S.group ? groupOrder(f) : f, i: 0, shown: false}; }
+  if (B.i >= B.list.length) B.i = Math.max(0, B.list.length - 1);
+  const q = B.list[B.i];
+  const bar = `<div class="session"><span>Câu <b>${B.list.length ? B.i + 1 : 0}</b> / ${B.list.length}</span><span class="sp"></span>
+    <label class="toggle"><input type="checkbox" id="tOnly" ${S.onlyAns ? 'checked' : ''}>Chỉ câu hỏi + đáp án đúng</label>
+    <label class="toggle"><input type="checkbox" id="tHide" ${S.hideAns ? 'checked' : ''}>Che đáp án</label></div>`;
+  if (!q) return `${bar}<div class="card empty">Không có câu nào trong bộ lọc này.</div>`;
+  const corr = correctOf(q), reveal = !S.hideAns || B.shown;
+  let body;
+  if (S.onlyAns) body = reveal ? bigAns(q, 'Đáp án') : '';
+  else body = optsHtml(q, q.options.map((_, i) => i), o => reveal ? (corr.includes(o.text) ? 'right' : 'dim') : '');
+  const extra = reveal ? noteHtml(q) + simHtml(q, false) : '';
+  return `${bar}<div class="card done">${metaHtml(q, '', reveal)}<p class="stem">${esc(q.stem)}${imgs(q.stemImgs)}</p>${body}${reveal ? variantsHtml(q) : ''}${extra}
+    ${reveal && !corr.length && !S.onlyAns ? '<div class="fb warn">Chưa rõ đáp án — sửa ở tab Danh sách.</div>' : ''}
+    <div class="actions"><button class="btn" id="bprev">←</button>
+    ${!reveal ? '<button class="btn pri" id="bshow">Lật đáp án <kbd>Space</kbd></button>' : ''}
+    <button class="btn pri" id="bnext">Tiếp → </button><button class="btn sm" id="flag">${S.p[q.id]?.flag ? '★' : '☆'} <kbd>F</kbd></button>
+    <button class="btn sm" id="bknow" title="Đánh dấu đã thuộc">${isMastered(q) ? '✓ Đã thuộc' : 'Thuộc rồi'} <kbd>K</kbd></button>
+    <span class="sp"></span><span class="hint hide-m"><kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd></span></div></div>`;
+}
+function browseMove(d) { B.i = Math.max(0, Math.min(B.list.length - 1, B.i + d)); B.shown = false; render(); }
+function browseKnow() {
+  const q = B.list[B.i]; if (!q) return;
+  const p = prog(q.id);
+  if (isMastered(q)) p.s = 0; else { p.s = MASTER; p.r = Math.max(p.r, 1); p.t = Date.now(); }
+  save(); render();
+}
+
+/* ---------- EXAM ---------- */
+let E = null;
+function startExam(n) {
+  const pool = shuffleArr(answerable()).slice(0, n);
+  E = {qs: pool.map(q => ({q, order: optOrder(q)})), ans: {}, i: 0, sub: false};
+  render();
+}
+function examRight(k) {
+  const {q} = E.qs[k], corr = correctOf(q), a = E.ans[k] || [];
+  if (!corr.length) return null;
+  return sameSet(a.map(i => q.options[i].text), corr);
+}
+function renderExam() {
+  if (!E) {
+    const n = answerable().length;
+    if (!n) return `<div class="card empty">Không có câu (đã có đáp án) trong bộ lọc hiện tại.</div>`;
+    return `<div class="card empty"><p>Thi thử: lấy ngẫu nhiên từ bộ lọc hiện tại (${n} câu có đáp án). Không báo đúng/sai cho tới khi nộp bài.</p>
+      <div class="actions" style="justify-content:center">${[20, 40, 50, 100].filter(x => x < n).map(x => `<button class="btn" data-exam="${x}">${x} câu</button>`).join('')}
+      <button class="btn pri" data-exam="${n}">Tất cả ${n} câu</button></div></div>`;
+  }
+  const grid = `<div class="grid">${E.qs.map((_, k) => {
+    const c = E.sub ? (examRight(k) === true ? 'r' : examRight(k) === false ? 'w' : '') : (E.ans[k]?.length ? 'a' : '');
+    return `<button class="${c} ${k === E.i ? 'cur' : ''}" data-go="${k}">${k + 1}</button>`;
+  }).join('')}</div>`;
+  let head = '';
+  if (E.sub) {
+    const r = E.qs.filter((_, k) => examRight(k)).length;
+    head = `<div class="card" style="margin-bottom:12px;text-align:center"><div class="big">${r}/${E.qs.length}</div><p class="hint">${(r / E.qs.length * 10).toFixed(2)} điểm</p>
+      <div class="actions" style="justify-content:center"><button class="btn pri" id="redoWrong">Luyện lại các câu sai</button><button class="btn" id="newExam">Đề mới</button></div></div>`;
+  }
+  const {q, order} = E.qs[E.i], a = E.ans[E.i] || [], corr = correctOf(q);
+  const cls = (o, oi) => !E.sub ? (a.includes(oi) ? 'picked' : '') : corr.includes(o.text) ? 'right' : a.includes(oi) ? 'wrong' : 'dim';
+  const answered = Object.values(E.ans).filter(x => x.length).length;
+  const review = E.sub ? noteHtml(q) + simHtml(q, examRight(E.i) !== false) : '';
+  return `${head}${grid}<div class="card ${E.sub ? 'done' : ''}">${metaHtml(q, `<span class="tag">Câu ${E.i + 1}/${E.qs.length}</span>`, E.sub)}
+    <p class="stem">${esc(q.stem)}${imgs(q.stemImgs)}</p>${optsHtml(q, order, cls)}${E.sub ? variantsHtml(q) : ''}${review}
+    <div class="actions"><button class="btn" id="eprev">← Trước</button><button class="btn" id="enext">Tiếp → <kbd>Enter</kbd></button><span class="sp"></span>
+    ${!E.sub ? `<span class="hint">Đã làm ${answered}/${E.qs.length}</span><button class="btn pri" id="submit">Nộp bài</button>` : ''}</div></div>`;
+}
+
+/* ---------- LIST (render incrementally) ---------- */
+const L = {q: '', edit: null, items: [], shown: 0, obs: null, t: 0};
+const CHUNK = 60;
+function listItems() {
+  const term = norm(L.q);
+  let list = filtered();
+  if (term) list = list.filter(q => (S.dedupe ? membersOf(q) : [q]).some(m => m.id.startsWith(term) || norm(m.stem + ' ' + m.options.map(o => o.text).join(' ') + ' ' + (m.note || '')).includes(term)));
+  return S.group ? groupOrder(list) : list;
+}
+function hl(s) {
+  const e = esc(s), term = L.q.trim();
+  if (!term) return e;
+  const t = esc(term).toLowerCase(), i = e.toLowerCase().indexOf(t);
+  return i < 0 ? e : e.slice(0, i) + '<mark>' + e.slice(i, i + t.length) + '</mark>' + e.slice(i + t.length);
+}
+function itemHtml(q, inclu) {
+  const corr = correctOf(q), p = S.p[q.id] || {}, lv = level(q);
+  if (L.edit === q.id) {
+    return `<div class="item edit" data-id="${q.id}"><div class="q">${esc(q.stem)}</div><p class="hint">Bấm vào đáp án đúng để lưu (câu nhiều đáp án: bấm từng cái):</p>
+      ${optsHtml(q, q.options.map((_, i) => i), o => corr.includes(o.text) ? 'right' : '')}
+      <div class="actions"><button class="btn sm pri" data-endedit>Xong</button><button class="btn sm" data-resetov="${q.id}">Về đáp án gốc</button></div></div>`;
+  }
+  const elim = q.eliminated || [];
+  return `<div class="item ${inclu ? 'inclu' : ''}" data-id="${q.id}"><div class="meta" style="margin-bottom:4px">${badge(q)}${q.conflict ? '<span class="tag bad">xung đột</span>' : ''}${p.w ? `<span class="tag bad">sai ${p.w}</span>` : ''}${isMastered(q) ? '<span class="tag ok">thuộc</span>' : ''}${p.flag ? '<span class="tag warn">★</span>' : ''}<span class="sp"></span><span class="hint hide-m">${esc(srcsOf(q).map(s => s.replace('Mock Test', 'M')).join(' '))}</span></div>
+    <div class="q">${hl(q.stem)}</div>${imgs(q.stemImgs)}
+    ${corr.length ? `<div class="ans ${lv === 'ai' ? 'ai' : ''}">${hl(corr.join(' | '))}</div>` : '<div class="ans" style="color:var(--warn)">Chưa rõ đáp án</div>'}
+    <div class="others">${q.options.filter(o => !corr.includes(o.text)).map(o => `<span>${elim.includes(o.text) ? '✗' : '·'} ${hl(o.text)}</span>`).join('')}
+    <button class="btn sm" data-edit="${q.id}" style="float:right">Sửa đáp án</button></div>${variantsHtml(q)}${noteHtml(q)}${simHtml(q, false)}</div>`;
+}
+function renderList() {
+  return `<div class="filters"><input type="search" id="search" placeholder="Tìm trong câu hỏi / đáp án / ghi chú…" value="${esc(L.q)}"><span class="hint" id="lcount"></span></div>
+    <div class="list" id="listBody"></div>`;
+}
+function fillList() {
+  L.items = listItems(); L.shown = 0;
+  const body = $('#listBody'); if (!body) return;
+  body.innerHTML = L.items.length ? '' : '<div class="empty">Không có câu nào.</div>';
+  $('#lcount').textContent = L.items.length + ' câu';
+  moreList();
+}
+function moreList() {
+  const body = $('#listBody'); if (!body) return;
+  body.querySelector('.more')?.remove();
+  const from = L.shown, to = Math.min(L.items.length, from + (from ? CHUNK * 2 : CHUNK));
+  let html = '';
+  for (let k = from; k < to; k++) {
+    const q = L.items[k], inclu = S.group && SIM.get(q.id).size > 0;
+    if (S.group && inclu && (k === 0 || find(L.items[k - 1].id) !== find(q.id))) {
+      let n = 1; while (k + n < L.items.length && find(L.items[k + n].id) === find(q.id)) n++;
+      if (n > 1) html += `<div class="grp">Cụm ${n} câu gần giống</div>`;
+    }
+    html += itemHtml(q, inclu);
+  }
+  L.shown = to;
+  if (to < L.items.length) html += `<button class="btn more" data-more>Hiện thêm (còn ${L.items.length - to})</button>`;
+  body.insertAdjacentHTML('beforeend', html);
+  const m = body.querySelector('.more');
+  if (m && 'IntersectionObserver' in window) {
+    L.obs?.disconnect();
+    L.obs = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { L.obs.disconnect(); moreList(); } }, {rootMargin: '600px'});
+    L.obs.observe(m);
+  }
+}
+function refreshItem(id) {
+  const el = document.querySelector(`.item[data-id="${id}"]`), q = BYID.get(id);
+  if (el && q) el.outerHTML = itemHtml(q, el.classList.contains('inclu'));
+}
+
+/* ---------- main ---------- */
+function resetModes() { P = null; B = null; E = null; }
+function render() {
+  renderTop();
+  const main = $('#main');
+  if (!DATA.length) { main.innerHTML = `<div class="card empty">Chưa có dữ liệu. Chạy <code>python3 merge.py</code> để tạo <code>data.js</code>.</div>`; return; }
+  L.obs?.disconnect();
+  main.innerHTML = ({practice: renderPractice, browse: renderBrowse, exam: renderExam, list: renderList})[S.mode]();
+  if (S.mode === 'list') fillList();
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-ref]');
+  const pop = $('#refpop');
+  if (r) {
+    const q = BYID.get(r.dataset.ref);
+    pop.innerHTML = `<div class="meta">${badge(q)}<span class="sp"></span><button class="btn sm" data-closepop>✕</button></div><div style="font-weight:600">${esc(q.stem)}</div><div style="color:var(--ok);font-weight:700">→ ${esc(correctOf(q).join(' | ') || 'chưa rõ')}</div>${noteHtml(q).replace(/<button class="ref"[^>]*>(#\w+)<\/button>/g, '$1')}`;
+    pop.classList.add('on'); return;
+  }
+  if (pop.classList.contains('on') && (!e.target.closest('#refpop') || e.target.closest('[data-closepop]'))) pop.classList.remove('on');
+  if (!e.target.closest('#set')) $('#set').open = false;
+  const t = e.target.closest('[data-src],[data-st],[data-m]');
+  if (!t) return;
+  if (t.dataset.m) { if (S.mode === t.dataset.m && S.mode !== 'exam') return; S.mode = t.dataset.m; if (S.mode !== 'exam') { P = null; B = null; } }
+  else if (t.dataset.src) { const s = t.dataset.src; S.src = s === '*' ? [] : S.src.includes(s) ? S.src.filter(x => x !== s) : [...S.src, s]; resetModes(); }
+  else { S.status = t.dataset.st; resetModes(); }
+  save(); render();
+});
+document.addEventListener('change', e => {
+  const o = e.target.dataset?.opt;
+  if (o) { S[o] = e.target.checked; save(); if (o === 'group' || o === 'dedupe') { resetModes(); render(); } return; }
+  if (e.target.id === 'tHide') { S.hideAns = e.target.checked; B.shown = false; save(); render(); }
+  if (e.target.id === 'tOnly') { S.onlyAns = e.target.checked; save(); render(); }
+  if (e.target.id === 'imp') importFile(e.target.files[0]);
+});
+
+$('#exp').onclick = () => {
+  const blob = new Blob([JSON.stringify({app: 'onthi', v: 1, at: new Date().toISOString(), p: S.p, ov: S.ov}, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = `onthi-tien-do-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.json`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+};
+$('#impb').onclick = () => $('#imp').click();
+function importFile(f) {
+  if (!f) return;
+  const rd = new FileReader();
+  rd.onload = () => {
+    try {
+      const d = JSON.parse(rd.result);
+      if (!d || typeof d.p !== 'object') throw new Error('sai định dạng');
+      let n = 0;
+      Object.entries(d.p).forEach(([id, v]) => {
+        if (!v || typeof v !== 'object') return;
+        const cur = S.p[id];
+        // giữ bản mới hơn (theo thời gian lần làm cuối), cộng dồn cờ đánh dấu
+        if (!cur || (v.t || 0) >= (cur.t || 0)) { S.p[id] = Object.assign({r:0, w:0, s:0}, v, {flag: !!(v.flag || cur?.flag)}); n++; }
+      });
+      Object.assign(S.ov, d.ov || {});
+      save(); resetModes(); render();
+      $('#imp').value = '';
+      alert(`Đã nhập tiến độ: ${n} câu được cập nhật.`);
+    } catch (err) { alert('Không đọc được file: ' + err.message); }
+  };
+  rd.readAsText(f);
+}
+$('#reset').onclick = () => {
+  if (!confirm('Xoá toàn bộ tiến độ (đúng/sai, đánh dấu, đáp án tự đặt)? Nên Xuất tiến độ trước.')) return;
+  S.p = {}; S.ov = {}; save(); resetModes(); render();
+};
+
+$('#main').addEventListener('click', e => {
+  const t = e.target;
+  const opt = t.closest('.opt');
+  if (S.mode === 'practice' && P) {
+    if (opt) return pickPractice(+opt.dataset.oi);
+    if (t.closest('#check')) return P.picked.size && checkPractice();
+    if (t.closest('#next')) return nextPractice();
+    if (t.closest('#again')) return buildPractice();
+  }
+  if (t.closest('#flag')) {
+    const q = S.mode === 'practice' ? P?.cur : B?.list[B.i]; if (!q) return;
+    const p = prog(q.id); p.flag = !p.flag; save();
+    if (S.mode === 'practice') clearTimeout(P.timer);
+    render(); return;
+  }
+  if (S.mode === 'browse' && B) {
+    if (t.closest('#bprev')) return browseMove(-1);
+    if (t.closest('#bnext')) return browseMove(1);
+    if (t.closest('#bshow')) { B.shown = true; render(); return; }
+    if (t.closest('#bknow')) return browseKnow();
+  }
+  if (S.mode === 'exam') {
+    const ex = t.closest('[data-exam]'); if (ex) return startExam(+ex.dataset.exam);
+    if (!E) return;
+    const go = t.closest('[data-go]'); if (go) { E.i = +go.dataset.go; render(); return; }
+    if (opt && !E.sub) {
+      const oi = +opt.dataset.oi, q = E.qs[E.i].q, a = E.ans[E.i] || [];
+      E.ans[E.i] = q.type === 'multi' ? (a.includes(oi) ? a.filter(x => x !== oi) : [...a, oi]) : [oi];
+      render(); return;
+    }
+    if (t.closest('#eprev')) { E.i = Math.max(0, E.i - 1); render(); return; }
+    if (t.closest('#enext')) { E.i = Math.min(E.qs.length - 1, E.i + 1); render(); return; }
+    if (t.closest('#submit')) {
+      const left = E.qs.length - Object.values(E.ans).filter(x => x.length).length;
+      if (left && !confirm(`Còn ${left} câu chưa làm. Nộp bài?`)) return;
+      E.sub = true; E.qs.forEach((x, k) => { const r = examRight(k); if (r !== null) record(x.q, r); }); E.i = 0; render(); return;
+    }
+    if (t.closest('#newExam')) { E = null; render(); return; }
+    if (t.closest('#redoWrong')) {
+      const wrong = E.qs.filter((_, k) => examRight(k) === false).map(x => x.q);
+      S.mode = 'practice'; save(); newPractice(wrong); return;
+    }
+  }
+  if (S.mode === 'list') {
+    if (t.closest('[data-more]')) return moreList();
+    const ed = t.closest('[data-edit]');
+    if (ed) { const prev = L.edit; L.edit = ed.dataset.edit; if (prev) refreshItem(prev); refreshItem(L.edit); return; }
+    if (t.closest('[data-endedit]')) { const id = L.edit; L.edit = null; refreshItem(id); renderTop(); return; }
+    const rs = t.closest('[data-resetov]'); if (rs) { const q0 = BYID.get(rs.dataset.resetov); (S.dedupe ? membersOf(q0) : [q0]).forEach(m => delete S.ov[m.id]); save(); refreshItem(rs.dataset.resetov); return; }
+    if (opt && L.edit) {
+      const q = BYID.get(L.edit), txt = q.options[+opt.dataset.oi].text;
+      let cur = correctOf(q).slice();
+      cur = q.type === 'multi' ? (cur.includes(txt) ? cur.filter(x => x !== txt) : [...cur, txt]) : [txt];
+      (S.dedupe ? membersOf(q) : [q]).forEach(m => S.ov[m.id] = cur); save(); refreshItem(q.id); return;
+    }
+  }
+});
+$('#main').addEventListener('input', e => {
+  if (e.target.id === 'search') { L.q = e.target.value; clearTimeout(L.t); L.t = setTimeout(fillList, 120); }
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { $('#refpop').classList.remove('on'); $('#set').open = false; return; }
+  if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  let idx = '12345678'.indexOf(k); if (idx < 0) idx = 'abcde'.indexOf(k);
+  if (k.length !== 1) idx = -1;
+  if (S.mode === 'practice' && P?.cur) {
+    if (idx >= 0 && idx < P.order.length && !P.done) { e.preventDefault(); return pickPractice(P.order[idx]); }
+    if (k === 'enter' || k === ' ') { e.preventDefault(); if (P.done) nextPractice(); else if (P.picked.size) checkPractice(); return; }
+    if (k === 'f') { e.preventDefault(); $('#flag')?.click(); }
+    return;
+  }
+  if (S.mode === 'browse' && B) {
+    if (k === 'arrowright' || k === 'enter') { e.preventDefault(); browseMove(1); }
+    else if (k === 'arrowleft') { e.preventDefault(); browseMove(-1); }
+    else if (k === ' ') { e.preventDefault(); if (S.hideAns && !B.shown) { B.shown = true; render(); } else browseMove(1); }
+    else if (k === 'f') $('#flag')?.click();
+    else if (k === 'k') browseKnow();
+    return;
+  }
+  if (S.mode === 'exam' && E) {
+    if (k === 'arrowright' || k === 'enter') { e.preventDefault(); E.i = Math.min(E.qs.length - 1, E.i + 1); render(); }
+    else if (k === 'arrowleft') { e.preventDefault(); E.i = Math.max(0, E.i - 1); render(); }
+    else if (idx >= 0 && !E.sub && idx < E.qs[E.i].order.length) { e.preventDefault(); $('#main').querySelectorAll('.opt')[idx].click(); }
+  }
+});
+render();
+</script>
+</body>
+</html>
