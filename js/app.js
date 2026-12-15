@@ -22,12 +22,14 @@
   const TOPIC_VI = { geophysics: 'Địa vật lý & kiến tạo', mineralogy: 'Khoáng vật & đá', surface: 'Quá trình bề mặt & lịch sử', atmosphere: 'Khí quyển & môi trường', other: 'Khác / môn học' };
   const STATE_VI = { NEW: 'Mới', WRONG: 'Sai', UNSURE: 'Chưa chắc', FAMILIAR: 'Quen', MASTERED: 'Đã thuộc (kiểm chứng)' };
   const fmtDur = ms => { if (ms <= 0) return '0:00'; const h = Math.floor(ms / H), m = Math.floor(ms % H / MIN); return h ? `${h}h${String(m).padStart(2, '0')}` : `${m} phút`; };
-  const fmtClock = t => new Date(t).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+  const TZ = 'Asia/Ho_Chi_Minh';
+  const fmtClock = t => new Date(t).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit', timeZone: TZ });
 
   /* ---------------- session / deadline ---------------- */
   // Fixed exam schedule (local time): study from 16:00 on 15/12, exam at 07:00 on 16/12/2026.
-  const EXAM_AT = new Date(2026, 11, 16, 7, 0, 0).getTime();
-  const STUDY_FROM = new Date(2026, 11, 15, 16, 0, 0).getTime();
+  // Vietnam time (UTC+7, no DST) regardless of the device's timezone
+  const EXAM_AT = Date.UTC(2026, 11, 16, 7 - 7, 0, 0);      // 07:00 16/12/2026 ICT
+  const STUDY_FROM = Date.UTC(2026, 11, 15, 16 - 7, 0, 0);  // 16:00 15/12/2026 ICT
   const SESSION_LEN = EXAM_AT - STUDY_FROM;
   const deadline = () => now() < EXAM_AT ? EXAM_AT : now() + 6 * H;   // after the exam: rolling 6h window
   function ensureDeadline() { return true; }
@@ -163,7 +165,7 @@
     const enc = model.items.filter(it => st.items[it.id] && st.items[it.id].attempts).length;
     const mas = model.items.filter(it => st.items[it.id] && st.items[it.id].state === 'MASTERED').length;
     $('#top').innerHTML = `<div class="brand">GE1013 <span>Cram</span></div>
-      <div class="clock ${rem < H ? 'low' : ''}" title="Thời gian còn lại tới hạn">⏳ ${fmtDur(rem)}</div>
+      <div class="clock ${rem < H ? 'low' : ''}" title="Giờ thi 07:00 16/12 (giờ Việt Nam)">⏳ còn ${fmtDur(rem)} <span class="hint">· thi ${fmtClock(deadline())}</span></div>
       <div class="mini"><span title="Ý (concept) đã gặp / tổng — mỗi ý gom các câu cùng kiến thức">💡 ${enc}/${model.items.length} ý</span><span title="Câu hỏi đã làm / tổng số câu">📝 ${Object.keys(st.q).filter(id => model.qById.has(id)).length}/${DATA.length} câu</span><span title="Đã thuộc (đã kiểm chứng bằng lần ôn cách quãng)">✅ ${mas}</span><span title="Đến hạn ôn">🔁 ${due}</span></div>
       <nav>${[['cram', 'Học'], ['dash', 'Tổng quan'], ['exam', 'Thi thử'], ['traps', 'Bẫy'], ['set', '⚙ Cài đặt']].map(([k, t]) => `<button class="${mode === k ? 'on' : ''}" data-mode="${k}">${t}</button>`).join('')}<a href="legacy.html">Thư viện</a></nav>`;
   }
@@ -396,7 +398,7 @@
     else if (a === 'trapCram') { st.session.filterFn = 'traps'; st.session.current = null; mode = 'cram'; save(); nextCard(); }
     else if (a === 'clearFilter') { st.session.filterFn = null; st.session.examWrong = []; st.session.current = null; save(); mode === 'cram' ? nextCard() : render(); }
     else if (a === 'export') { const b = new Blob([STO.exportJSON(st)], { type: 'application/json' }); const u = URL.createObjectURL(b); const l = document.createElement('a'); l.href = u; l.download = 'ge1013-tien-do.json'; l.click(); setTimeout(() => URL.revokeObjectURL(u), 2000); }
-    else if (a === 'reset') { if (confirm('Xoá toàn bộ tiến độ học trên trình duyệt này?')) { st = STO.blank(now()); save(); render(); } }
+    else if (a === 'reset') { if (confirm('Xoá toàn bộ tiến độ học trên trình duyệt này và bắt đầu lại từ đầu?')) { st = STO.reset(localStorage, now()); mode = 'cram'; nextCard(); } }
   });
   document.addEventListener('change', e => {
     const t = e.target;

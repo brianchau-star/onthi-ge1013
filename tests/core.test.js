@@ -216,3 +216,15 @@ test('legacy app used again after migration: new legacy answers merge in without
   const third = ST.load(storage, model, T0 + 3 * H);
   assert.equal(third.q[q3].w, 1);
 });
+
+test('reset gives a clean slate and does not re-import legacy test answers', () => {
+  const model = M.buildModel(DATA, CONCEPTS, TRAPS, QMETA);
+  const storage = memStorage();
+  storage.setItem(ST.LEGACY_KEY, JSON.stringify({ p: { [DATA[0].id]: { r: 1, w: 0, s: 1, t: T0 } }, ov: {} }));
+  const st = ST.load(storage, model, T0);
+  assert.equal(Object.keys(st.q).length, 1);
+  ST.reset(storage, T0 + MIN);
+  const again = ST.load(storage, model, T0 + 2 * MIN);
+  assert.equal(Object.keys(again.q).length, 0);
+  assert.equal(Object.keys(again.items).length, 0);
+});

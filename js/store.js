@@ -108,7 +108,15 @@
     return out;
   }
 
-  const API = { KEY, LEGACY_KEY, VERSION, blank, migrateLegacy, upgrade, load, save, exportJSON, importJSON };
+  /** Fresh start: empty v2 state; remembers the current legacy data as already handled so it is not re-imported. */
+  function reset(storage, now) {
+    const st = blank(now);
+    try { const leg = storage.getItem(LEGACY_KEY); if (leg) st.legacyHash = hash(leg); } catch (e) {}
+    save(storage, st);
+    return st;
+  }
+
+  const API = { KEY, LEGACY_KEY, VERSION, blank, reset, migrateLegacy, upgrade, load, save, exportJSON, importJSON };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   root.GE = root.GE || {}; root.GE.Store = API;
 })(typeof window !== 'undefined' ? window : globalThis);
