@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Visualization preview</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--mute:#6b7280;--line:#e3e6eb}
+@media (prefers-color-scheme: dark){:root{--bg:#11141a;--card:#1a1f28;--ink:#e7eaf0;--mute:#9aa3b2;--line:#2a313d}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:16px}.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.meta{font-size:12px;color:var(--mute)}.bar{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:3px 10px;cursor:pointer}
+#log{font:12px ui-monospace,monospace;white-space:pre-wrap;color:var(--mute)}
+</style></head><body><div class="wrap">
+<h2>Visualization preview</h2><p class="meta">Mỗi mục: Study (dạy) / Recall (kiểm tra). Recall gọi onRecall → log bên dưới.</p>
+<div class="bar" id="filter"></div><div id="list"></div><h3>onRecall log</h3><div id="log"></div></div>
+<script src="../data.js"></script>
+<script src="registry.js"></script>
+<script src="geophysics.js"></script><script src="mineralogy.js"></script>
+<script src="surface-processes.js"></script><script src="atmosphere-environment.js"></script>
+<script>
+const ids=new Set((window.QUIZ_DATA||[]).map(q=>q.id)); const handles={};
+const log=m=>{document.getElementById('log').textContent=JSON.stringify(m)+'\n'+document.getElementById('log').textContent};
+function render(topic){const L=document.getElementById('list');Object.values(handles).forEach(h=>h.destroy());L.innerHTML='';
+ VIZ.list().filter(d=>!topic||d.topic===topic).forEach(d=>{const bad=d.questionIds.filter(i=>!ids.has(i));
+  const box=document.createElement('div');box.className='item';
+  box.innerHTML=`<b>${d.title}</b> <span class="meta">${d.titleVi||''} · ${d.id} · ${d.topic} · ${d.type} · ${d.estimatedStudySeconds}s · ${d.questionIds.length} q${bad.length?' · <b style=color:#b91c1c>INVALID ids: '+bad.join(',')+'</b>':''} · concepts: ${d.conceptIds.join(', ')}</span>
+  <div class="bar"><button data-m="study">Study</button>${d.supportsRecall?'<button data-m="recall">Recall</button>':''}<button data-m="off">Unmount</button></div><div class="host"></div>`;
+  L.appendChild(box);const host=box.querySelector('.host');
+  const go=m=>{handles[d.id]&&handles[d.id].destroy();if(m==='off')return;handles[d.id]=VIZ.mount(d.id,host,{mode:m,onRecall:log});};
+  box.querySelectorAll('button[data-m]').forEach(b=>b.onclick=()=>go(b.dataset.m));go('study');});}
+const topics=[...new Set(VIZ.list().map(d=>d.topic))];
+document.getElementById('filter').innerHTML='<button data-t="">All ('+VIZ.list().length+')</button>'+topics.map(t=>`<button data-t="${t}">${t}</button>`).join('');
+document.getElementById('filter').onclick=e=>{const b=e.target.closest('button');if(b)render(b.dataset.t)};render('');
+</script></body></html>

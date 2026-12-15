@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "min.mohs-ordinal-not-ratio",
+  "topic": "mineralogy",
+  "title": "Mohs scale is relative (ordinal), not proportional",
+  "vi": "Thang Mohs chỉ xếp thứ tự độ cứng tương đối (1–10), không phải tỉ lệ; nên mọi câu \"X times harder than Y\" đều FALSE.",
+  "rule": "Mohs hardness = ordinal ranking (1 talc … 10 diamond); numbers are NOT ratios → any \"A is n times harder than B\" statement is FALSE (diamond is actually ~4× harder than corundum, not 10/9)",
+  "questionIds": [
+   "7ebe44d94589",
+   "d07ec34e204d",
+   "7652b48f722b",
+   "9c9ddc09c1d3",
+   "c393fc1150d9",
+   "c29442c721af",
+   "fdaca24f10c2",
+   "97e1ed68e6dd",
+   "e2bb2f1c0bc5",
+   "540a424e3fcb",
+   "7f9746b7cc95",
+   "8062b18a5ef0",
+   "8adf5befc1aa",
+   "e336e6b726d1",
+   "cb11fda9635e",
+   "2ace6e2ed49c",
+   "eee613a0e7ed",
+   "23e12a4e4200",
+   "1a99aeede720",
+   "ceca4979164c",
+   "96b0701e7875",
+   "f1ef7e5b5cfa",
+   "b0106d10d36d",
+   "89a9ce755f41",
+   "6b7c0189fe37",
+   "60fb0f7018b5",
+   "0e6eae41c5b6",
+   "2b065091ea2f",
+   "6c88db2deb4d"
+  ],
+  "related": [
+   "min.mohs-reference-minerals",
+   "min.mohs-endpoints-talc-diamond"
+  ],
+  "misconceptions": [
+   "Diamond (10) is 10× harder than talc (1)",
+   "Quartz (7) is 7/1 = 7× harder than talc",
+   "Ratio of Mohs numbers = ratio of hardness"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-scale-measures-hardness",
+  "topic": "mineralogy",
+  "title": "Mohs scale measures mineral hardness",
+  "vi": "Thang Mohs (Mohs scale) dùng để đo độ cứng (hardness) của khoáng vật — không phải Richter, Kelvin, Celsius.",
+  "rule": "Mohs scale → mineral hardness (Richter = earthquake magnitude; Kelvin/Celsius = temperature)",
+  "questionIds": [
+   "b970d7843d87",
+   "1244ebe6ca21",
+   "7633e84d3327",
+   "7ba6636219e9",
+   "3961db6c01bf",
+   "ffb6b1e5888a",
+   "5056056d427d",
+   "3af231a046c0"
+  ],
+  "related": [
+   "min.mohs-inventor",
+   "min.mohs-scratch-resistance",
+   "geo.richter-magnitude"
+  ],
+  "misconceptions": [
+   "Richter scale measures hardness",
+   "Mohs measures color/pH/transparency"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-inventor",
+  "topic": "mineralogy",
+  "title": "Friedrich Mohs created the Mohs scale",
+  "vi": "Thang độ cứng Mohs do nhà khoáng vật học Friedrich Mohs đề xuất (1812).",
+  "rule": "Mohs hardness scale invented by Friedrich Mohs (German mineralogist, 1812)",
+  "questionIds": [
+   "54a74024ed6a",
+   "47d09ad7035e",
+   "5f92cb1ecdc6"
+  ],
+  "related": [
+   "min.mohs-scale-measures-hardness"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-scratch-resistance",
+  "topic": "mineralogy",
+  "title": "Mohs hardness = resistance to scratching (applications)",
+  "vi": "Độ cứng Mohs = khả năng chống trầy xước (scratch resistance); ứng dụng: kiểm tra đá quý, kính điện thoại cứng để chống xước.",
+  "rule": "Purpose of Mohs scale = evaluate scratch resistance; jewelry: determine hardness/scratch resistance of gemstones; phone screens use high-Mohs glass to resist scratches",
+  "questionIds": [
+   "a65afc224cba",
+   "90c8a6084564",
+   "47221e371c4c",
+   "5b0e6e9e50db",
+   "ca2439883a50",
+   "5742dfcfae76",
+   "d68d20bb31a1",
+   "78be55ea6006",
+   "c834abd37913",
+   "91f8016f2f31",
+   "29643e240d55",
+   "68468e401daa",
+   "78a569b3b09d",
+   "fcc369a0df8c"
+  ],
+  "related": [
+   "min.scratch-test-harder",
+   "min.mohs-scale-measures-hardness"
+  ],
+  "misconceptions": [
+   "Mohs measures chemical durability",
+   "Jewelers use it for size/weight/color"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.scratch-test-harder",
+  "topic": "mineralogy",
+  "title": "Scratch test: the scratcher is harder",
+  "vi": "Khoáng vật nào vạch được khoáng vật khác thì cứng hơn; vì vậy dụng cụ cắt/khoan phải làm từ vật liệu cứng hơn vật cần cắt.",
+  "rule": "If A scratches B → A is HARDER than B; a cutting tool/drill bit must be harder than the object being cut",
+  "questionIds": [
+   "046420a45674",
+   "d89a4e7f2fbe",
+   "99fabe576671",
+   "644e941e7485",
+   "4528f2495505",
+   "0ed03da97684",
+   "891447f4878b",
+   "fa8aa3af24a0",
+   "86d19dfa9f10",
+   "becb896be88d"
+  ],
+  "related": [
+   "min.mohs-scratch-resistance",
+   "min.mohs-cut-glass"
+  ],
+  "misconceptions": [
+   "A softer tool can cut a harder material"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-reference-minerals",
+  "topic": "mineralogy",
+  "title": "Mohs reference minerals (quartz 7, topaz 8)",
+  "vi": "Độ cứng tương đối xác định bằng cách so với các khoáng vật chuẩn của thang Mohs: 1 Talc, 2 Gypsum, 3 Calcite, 4 Fluorite, 5 Apatite, 6 Orthoclase, 7 Quartz, 8 Topaz, 9 Corundum, 10 Diamond.",
+  "rule": "Relative hardness = compare with standard reference minerals: 1 talc, 2 gypsum, 3 calcite, 4 fluorite, 5 apatite, 6 orthoclase (feldspar), 7 QUARTZ, 8 TOPAZ, 9 corundum, 10 diamond",
+  "questionIds": [
+   "8177511b9736",
+   "24c6f142d2ec",
+   "b1fd16d1fc63",
+   "f2e30e01834b",
+   "499c6a26a07f"
+  ],
+  "related": [
+   "min.mohs-endpoints-talc-diamond",
+   "min.mohs-cut-glass"
+  ],
+  "misconceptions": [
+   "Hardness is judged by color/streak/luster"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-endpoints-talc-diamond",
+  "topic": "mineralogy",
+  "title": "Mohs endpoints: talc = 1, diamond = 10",
+  "vi": "Talc là chuẩn độ cứng 1 (mềm nhất); Diamond là chuẩn độ cứng 10 (cứng nhất), không có mức 11 hay 100.",
+  "rule": "Talc = Mohs 1 (softest standard); Diamond = Mohs 10 (hardest standard; scale ends at 10)",
+  "questionIds": [
+   "9911568adbfb",
+   "0dec9119843b",
+   "40eaa6e0fd9b",
+   "4aa5c7b486d5",
+   "f1838fe1379c",
+   "f4c64b03ef5d",
+   "46e869c07011",
+   "b5d021ab6de0",
+   "8c159b938d8b"
+  ],
+  "related": [
+   "min.mohs-reference-minerals",
+   "min.diamond-hardest-bonding"
+  ],
+  "misconceptions": [
+   "Calcite/hematite is hardness 1",
+   "Diamond is 11 or 100"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mohs-cut-glass",
+  "topic": "mineralogy",
+  "title": "Minerals harder than glass (~5.5) cut glass",
+  "vi": "Kính có độ cứng ≈5.5; chỉ khoáng vật cứng hơn (Topaz 8, Corundum 9, Diamond 10) mới cắt được kính; Calcite (3), Halite (2.5) thì không.",
+  "rule": "Glass ≈ 5.5 Mohs → only harder minerals cut it: topaz (8), corundum (9), diamond (10); calcite (3)/halite (2.5) cannot",
+  "questionIds": [
+   "9dee93880884",
+   "52f736fc420c",
+   "9d11869f164b",
+   "d2a4d24a9c96",
+   "8d23f37a6302"
+  ],
+  "related": [
+   "min.scratch-test-harder",
+   "min.mohs-reference-minerals"
+  ],
+  "misconceptions": [
+   "\"Diamond and calcite\" — calcite is too soft"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.acid-test-calcite",
+  "topic": "mineralogy",
+  "title": "Acid test: calcite fizzes, halite does not",
+  "vi": "Calcite (CaCO₃) sủi bọt (effervesces) với acid loãng; Halite (NaCl) không sủi bọt và chỉ cứng ≈2.5 → câu \"Halite hardness 7 và sủi bọt\" là FALSE.",
+  "rule": "Carbonates (calcite CaCO₃) effervesce in dilute HCl (CO₂ bubbles); halite NaCl: hardness ≈2.5, no fizz, salty taste → \"halite H=7 and fizzes\" = FALSE",
+  "questionIds": [
+   "3932f4139c2a",
+   "1cfa3bd2d0a6",
+   "0d487f574b6e",
+   "31ac9802b28e",
+   "0c6559c59bfc",
+   "f5082837cd90",
+   "0298675aa3ef",
+   "1644732875a6"
+  ],
+  "related": [
+   "min.calcite-dolomite-composition",
+   "min.mohs-reference-minerals"
+  ],
+  "misconceptions": [
+   "Halite fizzes in acid",
+   "Halite has hardness 7 (that is quartz)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mineral-definition",
+  "topic": "mineralogy",
+  "title": "Definition of a mineral (all 5 criteria)",
+  "vi": "Khoáng vật = chất rắn kết tinh (crystalline solid), vô cơ (inorganic), tự nhiên (naturally occurring), có thành phần hoá học xác định và tính chất lý–hoá đặc trưng. Chọn đáp án đầy đủ nhất.",
+  "rule": "Mineral = naturally occurring + inorganic + crystalline solid (definite structure) + definite chemical composition + specific physical/chemical properties → pick the option listing ALL criteria",
+  "questionIds": [
+   "06c91fc27b72",
+   "4f48281c1261",
+   "58471ea437e9",
+   "bc0d7c0fa67c",
+   "eb38f8135640"
+  ],
+  "related": [
+   "min.mineral-solid-not-liquid-gas",
+   "min.mineral-natural-not-lab",
+   "min.mineral-crystal-structure"
+  ],
+  "misconceptions": [
+   "Any single criterion alone defines a mineral"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "bc0d7c0fa67c"
+  ]
+ },
+ {
+  "id": "min.mineral-solid-not-liquid-gas",
+  "topic": "mineralogy",
+  "title": "Minerals are solids — never liquid, gas or volatile",
+  "vi": "Khoáng vật phải là chất rắn kết tinh; \"là chất khí/ chất lỏng/ dễ bay hơi\" KHÔNG phải tiêu chí của khoáng vật (câu NOT).",
+  "rule": "Mineral must be a crystalline SOLID → \"can be liquid or gas / volatile substance\" is NOT a mineral criterion (answer to NOT questions)",
+  "questionIds": [
+   "f941fe458287",
+   "3c60487d5677",
+   "5c99edb5c273",
+   "26b6c7305b04",
+   "da59d9aa59c7",
+   "f0bdd18a091b",
+   "59c58e735c93",
+   "d286517b27fc",
+   "59600dace856",
+   "6ef59f454c3b"
+  ],
+  "related": [
+   "min.mineral-definition"
+  ],
+  "misconceptions": [
+   "Liquid water or gases count as minerals"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mineral-natural-not-lab",
+  "topic": "mineralogy",
+  "title": "Minerals form naturally, not in laboratories",
+  "vi": "Khoáng vật hình thành do quá trình địa chất tự nhiên; chất tạo ra bằng phản ứng hoá học trong phòng thí nghiệm KHÔNG phải đặc điểm của khoáng vật.",
+  "rule": "Mineral = naturally occurring (geological processes) → \"created by chemical reactions in a laboratory\" is NOT a mineral characteristic",
+  "questionIds": [
+   "f082836dc8dc",
+   "4f72893b41fe",
+   "52245075e409",
+   "6c299ef75007",
+   "83047b04a218",
+   "f8513794ce89"
+  ],
+  "related": [
+   "min.mineral-definition"
+  ],
+  "misconceptions": [
+   "Synthetic (lab-grown) crystals are minerals"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mineral-examples-vs-nonminerals",
+  "topic": "mineralogy",
+  "title": "Examples: quartz & gypsum are minerals; coal, oil, amber, fossils are not",
+  "vi": "Quartz và gypsum là khoáng vật; coal, crude oil, amber, fossils là vật chất hữu cơ/không kết tinh → không phải khoáng vật; geothermal energy là năng lượng.",
+  "rule": "Minerals: quartz, gypsum, calcite, graphite. NOT minerals: coal & crude oil (organic, not crystalline), amber & fossils (organic origin), geothermal energy (energy)",
+  "questionIds": [
+   "92a71c698a37",
+   "90a014251ad6",
+   "e7c82eda4f91",
+   "22cce018d228",
+   "7fa1582f663b",
+   "51ff61cfc6ea"
+  ],
+  "related": [
+   "min.mineral-definition",
+   "min.opal-amorphous"
+  ],
+  "misconceptions": [
+   "Coal is a mineral because it is mined",
+   "Graphite (organic-looking carbon) is not a mineral"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.cleavage-not-required",
+  "topic": "mineralogy",
+  "title": "Cleavage is NOT required for all minerals",
+  "vi": "Không phải khoáng vật nào cũng có cát khai (cleavage) rõ (ví dụ quartz không có cleavage) → \"phải có/luôn có cleavage\" là đặc điểm SAI.",
+  "rule": "Required: natural, definite composition, crystal structure. NOT required: cleavage (e.g. quartz has none — conchoidal fracture) → \"must/always have cleavage\" is the wrong statement",
+  "questionIds": [
+   "2b136d241e8f",
+   "0494faac9555",
+   "4962e831ca36"
+  ],
+  "related": [
+   "min.mineral-definition",
+   "min.cleavage-definition"
+  ],
+  "misconceptions": [
+   "All minerals have clear cleavage"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mineral-crystal-structure",
+  "topic": "mineralogy",
+  "title": "Minerals have a crystal (crystalline) structure",
+  "vi": "Khoáng vật có cấu trúc tinh thể (crystal structure) — nguyên tử sắp xếp có trật tự lặp lại; không phải hỗn hợp vô định hình, chất lỏng, hay tế bào.",
+  "rule": "Minerals have an ordered, repeating internal CRYSTAL structure (not amorphous mixture, liquid, or cells)",
+  "questionIds": [
+   "dcd22fa3d8be",
+   "8f5280fe0111",
+   "268e3e7db04e",
+   "5fffb0953828",
+   "102961e45764"
+  ],
+  "related": [
+   "min.mineral-definition",
+   "min.opal-amorphous"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.opal-amorphous",
+  "topic": "mineralogy",
+  "title": "Opal is amorphous (mineraloid)",
+  "vi": "Opal (SiO₂·nH₂O) không có cấu trúc tinh thể rõ ràng → vô định hình (amorphous), gọi là mineraloid; quartz, graphite, diamond đều kết tinh.",
+  "rule": "Opal = amorphous (no ordered crystal lattice) → mineraloid; quartz, graphite, diamond are crystalline",
+  "questionIds": [
+   "9d606a1132ab",
+   "1122b6f19a30",
+   "a87934f19f9d",
+   "184f9f2b9eca",
+   "3dc979450696"
+  ],
+  "related": [
+   "min.mineral-crystal-structure"
+  ],
+  "misconceptions": [
+   "Graphite is amorphous because it is soft"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mineral-resources-not-only-metals",
+  "topic": "mineralogy",
+  "title": "Minerals/mineral resources are not only metals",
+  "vi": "Khoáng vật và tài nguyên khoáng sản gồm cả phi kim (quartz, gypsum, halite, đá xây dựng…), không chỉ kim loại → \"only metals\" là FALSE.",
+  "rule": "Minerals & mineral resources include non-metals (quartz, gypsum, halite, sand, gravel, coal resource…) → \"can only be metals\" = FALSE",
+  "questionIds": [
+   "b7b0a82bf837",
+   "5c383db0e71a",
+   "efad87188969",
+   "376cb185e32b"
+  ],
+  "related": [
+   "min.ore-definition"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.ore-definition",
+  "topic": "mineralogy",
+  "title": "Definition of ore",
+  "vi": "Ore (quặng) = đá/trầm tích tự nhiên chứa khoáng vật có giá trị với hàm lượng cao hơn mức nền, thường chứa kim loại, có thể khai thác, chế biến và bán có lãi → TRUE.",
+  "rule": "Ore = natural rock/sediment with valuable mineral(s) concentrated above background level, usually metals, mined & processed at a PROFIT → statement TRUE",
+  "questionIds": [
+   "490300f59525",
+   "14538d4a6873",
+   "46d3ddd47604",
+   "bb705ff0d92c",
+   "e6cb757d12f5"
+  ],
+  "related": [
+   "min.economic-grade-crustal-abundance",
+   "min.mineral-resources-not-only-metals"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.economic-grade-crustal-abundance",
+  "topic": "mineralogy",
+  "title": "Economic grade is set relative to average crustal abundance",
+  "vi": "Hàm lượng có giá trị kinh tế (economic grade) của khoáng sản được xác định dựa trên hàm lượng trung bình của khoáng vật đó trong vỏ Trái Đất (crustal abundance/Clarke).",
+  "rule": "Economic grade/concentration factor = based on the mineral’s average abundance in the Earth’s CRUST (not in the study area, not market value)",
+  "questionIds": [
+   "8bf84c299b02",
+   "a1fba7ad6526",
+   "379016db4c66",
+   "30ae3cb08852",
+   "092b10f083ef"
+  ],
+  "related": [
+   "min.ore-definition"
+  ],
+  "misconceptions": [
+   "Grade is set by market value",
+   "Grade is average content in the study area"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.diamond-graphite-crystal-structure",
+  "topic": "mineralogy",
+  "title": "Diamond vs graphite: same carbon, different crystal structure (polymorphs)",
+  "vi": "Diamond và graphite đều là carbon; khác độ cứng vì nguyên tử C sắp xếp khác nhau trong cấu trúc tinh thể (polymorphs), không phải do tuổi, phong hoá hay tạp chất.",
+  "rule": "Polymorphs: same composition (C), different atomic arrangement/crystal structure → different hardness (not age, weathering, impurities, other elements)",
+  "questionIds": [
+   "7f97d0893205",
+   "8a4c3a5f79a4",
+   "3415b86e1ecf",
+   "4752329c2673",
+   "35723c81e16f",
+   "f369964ccfdb",
+   "3e11bd3e4ab3",
+   "eaa58efffcc5",
+   "5b4df06521d2",
+   "7fd50472dc90",
+   "5a3f8d92f9c3"
+  ],
+  "related": [
+   "min.diamond-graphite-carbon",
+   "min.graphite-layers-soft",
+   "min.calcite-aragonite-polymorphs"
+  ],
+  "misconceptions": [
+   "Graphite contains elements other than carbon",
+   "Different ages/weathering cause the difference"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [
+   "eaa58efffcc5"
+  ],
+  "positional": []
+ },
+ {
+  "id": "min.diamond-graphite-carbon",
+  "topic": "mineralogy",
+  "title": "Diamond and graphite are both carbon",
+  "vi": "Diamond và graphite có cùng thành phần hoá học: nguyên tố Carbon (C).",
+  "rule": "Diamond and graphite share the same element: Carbon (C)",
+  "questionIds": [
+   "d104ad71bb44",
+   "40c55ccca771",
+   "92e6c01a1c95",
+   "9840257c0a06"
+  ],
+  "related": [
+   "min.diamond-graphite-crystal-structure"
+  ],
+  "misconceptions": [
+   "Calcium/Cobalt/Cadmium (distractors starting with C)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.graphite-layers-soft",
+  "topic": "mineralogy",
+  "title": "Graphite is soft because carbon atoms are in sliding layers",
+  "vi": "Graphite mềm, trơn vì các lớp nguyên tử carbon xếp chồng lên nhau, liên kết yếu giữa các lớp nên trượt dễ dàng.",
+  "rule": "Graphite: carbon atoms in stacked sheets with weak bonds between layers → layers slide → soft & slippery (writes on paper)",
+  "questionIds": [
+   "58976f224f83",
+   "cfc7a123f623",
+   "13b81f6ea8e0",
+   "483f8522c59b",
+   "c6296d5e08ce"
+  ],
+  "related": [
+   "min.diamond-graphite-crystal-structure",
+   "min.diamond-hardest-bonding"
+  ],
+  "misconceptions": [
+   "Graphite is soft due to impurities",
+   "Strong covalent bonds make it slippery"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.diamond-hardest-bonding",
+  "topic": "mineralogy",
+  "title": "Diamond: strong 3-D carbon bonds → hardest natural mineral",
+  "vi": "Liên kết cộng hoá trị 3 chiều giữa các nguyên tử C trong diamond tạo độ cứng cực cao → diamond là khoáng vật tự nhiên cứng nhất (khác graphite mềm, dẫn điện).",
+  "rule": "Diamond: each C strongly bonded in 3-D network → extremely high hardness → hardest natural mineral (graphite is the soft, conductive one)",
+  "questionIds": [
+   "2d62117f8edb",
+   "935733aaa029",
+   "22eb6564fed5",
+   "22fdb672d2c7",
+   "72049194a8e8",
+   "47355c112608",
+   "1c71b04b5d37",
+   "32b946d0b1c9"
+  ],
+  "related": [
+   "min.graphite-layers-soft",
+   "min.diamond-uses",
+   "min.mohs-endpoints-talc-diamond"
+  ],
+  "misconceptions": [
+   "Diamond is the best electrical conductor",
+   "Diamond is black/slippery (that is graphite)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.diamond-uses",
+  "topic": "mineralogy",
+  "title": "Diamond uses: jewelry and industrial cutting tools",
+  "vi": "Diamond chủ yếu dùng làm trang sức và dụng cụ cắt/khoan công nghiệp (nhờ độ cứng 10); không dùng làm nhiên liệu, chất dẫn điện hay chất bôi trơn (đó là graphite).",
+  "rule": "Diamond → jewelry + industrial cutting/drilling tools (because hardest); lubricant/electrical conductor = graphite uses",
+  "questionIds": [
+   "b3c5b3df0c3e",
+   "89f850221a4b",
+   "9a542b544285",
+   "682b9dc9599e",
+   "66fcb3b079ba"
+  ],
+  "related": [
+   "min.diamond-hardest-bonding"
+  ],
+  "misconceptions": [
+   "Diamond is used as lubricant or conductor"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.limestone-caco3",
+  "topic": "mineralogy",
+  "title": "Limestone is mainly calcite (CaCO₃)",
+  "vi": "Đá vôi (limestone) chủ yếu gồm khoáng vật calcite, công thức CaCO₃ (NaCl = halite, FeS₂ = pyrite).",
+  "rule": "Limestone = mainly calcite CaCO₃ (NaCl halite, FeS₂ pyrite, Na₂CO₃ soda are distractors)",
+  "questionIds": [
+   "04113c327b0d"
+  ],
+  "related": [
+   "min.acid-test-calcite",
+   "min.calcite-dolomite-composition"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.calcite-aragonite-polymorphs",
+  "topic": "mineralogy",
+  "title": "Calcite vs aragonite: same CaCO₃, different crystal structure",
+  "vi": "Calcite và aragonite cùng là CaCO₃ nhưng khác cấu trúc tinh thể (polymorphs) → khác hình dạng tinh thể.",
+  "rule": "Calcite & aragonite = polymorphs of CaCO₃ → differ by crystal structure (not composition, age)",
+  "questionIds": [
+   "c80881e53160",
+   "3ab9edc6acce",
+   "5c2b64d006ff",
+   "2a5d21760716",
+   "3c32b4f83126"
+  ],
+  "related": [
+   "min.diamond-graphite-crystal-structure",
+   "min.calcite-dolomite-composition"
+  ],
+  "misconceptions": [
+   "Different chemical compositions"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.calcite-dolomite-composition",
+  "topic": "mineralogy",
+  "title": "Calcite vs dolomite: different chemical structure (Mg)",
+  "vi": "Calcite là CaCO₃, dolomite là CaMg(CO₃)₂ → khác nhau do cấu trúc/thành phần hoá học (\"different chemical structures\"), không do tuổi hay phong hoá.",
+  "rule": "Calcite CaCO₃ vs dolomite CaMg(CO₃)₂ → difference = chemical structure/composition (Mg), not age or weathering",
+  "questionIds": [
+   "99a09ae7e130",
+   "1388c108727c",
+   "23a2c9d2c2de",
+   "4a8e4b629de2",
+   "673bd4c38881"
+  ],
+  "related": [
+   "min.calcite-aragonite-polymorphs",
+   "min.acid-test-calcite"
+  ],
+  "misconceptions": [
+   "They differ by degree of weathering"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.trace-impurities-color",
+  "topic": "mineralogy",
+  "title": "Trace impurities cause colour varieties (ruby/sapphire, amethyst)",
+  "vi": "Cùng thành phần hoá học nhưng khác màu là do tạp chất vi lượng (trace impurities): ruby (Cr) và sapphire (Fe,Ti) cùng là corundum Al₂O₃; amethyst tím là quartz SiO₂ có tạp Fe.",
+  "rule": "Same composition, different colour → trace impurities: ruby (Cr) vs sapphire (Fe, Ti) = corundum Al₂O₃; amethyst (purple, Fe) = quartz SiO₂ → TRUE",
+  "questionIds": [
+   "8e0cd410482a",
+   "84e11d4f2eea",
+   "8f3cc40482e1",
+   "3f70b79fa2f5",
+   "cbe141b5b760",
+   "6d4295d425b0",
+   "e0a6ae25331a",
+   "1e5dd2d239a2",
+   "563f6b9b23a1",
+   "9bb7d6a2515a"
+  ],
+  "related": [
+   "min.color-unreliable",
+   "min.luc-yen-ruby"
+  ],
+  "misconceptions": [
+   "Colour differences come from formation temperature/pressure/age"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.topaz-quartz-not-age",
+  "topic": "mineralogy",
+  "title": "Topaz vs quartz difference is NOT due to age",
+  "vi": "Topaz và quartz khác nhau do thành phần/cấu trúc (topaz là Al₂SiO₄(F,OH)₂, cứng 8; quartz SiO₂, cứng 7), không phải do tuổi → FALSE.",
+  "rule": "Mineral identity depends on composition + crystal structure, never on age → \"topaz vs quartz differ due to age\" = FALSE (topaz is actually Al₂SiO₄(F,OH)₂)",
+  "questionIds": [
+   "e83c68de72f3",
+   "9883f9861172",
+   "d01ae81531bd",
+   "44a84dda6e6e",
+   "2e9c20337a60"
+  ],
+  "related": [
+   "min.calcite-aragonite-polymorphs",
+   "min.mohs-reference-minerals"
+  ],
+  "misconceptions": [
+   "Older minerals become different minerals"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.color-unreliable",
+  "topic": "mineralogy",
+  "title": "Mineral colour is unreliable for composition",
+  "vi": "Màu khoáng vật không phản ánh chính xác thành phần hoá học (do tạp chất, oxy hoá) → không đáng tin cậy để phân tích thành phần.",
+  "rule": "Surface colour does NOT accurately reflect chemical composition (impurities, weathering) → unreliable for identification",
+  "questionIds": [
+   "f9df9084df38",
+   "e7e18ad39c57",
+   "01b616e79368",
+   "32808c080d59",
+   "27e150071693"
+  ],
+  "related": [
+   "min.streak-reflects-composition",
+   "min.color-change-oxidation",
+   "min.trace-impurities-color"
+  ],
+  "misconceptions": [
+   "Colour changes with sunlight angle"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.color-change-oxidation",
+  "topic": "mineralogy",
+  "title": "Mineral colour changes in air by oxidation",
+  "vi": "Màu khoáng vật thay đổi khi tiếp xúc không khí do oxy hoá và phản ứng hoá học (tarnish), không phải do tán sắc hay khúc xạ ánh sáng.",
+  "rule": "Exposure to air → oxidation/chemical reactions (tarnish) change surface colour (not dispersion, refraction, photoelectric effect)",
+  "questionIds": [
+   "12c44273e93c",
+   "29d7dbc5b478",
+   "c5f80ad267fc",
+   "059e18f80771",
+   "f58e3d86bd56"
+  ],
+  "related": [
+   "min.color-unreliable"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.streak-reflects-composition",
+  "topic": "mineralogy",
+  "title": "Streak colour reflects chemical composition (more reliable than colour)",
+  "vi": "Màu vết vạch (streak — màu bột trên đĩa sứ) do thành phần hoá học quyết định nên đáng tin hơn màu bề mặt; không phụ thuộc nguồn sáng, nhiệt độ hay người thử.",
+  "rule": "Streak = colour of powder; controlled by chemical composition → more reliable than surface colour; not affected by light source, temperature, technique",
+  "questionIds": [
+   "de15f9465e24",
+   "374dd61914ec",
+   "32c323f30f2b",
+   "c05dc5276fde",
+   "8e88dcec7544",
+   "51ad73becd4e",
+   "5b76c43ca219",
+   "60428d79b727",
+   "0503a52f02ad",
+   "1dc71b1d7a98"
+  ],
+  "related": [
+   "min.streak-identification",
+   "min.color-unreliable"
+  ],
+  "misconceptions": [
+   "Streak is reliable only because powder is easier to see / not oxidized"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.streak-identification",
+  "topic": "mineralogy",
+  "title": "Use streak to distinguish similar-coloured minerals & mixed samples",
+  "vi": "Streak giúp phân biệt khoáng vật có màu ngoài giống nhau (YES) và là đặc điểm hữu ích nhất khi nhận dạng khoáng vật trong mẫu không đồng nhất (heterogeneous).",
+  "rule": "Streak distinguishes minerals with similar outward colour (YES) and is the most useful property in heterogeneous samples",
+  "questionIds": [
+   "cae8ced02054",
+   "b622457ba72e",
+   "86d2956a3ed0",
+   "fa699ec4d3e8",
+   "753bbbbf259c",
+   "e0c0a6157dfe",
+   "985981b77d6e",
+   "c46965df0dd8",
+   "ce31a357b4e0",
+   "b4bb4410053e",
+   "a2ba53b0b0e9"
+  ],
+  "related": [
+   "min.streak-reflects-composition"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.identification-properties",
+  "topic": "mineralogy",
+  "title": "Properties used to identify minerals (all of them)",
+  "vi": "Nhận dạng khoáng vật dựa trên tập hợp nhiều tính chất: màu, ánh, độ cứng, khả năng cắt/cát khai, tỷ trọng, độ trong suốt → chọn đáp án đầy đủ nhất.",
+  "rule": "Distinguish minerals by the full set: colour, luster, hardness, cleavage/cutting ability, density (specific gravity), transparency → choose the most complete option",
+  "questionIds": [
+   "a3ee0ac260f2",
+   "760c8f269a8f",
+   "360431ab1d83",
+   "93666478656e",
+   "560b8cfedc26"
+  ],
+  "related": [
+   "min.streak-identification",
+   "min.cleavage-definition"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "93666478656e"
+  ]
+ },
+ {
+  "id": "min.cleavage-definition",
+  "topic": "mineralogy",
+  "title": "Cleavage = tendency to break along specific planes",
+  "vi": "Cát khai (cleavage) là xu hướng khoáng vật vỡ theo những mặt phẳng nhất định; giúp phân biệt khoáng vật dựa trên cách chúng vỡ.",
+  "rule": "Cleavage = tendency to break along specific planes of weakness → identifies minerals by HOW they break",
+  "questionIds": [
+   "3ff607864a94",
+   "0fb3e40ec30a",
+   "c04cb8221a51",
+   "516c26019c32",
+   "0d5e447c14e0",
+   "4f83d552acaa",
+   "6579e1bcc46d",
+   "67cd8037bca8",
+   "b0859ed02b26",
+   "cff1901050f1",
+   "b9d34f1733fc"
+  ],
+  "related": [
+   "min.cleavage-crystal-structure",
+   "min.mica-one-cleavage",
+   "min.calcite-three-cleavage"
+  ],
+  "misconceptions": [
+   "Cleavage = hardness or colour when broken"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.cleavage-crystal-structure",
+  "topic": "mineralogy",
+  "title": "Cleavage depends on crystal structure",
+  "vi": "Cleavage phụ thuộc chủ yếu vào cấu trúc tinh thể (mặt liên kết yếu trong mạng), không phải màu, tỷ trọng hay thành phần hoá học.",
+  "rule": "Cleavage controlled mainly by CRYSTAL STRUCTURE (planes of weak bonds) — not colour, density, composition",
+  "questionIds": [
+   "58043d93a30a",
+   "e3377f9dd1ef",
+   "02b58cf4884d",
+   "0e28c8909d32",
+   "200d608bfe44"
+  ],
+  "related": [
+   "min.cleavage-definition"
+  ],
+  "misconceptions": [
+   "Cleavage depends on chemical composition"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mica-one-cleavage",
+  "topic": "mineralogy",
+  "title": "Mica: perfect cleavage in one direction → thin sheets",
+  "vi": "Mica tách thành tấm mỏng vì có cát khai hoàn toàn theo một phương (perfect cleavage in one direction).",
+  "rule": "Mica = perfect cleavage in ONE direction → splits into thin sheets",
+  "questionIds": [
+   "b9384ee449fc",
+   "2bc0d9ec2c96",
+   "62412b58a08a",
+   "b99815d02ba4",
+   "e647496397c0"
+  ],
+  "related": [
+   "min.cleavage-definition",
+   "min.calcite-three-cleavage"
+  ],
+  "misconceptions": [
+   "Mica splits because of high hardness or a strong 3-D lattice"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.calcite-three-cleavage",
+  "topic": "mineralogy",
+  "title": "Calcite: perfect cleavage in three directions (rhombohedral)",
+  "vi": "Calcite có cát khai hoàn toàn theo 3 phương (không vuông góc) → vỡ thành khối mặt thoi (rhombohedron); quartz không có cleavage, mica 1 phương.",
+  "rule": "Calcite = perfect cleavage in THREE directions (rhombohedral); mica = 1 direction; quartz = none (conchoidal fracture)",
+  "questionIds": [
+   "7e737f14eafd",
+   "4cfe33ce8f98",
+   "890002861f7f",
+   "7067d5f9d8e4",
+   "2583e6f028c0"
+  ],
+  "related": [
+   "min.mica-one-cleavage",
+   "min.cleavage-definition"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.quartz-silicate",
+  "topic": "mineralogy",
+  "title": "Quartz is the SiO₂ silicate mineral",
+  "vi": "Quartz (SiO₂) là khoáng vật silicate; calcite là carbonate, pyrite là sulfide, diamond là nguyên tố tự sinh.",
+  "rule": "Quartz = SiO₂ → silicate; calcite = carbonate (CaCO₃), pyrite = sulfide (FeS₂), diamond = native element (C)",
+  "questionIds": [
+   "7390567bffab",
+   "bfa357108fbd",
+   "8bb67f4005f9",
+   "3523276e41e8",
+   "c9c5e057ddde"
+  ],
+  "related": [
+   "min.rock-forming-minerals"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.rock-forming-minerals",
+  "topic": "mineralogy",
+  "title": "Common rock-forming minerals",
+  "vi": "Khoáng vật tạo đá phổ biến: feldspar (orthoclase), quartz, olivine, calcite, mica… Quartz rất phổ biến (TRUE); diamond hiếm, không phải khoáng vật tạo đá (FALSE).",
+  "rule": "Rock-forming minerals = orthoclase/feldspar, quartz, olivine, pyroxene, mica, calcite; quartz common (TRUE); diamond/ruby/sapphire rare gems (NOT rock-forming)",
+  "questionIds": [
+   "93904b6b546c",
+   "19fae41d7672",
+   "c682ba2e0679",
+   "b822b6304d2d",
+   "4e6060ab1ef5"
+  ],
+  "related": [
+   "min.quartz-silicate",
+   "min.bowen-reaction-series"
+  ],
+  "misconceptions": [
+   "Diamond is a common rock-forming mineral"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.bowen-reaction-series",
+  "topic": "mineralogy",
+  "title": "Bowen discontinuous series: olivine first → pyroxene",
+  "vi": "Trong dãy phản ứng Bowen (nhánh không liên tục), olivine kết tinh đầu tiên (nhiệt độ cao nhất) rồi phản ứng với magma tạo pyroxene → amphibole → biotite.",
+  "rule": "Bowen discontinuous series: olivine (first, hottest) → pyroxene → amphibole → biotite; continuous branch = Ca→Na plagioclase",
+  "questionIds": [
+   "8eea7ef93f38",
+   "24ad61053171"
+  ],
+  "related": [
+   "min.rock-forming-minerals",
+   "min.cooling-rate-crystal-size"
+  ],
+  "misconceptions": [
+   "Olivine reacts to plagioclase (that is the continuous branch)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.cooling-rate-crystal-size",
+  "topic": "mineralogy",
+  "title": "Cooling time controls crystal size",
+  "vi": "Thời gian nguội ảnh hưởng kích thước tinh thể: nguội chậm → tinh thể lớn (phaneritic); nguội nhanh → tinh thể nhỏ (aphanitic) → TRUE.",
+  "rule": "Slow cooling → large crystals (phaneritic/intrusive); fast cooling → small crystals/glass (aphanitic/extrusive)",
+  "questionIds": [
+   "56ffd6d2ac9c"
+  ],
+  "related": [
+   "min.bowen-reaction-series"
+  ],
+  "misconceptions": [],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.recrystallization",
+  "topic": "mineralogy",
+  "title": "Recrystallization: stable minerals grow from less stable ones",
+  "vi": "Recrystallization (tái kết tinh) là sự phát triển khoáng vật bền vững từ khoáng vật kém bền; cementation (gắn kết) KHÔNG phải định nghĩa này.",
+  "rule": "Recrystallization = growth of stable minerals from less stable minerals (TRUE); cementation = binding sediment grains by precipitated minerals (so \"cementation = …\" FALSE)",
+  "questionIds": [
+   "207793c0b448",
+   "9ce49e0940b4",
+   "3d29ea868227"
+  ],
+  "related": [
+   "min.foliation-directed-stress"
+  ],
+  "misconceptions": [
+   "Cementation is mineral growth from unstable minerals"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.foliation-directed-stress",
+  "topic": "mineralogy",
+  "title": "Foliation from directed stress (minerals align perpendicular to pressure)",
+  "vi": "Ứng suất định hướng (directed stress) làm khoáng vật xoay, kéo dài và tái kết tinh theo hướng ưu tiên, sắp xếp vuông góc với lực nén → tạo phân phiến (foliation).",
+  "rule": "Directed stress → mechanical rotation/elongation + recrystallization in preferred orientation; platy minerals align PERPENDICULAR to max pressure → foliation",
+  "questionIds": [
+   "f997132b22f1",
+   "96ec1e5715ea",
+   "ec6f990516b8"
+  ],
+  "related": [
+   "min.recrystallization"
+  ],
+  "misconceptions": [
+   "Minerals align parallel to the pressure",
+   "Foliation caused by climate/orbit"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mechanical-weathering-crystal-growth",
+  "topic": "surface",
+  "title": "Mechanical weathering (incl. crystal growth) changes size/shape only",
+  "vi": "Phong hoá cơ học chỉ làm thay đổi kích thước, hình dạng đá, không đổi thành phần; sự lớn lên của tinh thể (băng, muối) gây phong hoá CƠ HỌC, không phải hoá học.",
+  "rule": "Mechanical weathering = physical breakup, no composition change (e.g. thermal cracking); crystal growth (ice/salt wedging) → MECHANICAL weathering → \"causes chemical weathering\" = FALSE",
+  "questionIds": [
+   "9531cca04949",
+   "5eb6aa1d177b",
+   "0b306bb075c0",
+   "3aacdccbada1",
+   "470f8734f126"
+  ],
+  "related": [
+   "surf.weathering-time-new-minerals"
+  ],
+  "misconceptions": [
+   "Crystal growth is chemical weathering",
+   "Mechanical weathering creates new minerals"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-time-new-minerals",
+  "topic": "surface",
+  "title": "Longer weathering → more material altered into new minerals",
+  "vi": "Thời gian phong hoá càng dài thì càng nhiều vật liệu bị phá huỷ (worn down/eroded) để tạo thành khoáng vật mới.",
+  "rule": "Longer weathering time → more material worn down/eroded to form new minerals (key: \"eroded to form new minerals\", not \"recrystallized\")",
+  "questionIds": [
+   "e9f7e7c295fc",
+   "7216e5f8bcb5"
+  ],
+  "related": [
+   "surf.weathering-stages-zonation",
+   "surf.mechanical-weathering-crystal-growth"
+  ],
+  "misconceptions": [],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-stages-zonation",
+  "topic": "surface",
+  "title": "Weathering processes have stages and zonation",
+  "vi": "Quá trình phong hoá có các giai đoạn và phân đới (stages and zonation) trong vỏ phong hoá.",
+  "rule": "Weathering proceeds in stages and forms zones (weathering profile/crust zonation)",
+  "questionIds": [
+   "9fd78301eaa0"
+  ],
+  "related": [
+   "surf.weathering-time-new-minerals"
+  ],
+  "misconceptions": [],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-classification",
+  "topic": "surface",
+  "title": "Groundwater classification criteria",
+  "vi": "Nước dưới đất được phân loại theo nguồn gốc, điều kiện tàng trữ và độ khoáng hoá (cả ba).",
+  "rule": "Groundwater classified by origin + storage conditions + mineralization (all three, not \"only\" one)",
+  "questionIds": [
+   "ff8e3f143294"
+  ],
+  "related": [
+   "surf.groundwater-crystalline-water"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-crystalline-water",
+  "topic": "surface",
+  "title": "Crystalline water = water bound in mineral structure",
+  "vi": "Nước kết tinh (crystalline water) là nước nằm trong cấu trúc mạng tinh thể khoáng vật (ví dụ gypsum CaSO₄·2H₂O).",
+  "rule": "Crystalline water = water incorporated into the mineral crystal structure (vs. hygroscopic/film water on surfaces)",
+  "questionIds": [
+   "17f4398345d1"
+  ],
+  "related": [
+   "surf.groundwater-classification"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.paleomagnetism",
+  "topic": "geophysics",
+  "title": "Paleomagnetism records ancient magnetic-field direction",
+  "vi": "Cổ từ (paleomagnetism) nghiên cứu hướng từ trường Trái Đất trong quá khứ được ghi lại trong đá.",
+  "rule": "Paleomagnetism = study of the ancient orientation/direction of Earth’s magnetic field recorded in rocks (evidence for plate motion)",
+  "questionIds": [
+   "abfd4617eb8f",
+   "a4e9bd38565f"
+  ],
+  "related": [
+   "geo.seafloor-spreading"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.lateral-continuity",
+  "topic": "surface",
+  "title": "Principle of lateral continuity",
+  "vi": "Nguyên lý liên tục ngang: lớp trầm tích kéo dài liên tục theo phương ngang cho đến khi mỏng dần hoặc gặp chướng ngại tự nhiên (natural barrier).",
+  "rule": "Lateral continuity: strata extend laterally until they thin out or meet a natural barrier",
+  "questionIds": [
+   "5732f0ccd17b"
+  ],
+  "related": [
+   "surf.superposition"
+  ],
+  "misconceptions": [],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.luc-yen-ruby",
+  "topic": "mineralogy",
+  "title": "Luc Yen (Yen Bai) is famous for ruby",
+  "vi": "Lục Yên (Yên Bái) nổi tiếng khai thác ruby (và sapphire, spinel).",
+  "rule": "Luc Yen, Yen Bai (Vietnam) → ruby (also sapphire, spinel)",
+  "questionIds": [
+   "c37285db7325"
+  ],
+  "related": [
+   "min.trace-impurities-color"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.geology-museum-visit",
+  "topic": "other",
+  "title": "HCMC Geological Museum field visit",
+  "vi": "Tham quan Bảo tàng Địa chất TP.HCM: chủ yếu 2 phòng Lịch sử tiến hoá địa chất và Tài nguyên khoáng sản; sứ mệnh bảo tồn và giới thiệu mẫu vật; mục tiêu gắn lý thuyết với mẫu thực và tài nguyên Việt Nam, hiểu bảo tồn di sản địa chất và sử dụng tài nguyên bền vững.",
+  "rule": "Museum visit: halls = Geological Evolution History + Mineral Resources; mission = preserve & introduce geological specimens; objective = connect theory with real specimens/VN resources; lesson = conserve geoheritage, use resources sustainably",
+  "questionIds": [
+   "2fd038dba8c0",
+   "5a675c43ff8e",
+   "81e8b6cfc221",
+   "391eca19df61"
+  ],
+  "related": [],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]

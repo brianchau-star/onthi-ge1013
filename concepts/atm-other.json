@@ -1,0 +1,1911 @@
+[
+ {
+  "id": "atm.cloud-types-by-altitude",
+  "topic": "atmosphere",
+  "title": "Cloud classification by altitude (Cirrus, Stratus, Nimbostratus)",
+  "vi": "Cirrus (mây ti) là mây cao, mỏng, trắng; Stratus/Stratocumulus là mây thấp; Nimbostratus (mây vũ tầng) ở tầng thấp–trung, KHÔNG phải mây cao.",
+  "rule": "Cirro- = high (Cirrus: high, thin, white; Cirrostratus); Stratus, Stratocumulus = low; Nimbostratus = low–middle rain cloud (not high)",
+  "questionIds": [
+   "0132dc3edb3f",
+   "1c02da7b4084",
+   "3a5be57c1908"
+  ],
+  "related": [
+   "atm.condensation-forms-clouds"
+  ],
+  "misconceptions": [
+   "Nimbostratus is a high cloud",
+   "Cirrus = sheet covering the sky (that is Stratus)"
+  ],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [
+   "3a5be57c1908"
+  ],
+  "positional": []
+ },
+ {
+  "id": "atm.tornado-vs-cyclone",
+  "topic": "atmosphere",
+  "title": "Tornado vs cyclone are different phenomena",
+  "vi": "Tornado (lốc xoáy) nhỏ, cục bộ, trên đất liền; cyclone (xoáy thuận/bão) quy mô hàng trăm km → hai hiện tượng khác nhau.",
+  "rule": "Tornado ≠ cyclone: tornado = small, short-lived funnel over land; cyclone = large low-pressure storm system",
+  "questionIds": [
+   "02ea6871c676"
+  ],
+  "related": [
+   "atm.coriolis-storm-rotation"
+  ],
+  "misconceptions": [
+   "Tornado and cyclone are synonyms"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.circulation-temperature-pressure",
+  "topic": "atmosphere",
+  "title": "Atmospheric circulation is driven by temperature and pressure differences",
+  "vi": "Khí quyển CÓ hoàn lưu; nguyên nhân cơ bản là chênh lệch nhiệt độ và khí áp giữa các vùng trên bề mặt Trái Đất.",
+  "rule": "Atmosphere circulates; root cause = uneven heating → differences in temperature & air pressure (air moves high → low pressure)",
+  "questionIds": [
+   "07d11336f04c",
+   "1e94c7002845",
+   "af9ceb597a93",
+   "cf4313cf2183",
+   "3e5b8418e709"
+  ],
+  "related": [
+   "atm.solar-radiation-latitude",
+   "atm.coriolis-storm-rotation"
+  ],
+  "misconceptions": [
+   "Main cause is Earth rotation",
+   "Main cause is the greenhouse effect / ocean currents"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ozone-in-stratosphere",
+  "topic": "atmosphere",
+  "title": "Ozone layer is in the stratosphere",
+  "vi": "Tầng ozon nằm trong tầng bình lưu (stratosphere), không phải tầng đối lưu.",
+  "rule": "Ozone layer ⊂ stratosphere (~15–35 km)",
+  "questionIds": [
+   "3722f6446291"
+  ],
+  "related": [
+   "atm.troposphere-weather-lowest"
+  ],
+  "misconceptions": [
+   "Ozone layer is in the troposphere/mesosphere"
+  ],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.troposphere-weather-lowest",
+  "topic": "atmosphere",
+  "title": "Troposphere: lowest layer, where weather occurs",
+  "vi": "Tầng đối lưu (troposphere) là tầng gần mặt đất nhất, nơi xảy ra mưa, gió, sấm sét (thời tiết).",
+  "rule": "Troposphere = lowest layer (0–~12 km), contains almost all weather (rain, wind, lightning)",
+  "questionIds": [
+   "6b3ecb9cbf94",
+   "6c12cdfeb642",
+   "8d938dfc9bd6",
+   "cf6baa6d23a2"
+  ],
+  "related": [
+   "atm.ozone-in-stratosphere",
+   "atm.exosphere-not-airplanes"
+  ],
+  "misconceptions": [
+   "Weather occurs in the ionosphere/thermosphere",
+   "Stratosphere is the layer closest to the surface"
+  ],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.exosphere-not-airplanes",
+  "topic": "atmosphere",
+  "title": "Exosphere is the outermost layer; airliners fly in the troposphere/lower stratosphere",
+  "vi": "Máy bay thương mại bay ~10–12 km (đỉnh tầng đối lưu/đáy bình lưu); tầng ngoài (exosphere) cao >500 km → sai.",
+  "rule": "Airliners cruise ~10–12 km (upper troposphere/lower stratosphere); exosphere starts >~500 km",
+  "questionIds": [
+   "3184f3b7663f"
+  ],
+  "related": [
+   "atm.troposphere-weather-lowest"
+  ],
+  "misconceptions": [
+   "Airplanes fly in the exosphere"
+  ],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.nitrogen-most-abundant",
+  "topic": "atmosphere",
+  "title": "Nitrogen is the most abundant atmospheric gas",
+  "vi": "Khí quyển: N2 ~78%, O2 ~21% → nitrogen nhiều nhất.",
+  "rule": "Atmosphere composition: N₂ ≈ 78% > O₂ ≈ 21% > Ar ≈ 0.9%",
+  "questionIds": [
+   "8a45137f96d9"
+  ],
+  "related": [
+   "atm.greenhouse-gases-co2-ch4"
+  ],
+  "misconceptions": [
+   "Oxygen is the most abundant gas"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.solar-radiation-latitude",
+  "topic": "atmosphere",
+  "title": "Solar radiation decreases toward the poles",
+  "vi": "Càng gần cực, tia nắng càng xiên → bức xạ Mặt Trời nhận được càng ít.",
+  "rule": "Higher latitude → lower sun angle → less solar radiation received",
+  "questionIds": [
+   "1f75d37ac98b"
+  ],
+  "related": [
+   "atm.circulation-temperature-pressure",
+   "atm.sun-heat-by-radiation"
+  ],
+  "misconceptions": [
+   "Circulation makes radiation equal everywhere"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.sun-heat-by-radiation",
+  "topic": "atmosphere",
+  "title": "Earth receives solar energy by radiation",
+  "vi": "Nhiệt từ Mặt Trời truyền đến Trái Đất qua chân không bằng bức xạ (radiation).",
+  "rule": "Sun → Earth heat transfer = radiation (works through vacuum); not conduction/convection",
+  "questionIds": [
+   "ffdb190dbff7"
+  ],
+  "related": [
+   "atm.solar-radiation-latitude"
+  ],
+  "misconceptions": [
+   "Heat arrives by convection/conduction"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.condensation-forms-clouds",
+  "topic": "atmosphere",
+  "title": "Condensation of water vapor forms clouds and rain",
+  "vi": "Nước bốc hơi → hơi nước bay lên tầng cao lạnh → ngưng tụ (condensation) thành mây → nặng rơi xuống thành mưa.",
+  "rule": "Evaporation → rising vapor cools → condensation → clouds → precipitation",
+  "questionIds": [
+   "de816fda309b",
+   "e72f9a61b4bf"
+  ],
+  "related": [
+   "atm.cloud-types-by-altitude",
+   "surf.groundwater-infiltration"
+  ],
+  "misconceptions": [
+   "Clouds form by freezing of vapor",
+   "Rain = H₂ + O₂ reacting in air"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.coriolis-storm-rotation",
+  "topic": "atmosphere",
+  "title": "Coriolis effect: storm rotation by hemisphere",
+  "vi": "Coriolis: bão (xoáy thuận) quay NGƯỢC chiều kim đồng hồ ở Bắc bán cầu, THUẬN chiều ở Nam bán cầu.",
+  "rule": "Cyclones: counterclockwise in Northern Hemisphere, clockwise in Southern Hemisphere (Coriolis)",
+  "questionIds": [
+   "a66cce290c06"
+  ],
+  "related": [
+   "atm.tornado-vs-cyclone"
+  ],
+  "misconceptions": [
+   "Clockwise in the Northern Hemisphere",
+   "Rotation independent of hemisphere"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.vietnam-tropical-monsoon",
+  "topic": "atmosphere",
+  "title": "Vietnam has a tropical monsoon climate",
+  "vi": "Việt Nam thuộc đới khí hậu nhiệt đới gió mùa.",
+  "rule": "Vietnam climate zone = tropical monsoon",
+  "questionIds": [
+   "a7f672da0910"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Sub-equatorial / northern tropical climate"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.plant-gas-exchange",
+  "topic": "atmosphere",
+  "title": "Plant gas exchange: photosynthesis releases O₂; respiration & decay release CO₂",
+  "vi": "Cây thải O2 qua quang hợp (photosynthesis); thải CO2 qua hô hấp (respiration) và phân huỷ xác sau khi chết.",
+  "rule": "Photosynthesis: CO₂ in → O₂ out. Respiration + decomposition of dead plants: CO₂ out (choose the most complete answer)",
+  "questionIds": [
+   "0da4c219c103",
+   "c171bdf4203e"
+  ],
+  "related": [
+   "atm.deforestation-accelerates-climate-change"
+  ],
+  "misconceptions": [
+   "Plants release O₂ by respiration",
+   "Photosynthesis releases CO₂"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.greenhouse-gases-co2-ch4",
+  "topic": "atmosphere",
+  "title": "Main (enhanced) greenhouse gases: CO₂ and CH₄",
+  "vi": "Khí gây/tăng cường hiệu ứng nhà kính (giữ nhiệt khí quyển): CO2 và CH4; N2, O2, Ar không phải.",
+  "rule": "Greenhouse gases that increase heat retention: CO₂ & CH₄ (not N₂, O₂, Ar, He)",
+  "questionIds": [
+   "110cc1d108c5",
+   "4defb5669d61",
+   "677e15c3a6f9",
+   "7d6ddd745787",
+   "2c824d4b98f8",
+   "e08e42dec98d",
+   "ebac28303cdc",
+   "f833155bf992"
+  ],
+  "related": [
+   "atm.greenhouse-effect-definition",
+   "atm.nitrogen-most-abundant"
+  ],
+  "misconceptions": [
+   "N₂/O₂ are greenhouse gases because they are abundant"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.greenhouse-effect-definition",
+  "topic": "atmosphere",
+  "title": "Greenhouse effect = heat trapped by greenhouse gases (not glass buildings)",
+  "vi": "Hiệu ứng nhà kính là sự ấm lên do khí CO2, CH4… giữ bức xạ nhiệt, KHÔNG phải do con người xây nhà kính.",
+  "rule": "Greenhouse effect: GHGs absorb outgoing infrared → atmosphere warms. Nothing to do with glass buildings",
+  "questionIds": [
+   "2473488da06e",
+   "57ddd2e84178",
+   "6804a086f4f2",
+   "6c80c0abad6f",
+   "825ffe3d14bc"
+  ],
+  "related": [
+   "atm.greenhouse-gases-co2-ch4"
+  ],
+  "misconceptions": [
+   "Greenhouse effect caused by glass buildings"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.climate-change-natural-and-human",
+  "topic": "atmosphere",
+  "title": "Climate change has natural causes too (not only human, not only recent)",
+  "vi": "Khí hậu đã biến đổi suốt lịch sử Trái Đất (các kỳ băng hà) do tự nhiên → BĐKH KHÔNG hoàn toàn do con người và KHÔNG chỉ mới xảy ra gần đây.",
+  "rule": "Climate changed throughout Earth history (ice ages) → \"entirely human\" = FALSE; \"only recent, since fossil fuels\" = FALSE",
+  "questionIds": [
+   "0ada7c4303da",
+   "5ad92ffb2f81",
+   "76af4a347856",
+   "afe0d82c923f",
+   "d33d2c9d3357",
+   "029a53755638",
+   "28ad22675218",
+   "42b71a78510b",
+   "b3be27fcc3a6"
+  ],
+  "related": [
+   "atm.unfccc-climate-change-definition"
+  ],
+  "misconceptions": [
+   "Climate change is entirely human-caused",
+   "Climate change started with fossil fuels"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.unfccc-climate-change-definition",
+  "topic": "atmosphere",
+  "title": "UNFCCC Article 1 definition of climate change",
+  "vi": "UNFCCC Điều 1: BĐKH là thay đổi khí hậu do con người trực tiếp/gián tiếp làm thay đổi thành phần khí quyển, BỔ SUNG cho biến động tự nhiên.",
+  "rule": "UNFCCC Art.1: change attributed directly or indirectly to human activity altering atmospheric composition, IN ADDITION TO natural variability",
+  "questionIds": [
+   "3589478365ea",
+   "74d5ce175236",
+   "cec0e64c8939",
+   "e607ea5b069a",
+   "f489c3e0f6ae"
+  ],
+  "related": [
+   "atm.climate-change-natural-and-human"
+  ],
+  "misconceptions": [
+   "\"Entirely caused by human activities\"",
+   "\"Entirely natural\" / \"unknown causes\""
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.climate-change-cannot-be-fully-prevented",
+  "topic": "atmosphere",
+  "title": "Climate change cannot be completely prevented",
+  "vi": "BĐKH không thể ngăn chặn hoàn toàn, chỉ có thể giảm nhẹ (mitigation) và thích ứng (adaptation).",
+  "rule": "Climate change: mitigate + adapt; cannot be completely prevented",
+  "questionIds": [
+   "419a4d6845bd",
+   "721204c7a0d1",
+   "bfca70fb3cb4",
+   "d7a5295b76a2"
+  ],
+  "related": [
+   "atm.renewable-energy-reduces-ghg"
+  ],
+  "misconceptions": [
+   "Climate change can be completely prevented"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.climate-change-sea-level-rise",
+  "topic": "atmosphere",
+  "title": "Consequence of climate change: polar ice melt → sea-level rise",
+  "vi": "Hệ quả BĐKH: băng ở cực tan → nước biển dâng (không phải núi lửa, thiên thạch).",
+  "rule": "Climate change → polar ice melting → sea-level rise (volcanoes/meteorites are not consequences)",
+  "questionIds": [
+   "260d245b93ce",
+   "b799030d2d8c",
+   "d78d981c904a",
+   "f4be6ed7b5d5"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Volcanic eruptions / meteorite impacts are consequences"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.deforestation-accelerates-climate-change",
+  "topic": "atmosphere",
+  "title": "Deforestation accelerates climate change",
+  "vi": "Phá rừng làm giảm hấp thụ CO2 → đẩy nhanh BĐKH; trồng rừng thì ngược lại (lập luận \"gỗ chứa carbon sinh CO2\" là bẫy).",
+  "rule": "Deforestation ↓ CO₂ uptake → accelerates climate change; planting forests helps (trap: \"wood carbon makes CO₂\")",
+  "questionIds": [
+   "3b0415e65a61",
+   "b5cc814c68fa",
+   "75c1b6fe4d4a",
+   "b31aa4ca6b96",
+   "bb847af686ac"
+  ],
+  "related": [
+   "atm.plant-gas-exchange"
+  ],
+  "misconceptions": [
+   "Planting forests worsens the greenhouse effect"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.coal-increases-ghg",
+  "topic": "atmosphere",
+  "title": "Burning coal increases greenhouse gas emissions",
+  "vi": "Đốt/tiêu thụ năng lượng than thải CO2 → tăng phát thải khí nhà kính (không làm mát, không làm sạch không khí).",
+  "rule": "Coal combustion → CO₂ → more GHG emissions (not cooling, not air purification)",
+  "questionIds": [
+   "1b01adb9ef7d",
+   "a009827f5e0e",
+   "b53f08790fed",
+   "bde0c1515cfe",
+   "da21fcdecc63"
+  ],
+  "related": [
+   "atm.renewable-energy-reduces-ghg",
+   "atm.renewable-vs-nonrenewable-resources"
+  ],
+  "misconceptions": [
+   "Carbon purifies the air",
+   "CO₂ lowers Earth temperature"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.renewable-energy-reduces-ghg",
+  "topic": "atmosphere",
+  "title": "Using renewable energy = reducing greenhouse gas emissions",
+  "vi": "Dùng năng lượng tái tạo giúp GIẢM phát thải khí nhà kính, không \"ngăn chặn hoàn toàn\" hiệu ứng nhà kính.",
+  "rule": "Renewable energy → reduces GHG emissions (does NOT completely eliminate the greenhouse effect)",
+  "questionIds": [
+   "10f15a54ce81",
+   "95cecf47d821",
+   "ade779d76936",
+   "b95b2ed0fe90",
+   "df5e2645cdc5"
+  ],
+  "related": [
+   "atm.coal-increases-ghg",
+   "atm.ce-renewable-energy"
+  ],
+  "misconceptions": [
+   "Renewables completely prevent the greenhouse effect",
+   "Only economic benefit"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.energy-efficiency-benefits",
+  "topic": "atmosphere",
+  "title": "Efficient energy use: protects environment, cuts GHGs, mitigates climate change",
+  "vi": "Sử dụng năng lượng tiết kiệm, hiệu quả: bảo vệ môi trường + giảm khí nhà kính + giảm nhẹ BĐKH → chọn đáp án đầy đủ nhất/\"All of the above\".",
+  "rule": "Energy efficiency → all three: protect environment, reduce GHG emissions, mitigate climate-change impacts (pick the most complete option)",
+  "questionIds": [
+   "9ac7ac415e07",
+   "27a473570177",
+   "9d3451425e07",
+   "cd3dc15a8638",
+   "dfca28bdb98f"
+  ],
+  "related": [
+   "atm.renewable-energy-reduces-ghg"
+  ],
+  "misconceptions": [
+   "Picking only one partial benefit"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "dfca28bdb98f"
+  ]
+ },
+ {
+  "id": "atm.renewable-vs-nonrenewable-resources",
+  "topic": "other",
+  "title": "Renewable vs non-renewable resources (solar/wind vs oil & gas)",
+  "vi": "Dầu khí (petroleum) cần hàng triệu năm để hình thành → không tái tạo; mặt trời, gió, sóng, nước ngầm tái tạo được. Than/dầu KHÔNG tái tạo dù hình thành \"liên tục\".",
+  "rule": "Non-renewable = takes millions of years to form: petroleum (oil & gas), coal. Renewable: solar, wind, waves, groundwater. Nuclear ≠ renewable",
+  "questionIds": [
+   "10abe419a453",
+   "1aeaefeee496",
+   "484d8bb6e9fd",
+   "77b279a6443f",
+   "89c50700958c",
+   "1debdbb74e8d",
+   "b396a143f39f",
+   "531bca0b9a9e",
+   "845a37a251c7",
+   "14bb2b1a6301",
+   "af7b9695edb4",
+   "eed0333568de"
+  ],
+  "related": [
+   "atm.coal-increases-ghg",
+   "atm.ce-renewable-energy"
+  ],
+  "misconceptions": [
+   "Coal/oil are renewable because geological processes continue",
+   "Groundwater is non-renewable"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-vinamilk-3r",
+  "topic": "other",
+  "title": "Vinamilk circular model: 3R Reduce – Reuse – Recycle",
+  "vi": "Vinamilk áp dụng 3R: Reduce – Reuse – Recycle; KHÔNG có \"Dispose\" (thải bỏ).",
+  "rule": "Vinamilk = 3R: Reduce–Reuse–Recycle (no \"Dispose\")",
+  "questionIds": [
+   "018c978a5198",
+   "75f5391f8caf",
+   "77122e500bb1",
+   "7ecb046cd47a",
+   "c1d0955415dc"
+  ],
+  "related": [
+   "atm.ce-heineken"
+  ],
+  "misconceptions": [
+   "Recycle–Reuse–Dispose"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-heineken",
+  "topic": "other",
+  "title": "Heineken circular model: water circularity – reuse – renewable energy",
+  "vi": "Heineken giảm CO2 bằng: tuần hoàn nước – tái sử dụng – sản xuất năng lượng tái tạo.",
+  "rule": "Heineken = Water circularity – Reuse – Renewable energy production",
+  "questionIds": [
+   "6edb5cd09c8e",
+   "7e723aa2fddc"
+  ],
+  "related": [
+   "atm.ce-vinamilk-3r"
+  ],
+  "misconceptions": [
+   "Redesign–Refurbish–Dispose"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-climate-program-not-core-policy",
+  "topic": "other",
+  "title": "National Climate Change Program is not Vietnam's core CE policy",
+  "vi": "Chương trình quốc gia về BĐKH KHÔNG phải chính sách cốt lõi về kinh tế tuần hoàn (KTTH được quy định trong Luật BVMT 2020, EPR).",
+  "rule": "Core CE policy = LEP 2020 / EPR, not the National Climate Change Program",
+  "questionIds": [
+   "0d12d5689a43",
+   "26e1d2fe7b1a"
+  ],
+  "related": [
+   "atm.ce-epr",
+   "atm.ce-lep2020-definition"
+  ],
+  "misconceptions": [
+   "Climate program is the core CE policy"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-vac-first-model",
+  "topic": "other",
+  "title": "VAC (Garden–Pond–Livestock): Vietnam's first intentional circular model, in agriculture",
+  "vi": "Mô hình VAC (Vườn – Ao – Chuồng) là mô hình KTTH có chủ đích đầu tiên ở VN, áp dụng trong nông nghiệp; không phải Lúa–Cá.",
+  "rule": "VAC = first intentional waste-reuse CE model in Vietnam = CE applied in agriculture (not Rice–Fish, not Vinamilk)",
+  "questionIds": [
+   "0d4cfebac07e",
+   "27785ad14a2f",
+   "32bcfb453e19",
+   "45c8b24dc866",
+   "7163216001be",
+   "f4a097f35f92",
+   "046391e84c34",
+   "6f30bd45ddf9",
+   "ad12ac8eface",
+   "e0d1e87cd01a"
+  ],
+  "related": [
+   "atm.ce-core-goals"
+  ],
+  "misconceptions": [
+   "Rice–Fish was the first model",
+   "VAC is a linear/industrial model"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-design-first",
+  "topic": "other",
+  "title": "Design stage comes first in the circular economy",
+  "vi": "KTTH ưu tiên khâu THIẾT KẾ (trước tái chế) vì thiết kế quyết định khả năng tái chế, tái sử dụng của sản phẩm.",
+  "rule": "Design first (before recycling): design determines recyclability & reusability",
+  "questionIds": [
+   "0e04de4b6c6b",
+   "725f4db5012e",
+   "a4b64ea501d7",
+   "e7d3b67e0180",
+   "602825908488",
+   "8aee0399f5f8",
+   "9adb475db270",
+   "f9e2f7f9f9ec"
+  ],
+  "related": [
+   "atm.ce-core-goals"
+  ],
+  "misconceptions": [
+   "CE prioritizes recycling over design",
+   "Design matters because it lowers price/cost"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-lep2020-definition",
+  "topic": "other",
+  "title": "CE definition & goal under the 2020 Law on Environmental Protection",
+  "vi": "Luật BVMT 2020: KTTH là mô hình trong đó thiết kế, sản xuất, tiêu dùng, dịch vụ nhằm giảm khai thác nguyên liệu, kéo dài vòng đời sản phẩm, hạn chế chất thải, giảm tác động xấu đến môi trường — KHÔNG phải \"loại bỏ hoàn toàn chất thải\".",
+  "rule": "LEP 2020: design+production+consumption+services → reduce extraction, extend life cycle, limit waste, reduce negative impacts. NOT \"completely eliminate waste\", NOT profit/competitiveness",
+  "questionIds": [
+   "0e732f0c233f",
+   "4de6ba520551",
+   "b4cfcb6f8911",
+   "d07d7baae588",
+   "727adf7d9701",
+   "9fed0de7bfed",
+   "ce1267c7e44e",
+   "847e235dcc1e",
+   "a99ef15b0b33"
+  ],
+  "related": [
+   "atm.ce-first-legislated-2020",
+   "atm.ce-core-goals"
+  ],
+  "misconceptions": [
+   "CE = completely eliminating waste",
+   "Goal = cut costs / increase competitiveness"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-first-legislated-2020",
+  "topic": "other",
+  "title": "CE was introduced in the 2020 (not 2014) Law on Environmental Protection",
+  "vi": "Khái niệm KTTH lần đầu được quy định trong Luật BVMT 2020, không phải Luật 2014.",
+  "rule": "CE concept first in LEP 2020, not LEP 2014",
+  "questionIds": [
+   "1f59118ae0e4",
+   "3d6ad742d87d"
+  ],
+  "related": [
+   "atm.ce-lep2020-definition"
+  ],
+  "misconceptions": [
+   "CE was in the 2014 law"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-vs-linear-characteristics",
+  "topic": "other",
+  "title": "Circular vs linear economy characteristics (service-oriented vs product-centered)",
+  "vi": "KTTH: hướng dịch vụ (thuê/chia sẻ), tối đa hoá lợi ích môi trường & giá trị tài nguyên, dài hạn. Kinh tế tuyến tính: hướng sản phẩm, lợi nhuận ngắn hạn, chỉ \"giảm thiểu tác động môi trường\".",
+  "rule": "CE = service-oriented, maximize environmental benefits & resource value, long-term. Linear = product-centered, short-term profit, (merely) reducing environmental impacts",
+  "questionIds": [
+   "169ddddfa8fd",
+   "3610af104723",
+   "21410c655830",
+   "ea4a61dfa6e9",
+   "1a880596bc5e",
+   "2279333f4a62",
+   "786cb58b37f0",
+   "ac88eec05509",
+   "26a6d29e0d8e"
+  ],
+  "related": [
+   "atm.ce-core-goals"
+  ],
+  "misconceptions": [
+   "\"Reducing environmental impacts\" is the CE characteristic (in the LMS table it is linear)",
+   "Linear economy is service-oriented"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-core-goals",
+  "topic": "other",
+  "title": "Core goals of CE: reduce resource extraction, extend product life, reduce waste",
+  "vi": "Đặc điểm/mục tiêu cốt lõi KTTH: giảm khai thác nguyên liệu mới, kéo dài vòng đời sản phẩm, giảm phát sinh chất thải; tăng sản phẩm dùng một lần là TRÁI nguyên tắc.",
+  "rule": "CE: reduce raw-material extraction + extend product life + reduce waste generation; single-use / fast consumption / max exploitation = opposite",
+  "questionIds": [
+   "3445037f9ad1",
+   "99464458a7c2",
+   "a538ab0cb494",
+   "c306ce8dfc4c",
+   "c4ce9983d09a",
+   "be9d2c5e024c",
+   "5751d37e8f47",
+   "5846334ed8ea",
+   "f012977d61c5",
+   "1e5694370233",
+   "5ec033656a0e",
+   "7a8781e72f80",
+   "fce2b7c7c78f"
+  ],
+  "related": [
+   "atm.ce-lep2020-definition",
+   "atm.ce-price-not-goal",
+   "atm.ce-vs-linear-characteristics"
+  ],
+  "misconceptions": [
+   "Single-use products \"circulate\" the cycle",
+   "CE accelerates production"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-price-not-goal",
+  "topic": "other",
+  "title": "Price/cost minimization is NOT a CE goal or success condition",
+  "vi": "Giảm giá tối đa / chỉ tập trung cạnh tranh về giá KHÔNG phải mục tiêu hay điều kiện thành công của KTTH (KTTH cân bằng lợi ích doanh nghiệp và môi trường).",
+  "rule": "NOT a CE goal/condition: minimizing prices / focusing only on price competition. Conditions = business benefit + environmental protection + sustainable development",
+  "questionIds": [
+   "34a9bf2ce741",
+   "5423c6da7938",
+   "c01d9788a2cb",
+   "f8388f7b26a9",
+   "7b1bbd6e49fe",
+   "8ee8f403e325",
+   "9c7edfa0f790",
+   "aeea0de196c3"
+  ],
+  "related": [
+   "atm.ce-core-goals"
+  ],
+  "misconceptions": [
+   "Lowest price is a CE objective"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-butterfly-biological-cycle",
+  "topic": "other",
+  "title": "Butterfly diagram: biological cycle = fully biodegradable materials",
+  "vi": "Chu trình sinh học (sơ đồ cánh bướm): vật liệu/chất thải hữu cơ phân huỷ sinh học hoàn toàn và trở về tự nhiên; chất thải không phân huỷ lưu trữ lâu dài KHÔNG thuộc chu trình này.",
+  "rule": "Biological cycle = biodegradable/organic materials decompose and return to nature (e.g., biodegradation of organic waste, anaerobic digestion)",
+  "questionIds": [
+   "35faab65f453",
+   "4cc476aaf8bd",
+   "92e016be19ad",
+   "49823feb4880",
+   "58b2efd2ec1d",
+   "7fa99c02a0fd",
+   "9e2e3c8d8424",
+   "a4ee13821205",
+   "e18b1aabdf8a",
+   "f82f1ea799da",
+   "fdfa274a863c",
+   "9313b29c030d",
+   "bbea92c2a3b6"
+  ],
+  "related": [
+   "atm.ce-butterfly-technical-cycle"
+  ],
+  "misconceptions": [
+   "Biological cycle includes stored non-biodegradable waste",
+   "Recycling/refurbishing are biological"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-butterfly-technical-cycle",
+  "topic": "other",
+  "title": "Butterfly diagram: two cycles; technical cycle = recycle, remanufacture, refurbish",
+  "vi": "Sơ đồ cánh bướm có 2 chu trình: sinh học và kỹ thuật; chu trình kỹ thuật gồm tái chế, tái sản xuất, tân trang vật liệu kỹ thuật.",
+  "rule": "Butterfly diagram = biological + technical cycles; technical = recycling, remanufacturing, refurbishing (not anaerobic digestion/biomass energy)",
+  "questionIds": [
+   "25f539d37b04",
+   "7e79b3032672",
+   "9677cc3a5a2a",
+   "cd6532e7e231"
+  ],
+  "related": [
+   "atm.ce-butterfly-biological-cycle"
+  ],
+  "misconceptions": [
+   "Anaerobic digestion is technical"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-renewable-energy",
+  "topic": "other",
+  "title": "Renewable energy is part of / prioritized in the circular economy",
+  "vi": "KTTH ưu tiên năng lượng tái tạo (mặt trời, gió); dùng năng lượng tái tạo là một hoạt động quan trọng của KTTH → True.",
+  "rule": "CE prioritizes renewable energy (solar, wind); using renewables = a CE activity (TRUE)",
+  "questionIds": [
+   "181275ac7aa5",
+   "35dbc29c2ece",
+   "7061210dba98",
+   "853ced666730",
+   "92cf1f014ba6",
+   "d58353e0ba7b",
+   "5d7dc0aa6efd",
+   "686e0253d514",
+   "d4dd7bb9daf6",
+   "82b5b25e11c5"
+  ],
+  "related": [
+   "atm.renewable-energy-reduces-ghg",
+   "atm.renewable-vs-nonrenewable-resources"
+  ],
+  "misconceptions": [
+   "\"Depends on the model\"",
+   "Nuclear/wood/coal prioritized"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-epr",
+  "topic": "other",
+  "title": "Extended Producer Responsibility (EPR): Vietnam's CE-related policy",
+  "vi": "EPR (trách nhiệm mở rộng của nhà sản xuất) là chính sách VN liên quan trực tiếp KTTH: nhà sản xuất/nhập khẩu chịu trách nhiệm môi trường suốt vòng đời sản phẩm.",
+  "rule": "EPR (LEP 2020) = producers/importers responsible across the whole product life cycle; the policy directly tied to CE",
+  "questionIds": [
+   "07ffb87dcc67",
+   "8164b0ca1e07",
+   "1a4e1c760d72",
+   "dd18640c0282"
+  ],
+  "related": [
+   "atm.ce-pro-vietnam",
+   "atm.ce-climate-program-not-core-policy"
+  ],
+  "misconceptions": [
+   "TCVN 9351:2012 / land-use planning is the CE policy"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.ce-pro-vietnam",
+  "topic": "other",
+  "title": "PRO Vietnam: intermediary of member producers for EPR recycling",
+  "vi": "PRO Vietnam là tổ chức trung gian của các nhà sản xuất thành viên để cùng thực hiện tái chế theo EPR (không phải cơ quan nhà nước).",
+  "rule": "PRO Vietnam = intermediary organization of member producers implementing recycling (not a ministry/provincial agency)",
+  "questionIds": [
+   "3bc2846738f4",
+   "6db5659a13a5",
+   "6e547a39839d"
+  ],
+  "related": [
+   "atm.ce-epr"
+  ],
+  "misconceptions": [
+   "PRO Vietnam represents the Ministry/government"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.vietnam-plastic-top10",
+  "topic": "other",
+  "title": "Vietnam is in the top 10 for plastic waste leakage (not #1)",
+  "vi": "Việt Nam thuộc top 10 nước thải/rò rỉ rác nhựa ra biển nhiều nhất, KHÔNG đứng thứ nhất.",
+  "rule": "Vietnam = top-10 plastic-waste discharger, not ranked first",
+  "questionIds": [
+   "36d52e18a527",
+   "4a5ec0453a6f",
+   "81539490536d",
+   "b7bb245ee8e1",
+   "a3b9e1363f9c",
+   "d23bd4187761"
+  ],
+  "related": [
+   "atm.hcmc-waste-collection"
+  ],
+  "misconceptions": [
+   "Vietnam ranks first"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.hcmc-waste-collection",
+  "topic": "other",
+  "title": "HCMC waste collection rate in 2019 was > 90%",
+  "vi": "Tỉ lệ thu gom rác thải TP.HCM năm 2019 > 90% → \"dưới 70%\" là sai.",
+  "rule": "HCMC 2019 waste collection > 90%",
+  "questionIds": [
+   "15ba9cf0f2f8",
+   "ffd7f519e004",
+   "67920736c98c",
+   "b1e23bfd2edc",
+   "f038357a1f63"
+  ],
+  "related": [
+   "atm.vietnam-plastic-top10"
+  ],
+  "misconceptions": [
+   "Below 70%"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-definition",
+  "topic": "surface",
+  "title": "Weathering = physical breakdown + chemical alteration of rocks at the surface",
+  "vi": "Phong hoá là sự phá huỷ vật lý và biến đổi hoá học của đá tại bề mặt Trái Đất (tại chỗ); vận chuyển là xói mòn, không phải phong hoá.",
+  "rule": "Weathering = in-place physical breakdown & chemical alteration; ≠ erosion/transport (water, wind, gravity)",
+  "questionIds": [
+   "89f9b9e9a0bc",
+   "f57e52d78ab4",
+   "8e006aeedff4"
+  ],
+  "related": [
+   "surf.weathering-causes"
+  ],
+  "misconceptions": [
+   "Weathering = transport by wind/water/gravity"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-causes",
+  "topic": "surface",
+  "title": "Weathering agents: mechanical, chemical and biological",
+  "vi": "Nguyên nhân phong hoá đầy đủ nhất: cơ học (vật lý), hoá học và sinh học.",
+  "rule": "Weathering types/causes = mechanical + chemical + biological (most complete)",
+  "questionIds": [
+   "02242ffd04e1",
+   "7b2938a98ea4"
+  ],
+  "related": [
+   "surf.weathering-definition"
+  ],
+  "misconceptions": [
+   "Only chemical + biological"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.chemical-weathering-three-processes",
+  "topic": "surface",
+  "title": "Chemical weathering: dissolution, oxidation, hydrolysis",
+  "vi": "Phong hoá hoá học có 3 quá trình chính: hoà tan (dissolution), oxy hoá (oxidation), thuỷ phân (hydrolysis).",
+  "rule": "3 main chemical weathering processes: dissolution, oxidation, hydrolysis",
+  "questionIds": [
+   "653ba5237a13",
+   "9f2dffc79dba",
+   "a08d3b1f8ecc"
+  ],
+  "related": [
+   "surf.oxygen-in-weathering-lms"
+  ],
+  "misconceptions": [
+   "Reduction–oxidation / acid–base–neutral"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mechanical-weathering",
+  "topic": "surface",
+  "title": "Mechanical weathering: breaking without chemical change (incl. crystal growth)",
+  "vi": "Phong hoá cơ học: đá vỡ vụn thành mảnh nhỏ mà KHÔNG đổi thành phần hoá học; tinh thể (băng, muối) lớn lên trong khe nứt → phong hoá cơ học.",
+  "rule": "Mechanical = fragmentation without changing chemical composition; crystal growth (frost/salt wedging) is mechanical",
+  "questionIds": [
+   "6e5bd9926b21",
+   "aec7badd8b0c",
+   "d280f58a7b9b",
+   "87d596f02126"
+  ],
+  "related": [
+   "surf.mechanical-weathering-climate"
+  ],
+  "misconceptions": [
+   "Crystal growth is chemical weathering"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mechanical-weathering-climate",
+  "topic": "surface",
+  "title": "Mechanical weathering is strongest in arid (large day–night ΔT) or freeze–thaw climates",
+  "vi": "Phong hoá cơ học mạnh nhất ở khí hậu khô hạn chênh lệch nhiệt ngày–đêm lớn hoặc khí hậu lạnh có đóng băng–tan băng.",
+  "rule": "Mechanical weathering max: arid with big daily temperature swings, or cold with freeze–thaw cycles (not humid tropics)",
+  "questionIds": [
+   "90aca2ead0c0",
+   "b79db3d97ecf"
+  ],
+  "related": [
+   "surf.weathering-hot-humid",
+   "surf.mechanical-weathering"
+  ],
+  "misconceptions": [
+   "Mechanical weathering is strongest in humid tropics"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-hot-humid",
+  "topic": "surface",
+  "title": "Weathering (esp. chemical) intensifies in hot, humid climates",
+  "vi": "Phong hoá (nhất là hoá học) mạnh nhất khi nóng và nhiều nước: từ lạnh khô → nóng ẩm mưa nhiều, cường độ và sản phẩm phong hoá đều tăng; laterit hình thành ở nhiệt đới ẩm.",
+  "rule": "Heat + water → faster chemical weathering; cold-dry → hot-humid: degree AND products increase; laterite (Fe–Al oxides) in humid tropics. \"Strongest in cold dry\" = FALSE",
+  "questionIds": [
+   "017eb813f6f2",
+   "528985d4f0b8",
+   "74482ebbc39d",
+   "be10453e113b",
+   "858c5ef7243a",
+   "c510f8121cdc",
+   "dc448e2a18e9",
+   "a75ecc394058"
+  ],
+  "related": [
+   "surf.mechanical-weathering-climate",
+   "surf.weathering-factors"
+  ],
+  "misconceptions": [
+   "Weathering strongest in harsh cold dry climates"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-factors",
+  "topic": "surface",
+  "title": "Weathering depends on several factors (time, climate, rock, relief), not climate alone",
+  "vi": "Phong hoá chịu ảnh hưởng của thời gian và khí hậu, cùng loại đá, địa hình, sinh vật → khí hậu KHÔNG phải yếu tố duy nhất.",
+  "rule": "Weathering factors: time, climate, rock type, topography, organisms → \"climate is the only factor\" = FALSE",
+  "questionIds": [
+   "26773a9b098c",
+   "4da592645e65",
+   "9bd2057f850a",
+   "af59b5ed61c2"
+  ],
+  "related": [
+   "surf.weathering-hot-humid"
+  ],
+  "misconceptions": [
+   "Climate is the only factor"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.oxygen-in-weathering-lms",
+  "topic": "surface",
+  "title": "Role of oxygen in weathering (LMS key quirk)",
+  "vi": "Khoá LMS: câu \"Oxy không tham gia mọi quá trình phong hoá\" → chọn FALSE. Về khoa học, phong hoá cơ học/hoà tan không cần oxy (câu đó đúng).",
+  "rule": "Science: oxygen acts in oxidation only, not in all weathering. LMS key treats the statement as FALSE (exam: answer False)",
+  "questionIds": [
+   "4d82e725aa26",
+   "56853949ee24"
+  ],
+  "related": [
+   "surf.chemical-weathering-three-processes"
+  ],
+  "misconceptions": [
+   "Oxygen participates in every weathering process"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [
+   "4d82e725aa26",
+   "56853949ee24"
+  ],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-crust",
+  "topic": "surface",
+  "title": "Weathering crust = thin outer continental layer of in-situ weathering products",
+  "vi": "Vỏ phong hoá: lớp mỏng ngoài cùng của vỏ lục địa gồm sản phẩm phong hoá tại chỗ.",
+  "rule": "Weathering crust = in-situ weathering products on continental crust (not ocean floor sediments)",
+  "questionIds": [
+   "22492391bd32"
+  ],
+  "related": [
+   "surf.weathering-definition"
+  ],
+  "misconceptions": [
+   "Ocean floor / oceanic crust is the weathering crust"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cementation",
+  "topic": "surface",
+  "title": "Cementation: precipitated minerals bind sediment grains",
+  "vi": "Gắn kết (cementation): khoáng chất hoà tan trong nước kết tủa trong lỗ rỗng, dán các hạt trầm tích lại; khác nén chặt (compaction).",
+  "rule": "Cementation = dissolved minerals precipitate and glue grains; compaction = squeezing out water",
+  "questionIds": [
+   "3d6e9cfb57e5",
+   "907c12eddbfd"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Cementation = compaction"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-infiltration",
+  "topic": "surface",
+  "title": "Rainwater recharges groundwater by infiltration",
+  "vi": "Nước mưa bổ cập nước ngầm qua quá trình thấm (infiltration).",
+  "rule": "Recharge = infiltration",
+  "questionIds": [
+   "dda5e772375e"
+  ],
+  "related": [
+   "surf.unsaturated-zone-vertical-flow"
+  ],
+  "misconceptions": [
+   "Condensation/adsorption recharges groundwater"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-pollution-wastewater",
+  "topic": "surface",
+  "title": "Untreated wastewater pollutes groundwater",
+  "vi": "Nước thải chưa xử lý thấm xuống là nguồn ô nhiễm nước ngầm phổ biến → True.",
+  "rule": "Untreated wastewater = common groundwater pollution source",
+  "questionIds": [
+   "edb13b85c335"
+  ],
+  "related": [
+   "surf.groundwater-infiltration"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.unsaturated-zone-vertical-flow",
+  "topic": "surface",
+  "title": "In the unsaturated zone water moves mainly vertically",
+  "vi": "Trong đới thông khí (unsaturated zone), nước chủ yếu thấm thẳng đứng xuống mực nước ngầm.",
+  "rule": "Unsaturated (vadose) zone: water moves mainly downward",
+  "questionIds": [
+   "80214ebfdbd6"
+  ],
+  "related": [
+   "surf.groundwater-infiltration",
+   "surf.hydraulic-gradient"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.surface-water-sources",
+  "topic": "surface",
+  "title": "Surface flow is fed by rain, groundwater and snow/ice melt",
+  "vi": "Dòng chảy mặt được cấp bởi mưa, nước ngầm, băng tuyết tan → \"hoàn toàn do mưa\" là sai.",
+  "rule": "Surface water not 100% rainfall: also baseflow (groundwater) and melt",
+  "questionIds": [
+   "270232106924"
+  ],
+  "related": [],
+  "misconceptions": [
+   "All surface water comes from rain"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.hydraulic-gradient",
+  "topic": "surface",
+  "title": "Groundwater flows from high to low hydraulic head, driven by gravity",
+  "vi": "Gradient thuỷ lực bản chất là trọng lực; nước chảy từ nơi thế năng/gradient thuỷ lực cao đến thấp (khoá LMS).",
+  "rule": "Hydraulic gradient = gravity (head difference); water flows high → low hydraulic head",
+  "questionIds": [
+   "293158700e6f",
+   "2b3068a4a70e"
+  ],
+  "related": [
+   "surf.unsaturated-zone-vertical-flow"
+  ],
+  "misconceptions": [
+   "Water flows from low to high gradient",
+   "Flows warm → cold"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.saturated-soil-landslide",
+  "topic": "surface",
+  "title": "Water-saturated soil slides because friction and cohesion drop",
+  "vi": "Đất bão hoà nước dễ trượt vì ma sát và lực dính giữa các hạt giảm.",
+  "rule": "Saturation → ↓ friction & cohesion → mass movement",
+  "questionIds": [
+   "4fa81bd3b373"
+  ],
+  "related": [
+   "surf.rockfall-prevention"
+  ],
+  "misconceptions": [
+   "Soil becomes lighter / more compact"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.rockfall-prevention",
+  "topic": "surface",
+  "title": "Rockfall prevention along roads: mesh, traps, shotcrete (all)",
+  "vi": "Chống đá rơi ven đường: lưới, bẫy đá rơi, phun vữa xi măng → chọn \"All of the above\".",
+  "rule": "All listed methods (mesh, rockfall traps, cement spraying) are effective",
+  "questionIds": [
+   "9756d1140584"
+  ],
+  "related": [
+   "surf.saturated-soil-landslide"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "9756d1140584"
+  ]
+ },
+ {
+  "id": "surf.topographic-map",
+  "topic": "surface",
+  "title": "Topographic map = contour lines showing elevation distribution and slopes",
+  "vi": "Bản đồ địa hình là tập hợp các đường đồng mức, cho biết phân bố độ cao địa hình và giúp khoanh vùng độ dốc.",
+  "rule": "Topographic map = collection of contour lines → elevation distribution, slope zones (not geology)",
+  "questionIds": [
+   "1c4f1ce338b0",
+   "2412eaea5449",
+   "4b0bb7b88714"
+  ],
+  "related": [
+   "surf.topography-vs-elevation"
+  ],
+  "misconceptions": [
+   "Topographic map shows geological distribution / construction info"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.topography-vs-elevation",
+  "topic": "surface",
+  "title": "Topography (shape of surface) ≠ elevation (height of a point)",
+  "vi": "Địa hình (topography) là hình dạng chung của bề mặt; cao độ (elevation) là con số độ cao một điểm → hai khái niệm khác nhau.",
+  "rule": "Topography = general shape of surface features; elevation = height value of a point",
+  "questionIds": [
+   "819c3b6f1d25",
+   "9269d047b0dd"
+  ],
+  "related": [
+   "surf.topographic-map",
+   "surf.elevation-datum"
+  ],
+  "misconceptions": [
+   "Elevation and topography are the same"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.elevation-datum",
+  "topic": "surface",
+  "title": "Absolute elevation is measured from mean sea level (≠ height above ground)",
+  "vi": "Cao độ tuyệt đối tính từ mực nước biển trung bình; chiều cao tính từ mặt đất → khác gốc, không so sánh trực tiếp.",
+  "rule": "Elevation datum = mean sea level; height datum = ground → not directly comparable",
+  "questionIds": [
+   "f53bd507b18b",
+   "dbb79033fb90"
+  ],
+  "related": [
+   "surf.elevation-calculation"
+  ],
+  "misconceptions": [
+   "Elevation is measured from ground surface"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.elevation-calculation",
+  "topic": "surface",
+  "title": "Computing elevation: ground elevation + floor height (+ body height)",
+  "vi": "Cao độ = cao độ mặt đất + độ cao sàn (+ chiều cao người nếu hỏi đỉnh đầu). Hỏi bàn chân → không cộng chiều cao người.",
+  "rule": "Elevation of point = ground elevation + floor height (+ person height only for top of head)",
+  "questionIds": [
+   "47937394e25a",
+   "706e091bcfcf",
+   "a673d15612bc",
+   "e879dc98081d"
+  ],
+  "related": [
+   "surf.elevation-datum"
+  ],
+  "misconceptions": [
+   "Adding body height when asked for feet"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.deformation-tectonic",
+  "topic": "geophysics",
+  "title": "Deformation = change in shape/size of rock caused by tectonic activity",
+  "vi": "Biến dạng là mọi thay đổi hình dạng/kích thước ban đầu của khối đá do hoạt động kiến tạo.",
+  "rule": "Deformation ← tectonic forces (not Coriolis, rotation, exfoliation)",
+  "questionIds": [
+   "0f53276c0a34"
+  ],
+  "related": [
+   "geo.deformation-types"
+  ],
+  "misconceptions": [
+   "Caused by Earth rotation / Coriolis"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.deformation-types",
+  "topic": "geophysics",
+  "title": "Elastic vs ductile vs fracture (brittle) deformation",
+  "vi": "Đàn hồi: trở lại hình dạng ban đầu khi dỡ tải; dẻo: không trở lại nhưng không vỡ (uốn nếp); phá huỷ: vượt cả giới hạn đàn hồi và dẻo → vỡ. Đàn hồi ≠ phá huỷ.",
+  "rule": "Elastic = fully recovers; ductile = permanent, bends without breaking (folds); fracture = beyond elastic AND ductile limits → breaks",
+  "questionIds": [
+   "860a3a36215b",
+   "14ebeb47fdbf",
+   "25c61058c5d0",
+   "53f124a0e34c",
+   "766c984bbbe5"
+  ],
+  "related": [
+   "geo.deformation-tectonic"
+  ],
+  "misconceptions": [
+   "Fracture and elastic deformation are the same",
+   "Bending without breaking is brittle"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continents-still-moving",
+  "topic": "geophysics",
+  "title": "Continents are still moving (no equilibrium)",
+  "vi": "Các lục địa vẫn đang di chuyển (vài cm/năm), chưa đạt cân bằng.",
+  "rule": "Plates/continents still move a few cm/yr",
+  "questionIds": [
+   "10f353ea201f",
+   "91cd9dcc4635",
+   "e365d05852a3"
+  ],
+  "related": [
+   "geo.atlantic-widening"
+  ],
+  "misconceptions": [
+   "Continents have stopped moving"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.atlantic-widening",
+  "topic": "geophysics",
+  "title": "Atlantic Ocean widening, Pacific shrinking",
+  "vi": "Đại Tây Dương đang mở rộng (sống núi giữa đại dương), Thái Bình Dương thu hẹp (hút chìm) → True.",
+  "rule": "Atlantic: spreading ridge → widening; Pacific: subduction ring → shrinking",
+  "questionIds": [
+   "5a8268fd6800"
+  ],
+  "related": [
+   "geo.continents-still-moving"
+  ],
+  "misconceptions": [],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.depth-temperature-pressure",
+  "topic": "geophysics",
+  "title": "Temperature and pressure increase with depth (geothermal gradient)",
+  "vi": "Càng sâu nhiệt độ và áp suất càng tăng; địa nhiệt tăng theo độ sâu (~25–30°C/km).",
+  "rule": "Depth ↑ → T ↑ (geothermal gradient ~25–30 °C/km) and P ↑",
+  "questionIds": [
+   "c6ff9be3a4e4",
+   "89a6ad6de6a0"
+  ],
+  "related": [
+   "min.foliation",
+   "geo.no-drilling-to-core"
+  ],
+  "misconceptions": [],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.no-drilling-to-core",
+  "topic": "geophysics",
+  "title": "Nobody has drilled to Earth's center",
+  "vi": "Chưa ai khoan tới tâm Trái Đất (lỗ sâu nhất Kola ~12 km); cấu trúc trong được biết qua sóng địa chấn.",
+  "rule": "Deepest borehole ≈ 12 km (Kola); interior known from seismic waves",
+  "questionIds": [
+   "4557c45feb62",
+   "cac009b46346"
+  ],
+  "related": [
+   "geo.depth-temperature-pressure"
+  ],
+  "misconceptions": [
+   "Humans drilled to the core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.c14-half-life",
+  "topic": "geophysics",
+  "title": "Carbon-14 half-life ≈ 5730 years",
+  "vi": "Chu kỳ bán rã C-14 ≈ 5730 năm, dùng định tuổi vật liệu hữu cơ trẻ (< ~50.000 năm).",
+  "rule": "¹⁴C half-life ≈ 5730 yr",
+  "questionIds": [
+   "2e3ebb61cf4d",
+   "51aafe4186a5"
+  ],
+  "related": [
+   "geo.geologic-time-scale"
+  ],
+  "misconceptions": [
+   "14,500 / 25,000 years"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.cross-cutting",
+  "topic": "geophysics",
+  "title": "Cross-cutting relationships: the cutting structure is younger",
+  "vi": "Nguyên lý cắt xuyên: cấu trúc cắt qua trẻ hơn cấu trúc bị cắt.",
+  "rule": "Cutting feature is younger than what it cuts",
+  "questionIds": [
+   "c78ea5200d22"
+  ],
+  "related": [
+   "geo.geologic-time-scale"
+  ],
+  "misconceptions": [
+   "The cut structure is younger"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.geologic-time-scale",
+  "topic": "geophysics",
+  "title": "Geologic time scale organizes Earth history by major events",
+  "vi": "Thang thời địa chất sắp xếp lịch sử Trái Đất; đơn vị thời gian xác định theo các sự kiện địa chất lớn, không theo đặc điểm vật lý của lớp đá.",
+  "rule": "Geologic time units = based on major geologic events (not rock physical properties); role = organize Earth history",
+  "questionIds": [
+   "5f5945810eff",
+   "bf5bcad00521"
+  ],
+  "related": [
+   "geo.cross-cutting",
+   "geo.c14-half-life"
+  ],
+  "misconceptions": [
+   "Time units depend on rock-layer properties"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.foliation",
+  "topic": "mineralogy",
+  "title": "Foliation: recrystallization with preferred orientation; degree increases with depth",
+  "vi": "Phân phiến do tái kết tinh khoáng vật theo hướng ưu tiên dưới áp lực định hướng; mức độ phân phiến phụ thuộc chủ yếu độ sâu (khoá LMS: càng sâu càng nóng, áp lực lớn).",
+  "rule": "Foliation = recrystallization with preferred (parallel) orientation under directed pressure; degree ↑ with depth (LMS key: \"Depth\")",
+  "questionIds": [
+   "033aa031264e",
+   "108ab32f015a"
+  ],
+  "related": [
+   "min.recrystallization",
+   "geo.depth-temperature-pressure"
+  ],
+  "misconceptions": [
+   "Foliation from climate/orbital change"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.recrystallization",
+  "topic": "mineralogy",
+  "title": "Recrystallization: unstable → stable minerals, driven by temperature",
+  "vi": "Tái kết tinh trong biến chất: khoáng vật kém bền → bền, do nhiệt độ gây ra.",
+  "rule": "Recrystallization (heat-driven) converts unstable → stable minerals",
+  "questionIds": [
+   "bdaf50acf787",
+   "de9b712b9946"
+  ],
+  "related": [
+   "min.foliation"
+  ],
+  "misconceptions": [
+   "Stable → unstable",
+   "Temperature causes melting/cracks"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.vietnam-rare-earth",
+  "topic": "mineralogy",
+  "title": "Vietnam's rare earth reserves rank 2nd in the world",
+  "vi": "Trữ lượng đất hiếm Việt Nam đứng thứ 2 thế giới (sau Trung Quốc).",
+  "rule": "Vietnam rare-earth reserves: #2 worldwide (after China)",
+  "questionIds": [
+   "0ab11d133105",
+   "162810ec6894",
+   "c325ec256c41",
+   "1c19147d7d67",
+   "331b5b41a292"
+  ],
+  "related": [],
+  "misconceptions": [
+   "3rd / 30th / none found"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.coal-forms-oxygen-poor",
+  "topic": "mineralogy",
+  "title": "Coal forms from plant remains in oxygen-poor (swamp) environments",
+  "vi": "Than hình thành từ xác thực vật tích tụ trong môi trường THIẾU oxy (đầm lầy), nên không bị phân huỷ hết → \"giàu oxy\" là sai.",
+  "rule": "Coal = buried plant remains in anoxic swamps (oxygen-poor prevents decay)",
+  "questionIds": [
+   "4cd4c1f27e4b"
+  ],
+  "related": [
+   "atm.renewable-vs-nonrenewable-resources"
+  ],
+  "misconceptions": [
+   "Coal forms in oxygen-rich environments"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.grade-field-trip-30",
+  "topic": "other",
+  "title": "Grading: Field trip = 30%",
+  "vi": "Điểm GE1013: thực tập thực địa (Field trip) chiếm 30%.",
+  "rule": "Field trip/fieldwork = 30% of total grade",
+  "questionIds": [
+   "01a8a8fec41b",
+   "7502b59fb58d",
+   "8ae54cacfdf5",
+   "921e373c2a56",
+   "9e2b4a1ca1be"
+  ],
+  "related": [
+   "gen.grade-final-exam-30"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.grade-final-exam-30",
+  "topic": "other",
+  "title": "Grading: Final exam = 30%",
+  "vi": "Điểm GE1013: thi cuối kỳ chiếm 30%.",
+  "rule": "Final exam = 30% of total grade",
+  "questionIds": [
+   "0fe93a7451ef",
+   "780366f61e62",
+   "14b9e7e5043b",
+   "85ac0d1b1ad6",
+   "dc1ab796cce2"
+  ],
+  "related": [
+   "gen.grade-field-trip-30",
+   "gen.grade-lms-quiz-12"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.grade-lms-quiz-12",
+  "topic": "other",
+  "title": "Grading: LMS multiple-choice quiz = 12%",
+  "vi": "Trắc nghiệm LMS chiếm 12% tổng điểm (không phải 12.5% hay 15%).",
+  "rule": "LMS quiz = 12%",
+  "questionIds": [
+   "1f640251f53d",
+   "4c5322f1a571",
+   "7cc88499d300",
+   "afd3207cd7d1",
+   "b2bbf744ca36"
+  ],
+  "related": [
+   "gen.grade-final-exam-30"
+  ],
+  "misconceptions": [
+   "12.5% / 15%"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.coursework-replaces-midterm",
+  "topic": "other",
+  "title": "Coursework (continuous assessment) replaces the midterm",
+  "vi": "Theo cách tính điểm công bố: Coursework / đánh giá quá trình (thường xuyên) thay cho điểm giữa kỳ.",
+  "rule": "Midterm replaced by coursework / continuous (process) assessment",
+  "questionIds": [
+   "436257dae9aa",
+   "92eeeac4fb2a",
+   "a24df32214c9",
+   "c4cea37de5fb",
+   "eaa94b936932"
+  ],
+  "related": [
+   "gen.grade-lms-quiz-12"
+  ],
+  "misconceptions": [
+   "Lab or field trip replaces midterm"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.lab-min-3-sessions",
+  "topic": "other",
+  "title": "Lab: attend at least 3 sessions",
+  "vi": "Phần thí nghiệm: phải tham dự ít nhất 3 buổi.",
+  "rule": "Laboratory: ≥ 3 sessions",
+  "questionIds": [
+   "0a0a64a1c6e6",
+   "15bb2af9abec",
+   "7f307ecf4f50",
+   "9379f29714ba",
+   "7731dde02039"
+  ],
+  "related": [
+   "gen.lab-mandatory"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.lab-mandatory",
+  "topic": "other",
+  "title": "Lab component is mandatory (required to pass)",
+  "vi": "Thí nghiệm là bắt buộc, là điều kiện qua môn; điểm khác không bù được.",
+  "rule": "Lab attendance & assessment mandatory (passing requirement)",
+  "questionIds": [
+   "0dac43559fa0",
+   "1bc7152d67c6",
+   "1f1e9b3ce52d",
+   "2723e4fbcaf8",
+   "56f5aafcaf1b"
+  ],
+  "related": [
+   "gen.lab-min-3-sessions"
+  ],
+  "misconceptions": [
+   "Other scores can compensate"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.lab-attendance-qr",
+  "topic": "other",
+  "title": "Lab attendance by scanning a QR code into a form",
+  "vi": "Điểm danh thí nghiệm: quét mã QR và điền form.",
+  "rule": "Lab attendance = QR code → form",
+  "questionIds": [
+   "16039e2fac8d",
+   "545924735523",
+   "a65900393c50",
+   "e2e6c0bfef21",
+   "f9a37f30b1aa"
+  ],
+  "related": [
+   "gen.lab-mandatory"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.learning-outcomes-7",
+  "topic": "other",
+  "title": "GE1013 has at most 7 learning outcomes",
+  "vi": "Theo đề cương, sau môn học sinh viên đạt tối đa 7 chuẩn đầu ra.",
+  "rule": "Max learning outcomes = 7",
+  "questionIds": [
+   "194cc9adfc02",
+   "449e89d99df9",
+   "7ebcca5103ca",
+   "c1f95041a388",
+   "d2a85c2b56d2"
+  ],
+  "related": [],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.course-code-ge1013",
+  "topic": "other",
+  "title": "Course code is GE1013",
+  "vi": "Mã môn Khoa học Trái Đất hiện tại: GE1013.",
+  "rule": "Earth Science course code = GE1013",
+  "questionIds": [
+   "7f7a84cee577",
+   "bae509046542",
+   "e01cfa21af04",
+   "dec20fc5f02d"
+  ],
+  "related": [
+   "gen.course-open-to-all-faculties"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.course-open-to-all-faculties",
+  "topic": "other",
+  "title": "GE1013 is not only for the Geology & Petroleum faculty",
+  "vi": "GE1013 là môn chung cho nhiều khoa, không chỉ khoa Kỹ thuật Địa chất & Dầu khí → False.",
+  "rule": "GE1013 open to many faculties",
+  "questionIds": [
+   "8a8b1d5a4f3c",
+   "98493042f09f",
+   "b3d4f9eaf81f",
+   "0d22f3763bc9",
+   "c6e72a6377d9",
+   "ce793bc897f5"
+  ],
+  "related": [
+   "gen.course-code-ge1013"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.translate-foreign-documents",
+  "topic": "other",
+  "title": "Foreign-language geological documents should be translated into Vietnamese",
+  "vi": "Tài liệu địa chất tiếng nước ngoài nên được dịch sang tiếng Việt → Yes.",
+  "rule": "Translate foreign geological documents → Yes",
+  "questionIds": [
+   "feda7e45b432"
+  ],
+  "related": [],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "gen.museum-specimen-label",
+  "topic": "other",
+  "title": "Museum specimen label shows specimen name and locality",
+  "vi": "Nhãn mẫu bảo tàng thường ghi tên mẫu và nơi lấy mẫu.",
+  "rule": "Specimen label = name + locality",
+  "questionIds": [
+   "817d944df342"
+  ],
+  "related": [],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]

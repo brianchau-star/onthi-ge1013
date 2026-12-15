@@ -1,0 +1,899 @@
+[
+ {
+  "id": "geo.p-longitudinal-s-transverse",
+  "topic": "geophysics",
+  "title": "P-waves are longitudinal; S-waves are transverse",
+  "vi": "P-wave (Primary) là sóng dọc (nén–giãn, compressional); S-wave (Secondary/Shear) là sóng ngang (transverse). Vì vậy \"cả hai đều dọc\", \"cả hai đều ngang\", \"chỉ S là dọc\" đều SAI.",
+  "rule": "P-wave = longitudinal (compression, push-pull); S-wave = transverse (shear, side-to-side). Never \"both\" the same type.",
+  "questionIds": [
+   "00308e7cc8b3",
+   "7c9097e0ce8d",
+   "15e922f1f853",
+   "7698b5274018",
+   "c86b62bd4b9d",
+   "4e27c8092068",
+   "504a979c3ba3",
+   "78ced209073f",
+   "999fb5ce9cac",
+   "3da23ace4701",
+   "5a49beb40926",
+   "5574d5c9c569",
+   "95771093e4c3",
+   "bdd920203d84",
+   "34649a7742d0",
+   "6663d039dd92",
+   "c721abd71ff8",
+   "fd187278d3ec",
+   "a0cd79a9c15b",
+   "be3e86dd8793",
+   "d559d216c1ad",
+   "e77de4a1b307"
+  ],
+  "related": [
+   "geo.s-waves-not-through-liquids",
+   "geo.p-wave-fastest",
+   "geo.surface-waves-travel-along-surface"
+  ],
+  "misconceptions": [
+   "Both P and S are longitudinal",
+   "Both P and S are transverse",
+   "S-waves are the longitudinal ones",
+   "\"Primary wave\" or \"Secondary wave\" is a wave type (motion) — it is a name, not longitudinal/transverse"
+  ],
+  "diagram": "seismic-waves",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.s-waves-not-through-liquids",
+  "topic": "geophysics",
+  "title": "S-waves cannot travel through liquids (fluids)",
+  "vi": "S-wave là sóng cắt (shear); chất lỏng/khí không chịu lực cắt nên S-wave KHÔNG truyền qua fluids → bằng chứng outer core lỏng (S-wave shadow zone).",
+  "rule": "S-waves: shear/transverse → cannot pass through liquids or gases (fluids); P-waves pass solids AND liquids.",
+  "questionIds": [
+   "05021286bb73",
+   "3624e5cc1dd7",
+   "1b10643543fa",
+   "25dc7ceec516",
+   "6f97c3310df3",
+   "8dded1a2631b",
+   "e9fce8972cb0",
+   "fe98a80d222c"
+  ],
+  "related": [
+   "geo.p-longitudinal-s-transverse",
+   "geo.seismic-waves-reveal-interior",
+   "geo.outer-core-liquid"
+  ],
+  "misconceptions": [
+   "S-waves can travel through fluids",
+   "Negation trap: \"cannot travel\" statement is TRUE, \"can travel\" is FALSE"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [
+   "1b10643543fa",
+   "8dded1a2631b",
+   "e9fce8972cb0",
+   "fe98a80d222c"
+  ],
+  "positional": []
+ },
+ {
+  "id": "geo.p-wave-fastest",
+  "topic": "geophysics",
+  "title": "P-waves are the fastest seismic waves (arrive first)",
+  "vi": "P-wave nhanh nhất (~6 km/s trong vỏ), đến trạm địa chấn đầu tiên; thứ tự: P > S > surface waves (Love, Rayleigh).",
+  "rule": "Speed order: P (fastest, Primary = first to arrive) > S > Love > Rayleigh (surface waves slowest).",
+  "questionIds": [
+   "3a4e31f2a3d3",
+   "55e2dbe240ce",
+   "b34daef6e921",
+   "e954ce399b6c"
+  ],
+  "related": [
+   "geo.p-longitudinal-s-transverse",
+   "geo.surface-waves-travel-along-surface"
+  ],
+  "misconceptions": [
+   "Surface waves are fastest because they cause the most damage"
+  ],
+  "diagram": "seismic-waves",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.love-waves-horizontal",
+  "topic": "geophysics",
+  "title": "Love waves: surface waves with horizontal (side-to-side) motion",
+  "vi": "Love wave là sóng mặt (surface wave) làm mặt đất rung NGANG (horizontal, side-to-side); không truyền qua mọi vật chất hay khí quyển.",
+  "rule": "Love wave = surface wave, horizontal shearing motion parallel to ground (mnemonic: Love = Lắc ngang); Rayleigh = rolling/elliptical.",
+  "questionIds": [
+   "0531acef6c72",
+   "0e4182740edb",
+   "190c70b37e93",
+   "9f7a681f4616",
+   "d8051d4bfdb4"
+  ],
+  "related": [
+   "geo.surface-waves-travel-along-surface",
+   "geo.p-longitudinal-s-transverse"
+  ],
+  "misconceptions": [
+   "Love waves travel only through liquids",
+   "Love waves travel through all materials / the atmosphere"
+  ],
+  "diagram": "seismic-waves",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.surface-waves-travel-along-surface",
+  "topic": "geophysics",
+  "title": "Love and Rayleigh waves are surface waves travelling parallel to the surface",
+  "vi": "Love và Rayleigh là surface waves: truyền dọc theo, gần song song với mặt đất (không đi xuyên lòng Trái Đất như body waves P, S).",
+  "rule": "Surface waves (Love, Rayleigh) propagate along/nearly parallel to Earth's surface; body waves (P, S) travel through the interior.",
+  "questionIds": [
+   "59263eca4507",
+   "c6b5f8e0af49",
+   "ed22ce5d4a1e",
+   "b552dc3f7f75",
+   "c5bece0b6194"
+  ],
+  "related": [
+   "geo.love-waves-horizontal",
+   "geo.p-wave-fastest"
+  ],
+  "misconceptions": [
+   "Surface waves travel through the Earth's interior"
+  ],
+  "diagram": "seismic-waves",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.seismograph-seismogram",
+  "topic": "geophysics",
+  "title": "Seismic waves are recorded by a seismograph on a seismogram",
+  "vi": "Máy ghi sóng địa chấn là seismograph; bản ghi (giấy/băng) là seismogram.",
+  "rule": "Seismograph = instrument; seismogram = the record of seismic waves.",
+  "questionIds": [
+   "177e0374d532",
+   "431ed0eef039",
+   "6cb3cb895634",
+   "8cfc338d3ed1",
+   "b5bf48906c58"
+  ],
+  "related": [
+   "geo.seismic-waves-reveal-interior"
+  ],
+  "misconceptions": [
+   "Confusing seismograph (instrument) with seismogram (record)"
+  ],
+  "diagram": "seismic-waves",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.seismic-waves-reveal-interior",
+  "topic": "geophysics",
+  "title": "Seismic wave analysis is the main method to study Earth's interior",
+  "vi": "Không thể khoan tới nhân; cấu trúc bên trong Trái Đất được suy ra từ phân tích sóng địa chấn (tốc độ, khúc xạ, shadow zones).",
+  "rule": "Earth's internal structure is studied mainly by seismic wave analysis (not drilling to the core, satellites or GIS).",
+  "questionIds": [
+   "68ff129b0ab1",
+   "acd460472418",
+   "edbc02531059"
+  ],
+  "related": [
+   "geo.s-waves-not-through-liquids",
+   "geo.seismograph-seismogram"
+  ],
+  "misconceptions": [
+   "Scientists drilled to the core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.magnitude-energy-32x",
+  "topic": "geophysics",
+  "title": "Each magnitude step ≈ 32× more energy (10× amplitude)",
+  "vi": "Thang Richter là logarit: tăng 1 độ → biên độ ×10, năng lượng ×~32. Nên \"M6 giải phóng gấp 10 lần M5\" SAI (≈32 lần), và \"M5 gấp 10 lần M6\" càng SAI.",
+  "rule": "+1 magnitude ≈ ×32 energy (×10 ground-motion amplitude). Higher magnitude = more energy.",
+  "questionIds": [
+   "3accc2e8aeff",
+   "b1097589fd84",
+   "b7b1dbf17969",
+   "5e215485789d",
+   "c9beabe8244f",
+   "7c4a865c38a3",
+   "d26e5d522fa8",
+   "fe5d3cd061c7",
+   "e0b192051314",
+   "e78a2a404978"
+  ],
+  "related": [
+   "geo.magnitude-richter-scale",
+   "geo.intensity-vs-magnitude"
+  ],
+  "misconceptions": [
+   "+1 magnitude = 10× energy (10× is amplitude, not energy)",
+   "A smaller magnitude releases more energy"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.magnitude-richter-scale",
+  "topic": "geophysics",
+  "title": "Earthquake magnitude is measured on the Richter scale",
+  "vi": "Magnitude (độ lớn, năng lượng tại chấn tiêu) đo bằng Richter scale (ngày nay còn moment magnitude).",
+  "rule": "Magnitude (energy released at the source) → Richter scale; intensity (local shaking/damage) → Mercalli scale.",
+  "questionIds": [
+   "0af83a7f8f16",
+   "374ae109b675",
+   "92297159b347",
+   "ac2107228104"
+  ],
+  "related": [
+   "geo.intensity-vs-magnitude",
+   "geo.richter-1935",
+   "geo.magnitude-energy-32x"
+  ],
+  "misconceptions": [
+   "Richter scale measures damage at a location (that is intensity / Mercalli)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.richter-1935",
+  "topic": "geophysics",
+  "title": "Richter scale introduced by Charles Richter in 1935",
+  "vi": "Thang Richter do Charles Richter đưa ra năm 1935.",
+  "rule": "Richter scale: Charles Richter, 1935.",
+  "questionIds": [
+   "68f3ac9729d1",
+   "321be62d1135",
+   "70e2a00a10a2",
+   "dc14067d3f6b"
+  ],
+  "related": [
+   "geo.magnitude-richter-scale"
+  ],
+  "misconceptions": [
+   "Wrong year/person"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.intensity-vs-magnitude",
+  "topic": "geophysics",
+  "title": "Intensity = shaking strength at a location, judged by damage",
+  "vi": "Intensity (cường độ, thang Modified Mercalli) đo mức rung tại MỘT địa điểm dựa trên thiệt hại công trình; khác magnitude (năng lượng ở nguồn).",
+  "rule": "Intensity: location-dependent, based on observed damage (Mercalli); magnitude: one value per quake, energy (Richter).",
+  "questionIds": [
+   "925fb51bc203",
+   "06d44fb3c150",
+   "1a028787e375",
+   "bc865d63c4da"
+  ],
+  "related": [
+   "geo.magnitude-richter-scale"
+  ],
+  "misconceptions": [
+   "Intensity and magnitude are the same thing"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.earthquake-sudden-energy-release",
+  "topic": "geophysics",
+  "title": "Earthquake = shaking of the crust from sudden release of accumulated energy",
+  "vi": "Động đất là rung động của vỏ Trái Đất (crust) khi năng lượng (ứng suất) tích luỹ trong vỏ được giải phóng đột ngột, thường ở đứt gãy (fault).",
+  "rule": "Earthquake: stress/energy accumulates in the crust → sudden release (fault slip) → shaking of the crust. Not orbit, not climate, not sunlight.",
+  "questionIds": [
+   "0e07111d3916",
+   "19282e00786d",
+   "20989a0481b8",
+   "236dd5f97b1a",
+   "3e05aff41288",
+   "cb9a7d95d7dc",
+   "66ad9427ac5d",
+   "7a58801aa3cf",
+   "7705188e54bf",
+   "952ab90922a0",
+   "89db0bc1ef45",
+   "af1857d3c933",
+   "eb721dd2e63d"
+  ],
+  "related": [
+   "geo.earthquake-cause-plate-movement",
+   "geo.faults-rupture-crust-not-core"
+  ],
+  "misconceptions": [
+   "Earthquakes happen when plates stop moving",
+   "Climate change / greenhouse effect / ice melting directly cause earthquakes",
+   "Earthquake = shaking of the core"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.faults-rupture-crust-not-core",
+  "topic": "geophysics",
+  "title": "Faults fracture the crust (lithosphere), not Earth's core",
+  "vi": "Khi các mảng gặp nhau tạo đứt gãy, vết nứt nằm trong vỏ/thạch quyển (crust/lithosphere), KHÔNG làm nứt nhân (core) → câu \"fractures in Earth's core\" SAI.",
+  "rule": "Fault rupture happens in the brittle crust/lithosphere; the core is not fractured by earthquakes.",
+  "questionIds": [
+   "1c4d9ec96795",
+   "318532a5662b",
+   "c4fc76338b4c",
+   "7cfddd49443f",
+   "db564f73c90a"
+  ],
+  "related": [
+   "geo.earthquake-sudden-energy-release"
+  ],
+  "misconceptions": [
+   "Earthquake faults crack the Earth's core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.earthquake-cause-plate-movement",
+  "topic": "geophysics",
+  "title": "Main cause of earthquakes: movement of tectonic plates",
+  "vi": "Nguyên nhân chính của động đất là chuyển động của các mảng kiến tạo (tectonic plates) bên dưới bề mặt.",
+  "rule": "Main cause of earthquakes = tectonic plate movement (not ocean currents, weathering, planetary gravity).",
+  "questionIds": [
+   "322c29d7f5c0",
+   "532e5f379ac5",
+   "6a2f5b2ebd65",
+   "6d0eea9c7f54",
+   "91ceb3c52f35"
+  ],
+  "related": [
+   "geo.earthquake-sudden-energy-release",
+   "geo.earthquakes-at-plate-boundaries",
+   "geo.transform-boundary-shallow-earthquakes"
+  ],
+  "misconceptions": [
+   "Gravity of other planets or ocean currents cause earthquakes"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.transform-boundary-shallow-earthquakes",
+  "topic": "geophysics",
+  "title": "Transform boundaries (plates sliding past) → frequent shallow-focus earthquakes",
+  "vi": "Ranh giới chuyển dạng (transform fault): hai mảng trượt ngang qua nhau → gây động đất, chấn tiêu (focus/hypocenter) NÔNG; không phải dầu khí hay biến đổi khí hậu.",
+  "rule": "Transform fault: horizontal sliding past each other → earthquakes with shallow foci/hypocenters (deep quakes = subduction zones).",
+  "questionIds": [
+   "0f120ff1e310",
+   "14305d9c4700",
+   "f532beca5b6d",
+   "7c31b937c145",
+   "9c8d2992cf01",
+   "c4f63929ad7c"
+  ],
+  "related": [
+   "geo.earthquake-cause-plate-movement",
+   "geo.transform-boundary"
+  ],
+  "misconceptions": [
+   "Transform faults have deep foci (deep quakes occur at subduction zones)",
+   "\"Epicenter on the surface\" is always true by definition, not a property of transform faults"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.earthquakes-at-plate-boundaries",
+  "topic": "geophysics",
+  "title": "Earthquakes concentrate along faults at plate boundaries (not uniformly)",
+  "vi": "Động đất tập trung dọc đứt gãy ở ranh giới mảng, nơi năng lượng tích luỹ và giải phóng khi mảng chuyển động tương đối; KHÔNG xảy ra đều khắp, KHÔNG tập trung ở trung tâm lục địa hay đồng bằng ổn định.",
+  "rule": "Earthquakes occur mostly at plate boundaries (faults); probability is NOT equal everywhere; stable flat interiors/continent centres are quiet.",
+  "questionIds": [
+   "0806da1b0074",
+   "29fc12b5ef5e",
+   "643ee5a4f223",
+   "1afcd92417a6",
+   "7b609b57b45f",
+   "a0861cf1d57e",
+   "c304d238ad16",
+   "f8d390cc6cc1",
+   "94e1a9ce7f67",
+   "07610c0139df",
+   "90fda5d5bd92",
+   "4ebdce9123c2",
+   "55a3da1f9a22",
+   "85af4a71914e",
+   "863f5e1c1902",
+   "9519135679a8"
+  ],
+  "related": [
+   "geo.ring-of-fire",
+   "geo.earthquake-cause-plate-movement"
+  ],
+  "misconceptions": [
+   "Earthquakes occur everywhere with equal probability",
+   "Continental centres / flat stable regions have the strongest tectonic activity",
+   "\"Under the ocean\" or \"cold climates\" are the controlling factor"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.ring-of-fire",
+  "topic": "geophysics",
+  "title": "Pacific Ring of Fire: most earthquakes and volcanoes (Pacific Plate margins)",
+  "vi": "Vành đai lửa Thái Bình Dương (quanh rìa Pacific Plate) có nhiều động đất và núi lửa nhất thế giới.",
+  "rule": "Pacific Ring of Fire = boundaries around the Pacific Plate → most earthquakes & volcanoes.",
+  "questionIds": [
+   "164d04bc5337",
+   "5724bc073d14",
+   "67258bf5a562",
+   "890b969ecb33",
+   "bc05795a484a",
+   "e391544e7a9d",
+   "6144e6ac91cc",
+   "753c8b4d2c00",
+   "774b878859c1",
+   "92269c642e30"
+  ],
+  "related": [
+   "geo.earthquakes-at-plate-boundaries",
+   "geo.subduction-zone"
+  ],
+  "misconceptions": [
+   "Eurasian or North American Plate boundaries are most active"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-motion-effects",
+  "topic": "geophysics",
+  "title": "Plate motion causes earthquakes, volcanoes and mountain building",
+  "vi": "Chuyển động mảng kiến tạo gây động đất, núi lửa, tạo núi và làm thay đổi thạch quyển, đại dương–lục địa, cấu trúc đá (không gây nóng lên toàn cầu).",
+  "rule": "Tectonic movement → earthquakes, volcanism, orogeny (mountain building), changes to lithosphere, ocean/continent layout, rock structures.",
+  "questionIds": [
+   "1e34e0cd657e",
+   "85c1b6ab7aa9",
+   "88ab70e8f92f",
+   "be2936583619"
+  ],
+  "related": [
+   "geo.earthquake-cause-plate-movement",
+   "geo.hai-van-pass-uplift"
+  ],
+  "misconceptions": [
+   "Plate motion causes global warming or sea-level rise from ice melting"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": [
+   "be2936583619"
+  ]
+ },
+ {
+  "id": "geo.plate-velocity-measurement",
+  "topic": "geophysics",
+  "title": "Plate velocity: sea-floor spreading rate + measurement across boundaries",
+  "vi": "Tốc độ mảng xác định bằng tốc độ tách giãn đáy biển (sea-floor spreading) VÀ đo qua ranh giới mảng (giả định mảng kề đứng yên); chỉ dữ liệu địa chấn thì KHÔNG đủ.",
+  "rule": "Plate velocity = sea-floor spreading rate AND measuring across plate boundaries (adjacent plate assumed stationary); seismic data alone is insufficient.",
+  "questionIds": [
+   "421dbe920121",
+   "56b0a1006a37",
+   "6e8e7635dcfd",
+   "93da563412ab",
+   "1b43d8f6c8e7",
+   "d96aecee4663",
+   "de4753eab076"
+  ],
+  "related": [
+   "geo.sea-floor-spreading",
+   "geo.plate-tectonics-evidence"
+  ],
+  "misconceptions": [
+   "Seismic data alone fully determines plate velocity",
+   "Spreading rate alone (without cross-boundary measurement) is the full answer"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-tectonics-evidence",
+  "topic": "geophysics",
+  "title": "Plate tectonic theory: continental drift + global seismicity + sea-floor spreading",
+  "vi": "Thuyết kiến tạo mảng được củng cố bởi cả ba: trôi dạt lục địa, phân bố động đất toàn cầu và tách giãn đáy biển.",
+  "rule": "Plate tectonics is supported by continental drift, global seismicity AND sea-floor spreading (pick the option with all three).",
+  "questionIds": [
+   "4c5f4c59cd50"
+  ],
+  "related": [
+   "geo.plate-velocity-measurement",
+   "geo.earthquakes-at-plate-boundaries"
+  ],
+  "misconceptions": [
+   "Choosing a two-item option"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.hai-van-pass-uplift",
+  "topic": "geophysics",
+  "title": "Hai Van Pass: mountain block uplifted by tectonic collision",
+  "vi": "Đèo Hải Vân hình thành do khối núi (dãy Bạch Mã) được nâng lên bởi va chạm kiến tạo, không do xói mòn hay trầm tích.",
+  "rule": "Hai Van Pass = tectonic uplift of a mountain block (collision), not erosion/deposition/divergence.",
+  "questionIds": [
+   "764573bc61e8"
+  ],
+  "related": [
+   "geo.plate-motion-effects"
+  ],
+  "misconceptions": [
+   "Formed by wind/wave erosion or marine deposition"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.earthquake-consequences",
+  "topic": "geophysics",
+  "title": "Earthquake hazards: shaking, ground rupture, liquefaction, fires, landslides, tsunamis",
+  "vi": "Hệ quả động đất: rung lắc, nứt/đứt gãy mặt đất, hoá lỏng đất (liquefaction), cháy, sạt lở, sóng thần (không có \"đóng băng\").",
+  "rule": "Earthquake effects = ground shaking, ground rupture, liquefaction, fires, landslides, tsunamis.",
+  "questionIds": [
+   "0d0f5a688a10",
+   "2e5b65e0bf80",
+   "b2189af4240f",
+   "c997f8792742",
+   "f1ca8643e231"
+  ],
+  "related": [
+   "geo.undersea-earthquake-causes-tsunami",
+   "surf.landslide-triggers"
+  ],
+  "misconceptions": [
+   "\"Freezing\" is an earthquake consequence"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.landslide-triggers",
+  "topic": "surface",
+  "title": "Landslides triggered by earthquakes, floods and water-saturated soil",
+  "vi": "Sạt lở (landslide/mass wasting) có thể do động đất, lũ lụt và đất bão hoà nước — không chỉ một nguyên nhân.",
+  "rule": "Landslide triggers: earthquakes, floods, oversaturated soils (water reduces friction) — multiple causes, avoid \"only\".",
+  "questionIds": [
+   "44d6a1982303"
+  ],
+  "related": [
+   "geo.earthquake-consequences",
+   "surf.mass-wasting"
+  ],
+  "misconceptions": [
+   "Landslides have only one cause"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.undersea-earthquake-causes-tsunami",
+  "topic": "geophysics",
+  "title": "Undersea earthquakes or volcanic eruptions generate tsunamis",
+  "vi": "Sóng thần sinh ra do động đất hoặc phun trào núi lửa dưới đáy biển (đẩy dịch chuyển cột nước); động đất chỉ gây sóng thần nếu xảy ra dưới biển.",
+  "rule": "Tsunami sources: submarine earthquakes, undersea volcanic eruptions (also submarine landslides) — not tides, wind or supernatural causes.",
+  "questionIds": [
+   "3728aa5d5573",
+   "aa8737be6565",
+   "281a8c8a73b6",
+   "dfc04ef60be1",
+   "2516199692e8",
+   "9e99ba04532a",
+   "1c492a45ad51",
+   "a9ffb72fd3d1",
+   "fdeab45abfa5"
+  ],
+  "related": [
+   "geo.tsunami-not-wind",
+   "geo.tsunami-seafloor-displacement",
+   "geo.earthquake-consequences"
+  ],
+  "misconceptions": [
+   "Tides or strong winds generate tsunamis",
+   "Earthquakes change ocean currents"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-not-wind",
+  "topic": "geophysics",
+  "title": "Tsunamis are NOT formed by wind (ordinary waves are)",
+  "vi": "Sóng biển thường do gió; sóng thần do dịch chuyển đáy biển (động đất, núi lửa, sạt lở) → câu \"vì sóng do gió nên sóng thần do gió rất mạnh\" SAI về khoa học.",
+  "rule": "Ordinary waves = wind; tsunamis = seafloor displacement. \"Tsunamis are formed by very strong winds\" → FALSE.",
+  "questionIds": [
+   "2581b6d7c963",
+   "5af878272d21",
+   "9e47da46ff09",
+   "b95cedee23af",
+   "d40d0acef2c1"
+  ],
+  "related": [
+   "geo.undersea-earthquake-causes-tsunami",
+   "geo.tsunami-seafloor-displacement"
+  ],
+  "misconceptions": [
+   "Tsunamis are just very big wind waves",
+   "Tsunami = tidal wave"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [
+   "9e47da46ff09",
+   "d40d0acef2c1"
+  ],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-seafloor-displacement",
+  "topic": "geophysics",
+  "title": "Coastal earthquakes make tsunamis by displacing the sea floor, not by gas bubbles",
+  "vi": "Động đất ven/dưới biển làm đáy biển nâng/hạ đột ngột, đẩy cả cột nước → sóng thần; KHÔNG phải do bọt khí thoát ra từ đứt gãy rồi vỡ.",
+  "rule": "Tsunami mechanism: sudden vertical seafloor displacement pushes the water column; gas-bubble explanation is FALSE.",
+  "questionIds": [
+   "16447bd98050",
+   "89fe5cd248b1",
+   "cc89fdb2fe5a",
+   "d9a2fe40f78c",
+   "ddd9f8bb37ec"
+  ],
+  "related": [
+   "geo.undersea-earthquake-causes-tsunami",
+   "geo.tsunami-not-wind"
+  ],
+  "misconceptions": [
+   "Gas bubbles released from faults burst and create tsunamis"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-deep-water-speed",
+  "topic": "geophysics",
+  "title": "Tsunamis travel extremely fast in deep water (≈600–800 km/h)",
+  "vi": "Đặc điểm phân biệt sóng thần với sóng thường: tốc độ cực lớn, 600–800 km/h ở nước sâu (như máy bay phản lực); không do gió hay lực hấp dẫn Mặt Trời–Mặt Trăng.",
+  "rule": "Tsunami speed in deep ocean ≈ 600–800 km/h (low height there); distinguishes it from wind waves and tides.",
+  "questionIds": [
+   "378c47202b58",
+   "4820349a41f7",
+   "48cc67a6beb5",
+   "e0e8dab6e113",
+   "e285afc564d2"
+  ],
+  "related": [
+   "geo.tsunami-shoaling"
+  ],
+  "misconceptions": [
+   "Tsunamis occur only in deep water",
+   "Tsunamis are caused by Sun/Moon gravity (that is tides)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-shoaling",
+  "topic": "geophysics",
+  "title": "In shallow water a tsunami slows down and grows taller",
+  "vi": "Khi vào vùng nước nông, sóng thần CHẬM lại và CAO lên (năng lượng dồn vào chiều cao) — không nhanh hơn, không yếu đi.",
+  "rule": "Shoaling: shallower water → speed decreases, wave height increases (energy conserved).",
+  "questionIds": [
+   "123ebd5867e5",
+   "e918f0dafc22",
+   "296665350013",
+   "caccfc76d7a5",
+   "80f66dd4976f"
+  ],
+  "related": [
+   "geo.tsunami-deep-water-speed",
+   "geo.tsunami-trough-drawback"
+  ],
+  "misconceptions": [
+   "It moves faster and becomes lower",
+   "Its energy decreases / is transferred elsewhere"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-trough-drawback",
+  "topic": "geophysics",
+  "title": "If the trough arrives first, the sea recedes unusually far (warning sign)",
+  "vi": "Nếu bụng/đáy sóng (trough) đến bờ trước, nước biển rút ra xa bất thường — dấu hiệu cảnh báo sóng thần sắp ập tới, bờ biển KHÔNG an toàn hơn.",
+  "rule": "Trough first → abnormal drawback (sea retreats far) → crest follows: evacuate.",
+  "questionIds": [
+   "09621160e48d",
+   "1de8c7789d6c",
+   "2b5995b41e19",
+   "57de502a308b",
+   "ee336371f848"
+  ],
+  "related": [
+   "geo.tsunami-shoaling",
+   "geo.tsunami-early-warning"
+  ],
+  "misconceptions": [
+   "The coast becomes safer / the tsunami weakens",
+   "Water rises suddenly first"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-harbor-wave",
+  "topic": "geophysics",
+  "title": "\"Tsunami\" means \"harbor wave\" in Japanese",
+  "vi": "Tsunami (tiếng Nhật) = \"sóng bến cảng\" (harbor wave), không phải tidal wave.",
+  "rule": "tsu = harbor, nami = wave → \"harbor wave\".",
+  "questionIds": [
+   "2445059e4a8a",
+   "4a697bf102d6",
+   "799be94f5fdc",
+   "9ee856707d32",
+   "a893bc8cb135"
+  ],
+  "related": [
+   "geo.tsunami-not-wind"
+  ],
+  "misconceptions": [
+   "Tsunami = tidal wave / earthquake wave"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-coastal-damage",
+  "topic": "geophysics",
+  "title": "Tsunamis cause severe damage in coastal areas, especially after undersea earthquakes",
+  "vi": "Sóng thần tàn phá vùng ven biển, nhất là sau động đất dưới biển; không ảnh hưởng vùng núi cao, nội địa xa biển hay sa mạc.",
+  "rule": "Tsunami damage zone = coastal regions (after undersea earthquakes).",
+  "questionIds": [
+   "25f217247973",
+   "43eba58d3d3a",
+   "526505cfb843",
+   "7b614b5f22d3",
+   "923e28cae283"
+  ],
+  "related": [
+   "geo.undersea-earthquake-causes-tsunami"
+  ],
+  "misconceptions": [
+   "Inland/mountain/desert areas"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-early-warning",
+  "topic": "geophysics",
+  "title": "Best way to reduce tsunami damage: early warning + global communication",
+  "vi": "Theo các nhà khoa học, biện pháp tốt nhất giảm thiệt hại sóng thần là cảnh báo sớm và tổ chức hệ thống thông tin liên lạc toàn cầu (không phải xây thêm đê).",
+  "rule": "Most effective tsunami mitigation = early warning systems + (global) communication networks.",
+  "questionIds": [
+   "14fbe8b3a1fd",
+   "1c9134dc0638",
+   "761a4f092546",
+   "8e8cce446cc1",
+   "a0102124f4ce"
+  ],
+  "related": [
+   "geo.tsunami-seawalls-limited",
+   "geo.tsunami-seawalls-floodgates"
+  ],
+  "misconceptions": [
+   "Building more seawalls is the best measure"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-seawalls-floodgates",
+  "topic": "geophysics",
+  "title": "Seawalls and floodgates have been used to protect against tsunamis",
+  "vi": "Một số nơi (ví dụ Nhật Bản) đã dùng đê chắn sóng (seawalls) và cửa ngăn lũ (floodgates) để phòng chống sóng thần.",
+  "rule": "Physical tsunami defence used in some places = seawalls + floodgates.",
+  "questionIds": [
+   "283486c8d7ff",
+   "f68879b6da2d",
+   "ad1056ac59ee",
+   "fa442ad0c93b"
+  ],
+  "related": [
+   "geo.tsunami-seawalls-limited",
+   "geo.tsunami-early-warning"
+  ],
+  "misconceptions": [
+   "Floating bridges / tunnels"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tsunami-seawalls-limited",
+  "topic": "geophysics",
+  "title": "Seawalls are not always effective because tsunamis cannot be completely blocked",
+  "vi": "Đê chắn sóng không luôn hiệu quả vì sóng thần không thể bị chặn hoàn toàn (năng lượng quá lớn, có thể tràn qua).",
+  "rule": "Seawalls fail sometimes: tsunamis cannot be completely blocked (not about weather or pollution).",
+  "questionIds": [
+   "22b1900deccf",
+   "294ac8ff046e",
+   "d0f55b754d9b",
+   "7512d8b1ca60",
+   "a211939e53ae"
+  ],
+  "related": [
+   "geo.tsunami-seawalls-floodgates",
+   "geo.tsunami-early-warning"
+  ],
+  "misconceptions": [
+   "Tsunami energy decreases near shore",
+   "Seawalls only work in good weather"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.low-energy-environment",
+  "topic": "surface",
+  "title": "Low-energy depositional environment: calm lake",
+  "vi": "Môi trường năng lượng thấp (nước lặng, lắng hạt mịn) như hồ yên tĩnh; suối chảy xiết, sóng vỡ, thác nước là năng lượng cao.",
+  "rule": "Low-energy = calm lake/lagoon (fine sediment settles); high-energy = fast streams, breaking waves, waterfalls (coarse sediment).",
+  "questionIds": [
+   "5827e5daac87",
+   "9fe50e14a775"
+  ],
+  "related": [
+   "min.sediment-sorting-energy"
+  ],
+  "misconceptions": [
+   "Waterfalls or breaking waves are low-energy"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]

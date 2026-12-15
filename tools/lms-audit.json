@@ -1,0 +1,15 @@
+{
+ "1b10643543fa": "Khoá LMS (suy ra do loại trừ) ghi True, nhưng sóng S không truyền qua chất lỏng; câu 6f97c3310df3 và 3624e5cc1dd7 ghi False.",
+ "05021286bb73": "Khoá LMS (suy ra do loại trừ) ghi True, nhưng sóng S không truyền qua chất lỏng; câu 6f97c3310df3 và 3624e5cc1dd7 ghi False.",
+ "2c3252550e6e": "Đứt gãy sông Hồng chủ yếu là đới trượt bằng (strike-slip); khoá chọn 'nén ép ở ranh giới hội tụ'.",
+ "753277226b44": "Himalaya hình thành do va chạm lục địa–lục địa (sau giai đoạn hút chìm); khoá chọn 'Subduction'.",
+ "1388c108727c": "Dolomite khác thành phần hoá học (CaMg(CO3)2), không chỉ khác cấu trúc; khoá chọn 'Different chemical structures'.",
+ "8dded1a2631b": "Khoá LMS ghi True (sóng S truyền qua chất lỏng) – sai về khoa học và mâu thuẫn với các biến thể khoá False.",
+ "4d82e725aa26": "Khoá suy ra: 'Oxy không tham gia mọi quá trình phong hoá' = False; thực tế phong hoá cơ học/hoà tan không cần oxy.",
+ "3a5be57c1908": "Khoá suy ra False, nhưng Stratus, Stratocumulus, Nimbostratus đều là mây tầng thấp.",
+ "f997132b22f1": "Khoá suy ra True cho câu 'áp lực định hướng tạo đá khối (massive)' – đá khối thường không phân phiến.",
+ "e9fce8972cb0": "Khoá suy ra False cho 'S-waves cannot propagate through fluids' – sai về khoa học, mâu thuẫn biến thể khác.",
+ "9e47da46ff09": "Khoá LMS THẬT (t5g xác nhận, raw 705027-8077288, 705030-8077300: True chấm đúng 2 lần) là True cho 'sóng thần do gió rất mạnh' – sai về khoa học; các cách hỏi khác khoá False. Khi thi gặp đúng câu này chọn True.",
+ "eaa58efffcc5": "Khoá LMS lỗi cho đúng cách hỏi này (t5g đã kiểm tra raw 705029-8077291, 705027-8077178): LMS chấm sai cả 'Carbon atoms are arranged differently...' (đáp án khoa học, được xác nhận ở biến thể 3e11bd3e4ab3, 5b4df06521d2) và 'Diamond contains more impurities'.",
+ "d40d0acef2c1": "Khoá LMS THẬT (t5g xác nhận, raw 705030-8077346: False chấm sai) là True cho 'sóng thần do gió rất mạnh' – sai về khoa học; các cách hỏi khác khoá False. Khi thi gặp đúng câu này chọn True."
+}

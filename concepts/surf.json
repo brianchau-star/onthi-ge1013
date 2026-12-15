@@ -1,0 +1,2175 @@
+[
+ {
+  "id": "surf.superposition",
+  "topic": "surface",
+  "title": "Principle of superposition",
+  "vi": "Nguyên lý chồng lớp (superposition): trong dãy trầm tích chưa bị xáo trộn, lớp dưới cổ hơn, lớp trên trẻ hơn → cho thứ tự (relative age), không cho số năm.",
+  "rule": "Undisturbed sedimentary sequence: bottom layer = oldest (formed first), top = youngest → gives ORDER/relative age without exact ages",
+  "questionIds": [
+   "13f46b7caa54",
+   "1d86f0c2bd7c",
+   "3b109d892551",
+   "4559310b4a25",
+   "8b11191df295",
+   "64fed1b34f2a",
+   "6cc031ae3ae6",
+   "77f4d1f3c3af",
+   "b80648620ce0",
+   "f6d2313552bc",
+   "f8bbb9b6eee7",
+   "f0894d37f891"
+  ],
+  "related": [
+   "surf.relative-vs-absolute-dating",
+   "surf.original-horizontality",
+   "surf.lateral-continuity"
+  ],
+  "misconceptions": [
+   "Superposition gives absolute age",
+   "Top layer is oldest",
+   "Lateral continuity (not superposition) orders layers"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cross-cutting-relationships",
+  "topic": "surface",
+  "title": "Principle of cross-cutting relationships",
+  "vi": "Nguyên lý cắt xuyên: đứt gãy, khe nứt, đai mạch/thể xâm nhập luôn TRẺ hơn lớp đá mà nó cắt qua; dùng để xác định thứ tự sự kiện.",
+  "rule": "A fault/fracture/dike/intrusion is YOUNGER than the rocks it cuts (rock = older); used to order geologic events",
+  "questionIds": [
+   "0a49b54b8853",
+   "32ea8fbd3245",
+   "57eeb7477ef0",
+   "623949136510",
+   "81821cf4a2cf",
+   "976336f7af56",
+   "9ce89f3ab8eb",
+   "a82b332006b0",
+   "d61a7ac32031",
+   "f976ef7e9db7",
+   "c75b4af6771c"
+  ],
+  "related": [
+   "surf.superposition",
+   "surf.relative-vs-absolute-dating"
+  ],
+  "misconceptions": [
+   "The fault formed before the layers it cuts",
+   "Cross-cutting gives absolute age"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.relative-vs-absolute-dating",
+  "topic": "surface",
+  "title": "Relative vs absolute age",
+  "vi": "Tuổi tương đối (relative) chỉ cho thứ tự trước–sau dựa vào vị trí và quan hệ giữa các lớp; không cho con số năm. Các nguyên lý địa tầng (chồng lớp, liên tục ngang, cắt xuyên) chỉ cho tuổi tương đối và áp dụng cho mọi loại đá.",
+  "rule": "Relative dating = sequence of events from positions/relationships, NO numerical age; stratigraphic principles (lateral continuity, cross-cutting…) never give absolute age; usable for all rock types, not only sedimentary",
+  "questionIds": [
+   "a51fc747bf21",
+   "ab0fe2dd7d9d",
+   "f0cf64a437c8",
+   "22c8c0934e94",
+   "8c470f607beb",
+   "c1f23c3c9406"
+  ],
+  "related": [
+   "surf.absolute-dating-radiometric",
+   "surf.superposition",
+   "surf.cross-cutting-relationships"
+  ],
+  "misconceptions": [
+   "Lateral continuity/cross-cutting give absolute age",
+   "Relative dating works only on sedimentary rocks"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.fossil-dating-relative",
+  "topic": "surface",
+  "title": "Fossil dating is relative dating",
+  "vi": "Định tuổi bằng hoá thạch (fossils) là định tuổi TƯƠNG ĐỐI, không phải tuyệt đối.",
+  "rule": "Dating by fossils contained in rocks = relative dating (not absolute)",
+  "questionIds": [
+   "f80ffb817329",
+   "fd54ad97dbf2"
+  ],
+  "related": [
+   "surf.relative-vs-absolute-dating",
+   "surf.absolute-dating-radiometric"
+  ],
+  "misconceptions": [
+   "Fossils give absolute ages"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.absolute-dating-radiometric",
+  "topic": "surface",
+  "title": "Absolute dating uses radioactive isotopes",
+  "vi": "Tuổi tuyệt đối xác định bằng tỉ lệ đồng vị phóng xạ (radiometric dating); đá magma dùng Uranium (U–Pb), C-14 chỉ cho vật liệu hữu cơ trẻ.",
+  "rule": "Absolute age = radiometric dating (radioactive isotope ratios); igneous rocks → uranium (U–Pb) dating; carbon-14 only for young organic material",
+  "questionIds": [
+   "49856e26fb6a",
+   "5075f6f7a129",
+   "8ee063e58a53",
+   "739c2afec22f"
+  ],
+  "related": [
+   "surf.radioactive-decay-constant-rate",
+   "surf.relative-vs-absolute-dating"
+  ],
+  "misconceptions": [
+   "Fossils or cross-cutting give absolute age",
+   "Carbon dating is used for igneous rocks"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.radioactive-decay-constant-rate",
+  "topic": "surface",
+  "title": "Why radioactive isotopes work as clocks",
+  "vi": "Đồng vị phóng xạ phân rã với tốc độ KHÔNG ĐỔI (half-life) nên dùng làm \"đồng hồ\" định tuổi tuyệt đối.",
+  "rule": "Radioactive isotopes decay at a constant rate (fixed half-life) → reliable clock",
+  "questionIds": [
+   "8d404f6bd1ce",
+   "91644ca0b77e"
+  ],
+  "related": [
+   "surf.absolute-dating-radiometric"
+  ],
+  "misconceptions": [
+   "They are used because they are in all sedimentary rocks",
+   "They are visible to the naked eye"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.original-horizontality",
+  "topic": "surface",
+  "title": "Principle of original horizontality",
+  "vi": "Nguyên lý nằm ngang ban đầu: trầm tích lắng đọng thành lớp NẰM NGANG do trọng lực; nếu không bị xáo trộn thì vẫn nằm ngang.",
+  "rule": "Sediments are originally deposited in horizontal layers (gravity); undisturbed layers remain horizontal",
+  "questionIds": [
+   "677791943f57",
+   "8c826e4536e2",
+   "ece2ace90189",
+   "ffc85521ec70"
+  ],
+  "related": [
+   "surf.superposition",
+   "surf.lateral-continuity"
+  ],
+  "misconceptions": [
+   "Layers deposited chaotically then rearranged",
+   "Deposition independent of gravity"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.lateral-continuity",
+  "topic": "surface",
+  "title": "Principle of lateral continuity",
+  "vi": "Nguyên lý liên tục ngang: lớp trầm tích ban đầu là tấm liên tục theo phương ngang, kéo dài đến khi gặp ranh giới tự nhiên (đồi, đứt gãy). Nó KHÔNG dùng để xác định thứ tự lớp (đó là chồng lớp).",
+  "rule": "Layers originally extend laterally as continuous sheets until a natural boundary (hill, fault); used to correlate, NOT to order layers (= superposition)",
+  "questionIds": [
+   "83596ae2b500",
+   "d070bb41981a",
+   "ef5433dce9a1"
+  ],
+  "related": [
+   "surf.superposition",
+   "surf.original-horizontality"
+  ],
+  "misconceptions": [
+   "Lateral continuity determines the relative order of layers"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.unconformity-gap",
+  "topic": "surface",
+  "title": "Unconformity = gap in the rock record",
+  "vi": "Bất chỉnh hợp: bề mặt gián đoạn do nâng lên → bào mòn/ngừng lắng đọng → bị phủ trầm tích mới (kể cả trên đá magma xâm nhập hay biến chất bị lộ ra). Lớp bị thiếu = bào mòn hoặc gián đoạn trầm tích; không do con người. Chỉnh hợp (conformity) = lắng đọng liên tục.",
+  "rule": "Unconformity: uplift + erosion/nondeposition, then renewed deposition (can sit on exposed intrusive or metamorphic rock); missing layers = erosion or nondeposition; NOT caused by humans. Conformity = continuous deposition, no break",
+  "questionIds": [
+   "03375fe2b8a3",
+   "c69e15b4c66f",
+   "597a2afc24e5",
+   "7f054269c3bb",
+   "73699fd5f165",
+   "af6edc90866e",
+   "d139ac71bbdc"
+  ],
+  "related": [
+   "surf.unconformity-types",
+   "surf.superposition",
+   "surf.unconformity"
+  ],
+  "misconceptions": [
+   "Human activity causes unconformities",
+   "Unconformities only form on sedimentary rocks"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.unconformity-types",
+  "topic": "surface",
+  "title": "Types of unconformity",
+  "vi": "Bất chỉnh hợp góc (angular): lớp dưới nghiêng/uốn nếp bị bào mòn rồi lớp trẻ phủ ngang lên; bất chỉnh hợp không đồng nhất (nonconformity): trầm tích phủ trên đá magma/biến chất; song song (paraconformity/disconformity): các lớp song song có gián đoạn thời gian — lớp chứa hoá thạch không phải là một loại bất chỉnh hợp.",
+  "rule": "Angular = tilted/folded older layers below, younger horizontal layers above; nonconformity = sediments over igneous/metamorphic rock; disconformity/paraconformity = parallel layers with time gap. Signs: igneous/metamorphic beneath sediments and/or tilted layers beneath",
+  "questionIds": [
+   "3d446682b671",
+   "4c62d2be9477",
+   "c2c8cec085dd",
+   "bd05fda3e007"
+  ],
+  "related": [
+   "surf.unconformity-gap"
+  ],
+  "misconceptions": [
+   "\"Folded unconformity\" is a type",
+   "Fossil-bearing layers are a paraconformity"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.stratigraphic-units-basis",
+  "topic": "surface",
+  "title": "Basis of stratigraphic units",
+  "vi": "Thang/đơn vị địa tầng phân chia lớp đá theo đặc điểm vật lý (thạch học) — không theo tính axit–kiềm hay oxy hoá–khử.",
+  "rule": "Stratigraphic scale/units classify rock layers by physical (lithologic) properties, not by acidity/alkalinity or redox",
+  "questionIds": [
+   "cdb927758505",
+   "e187eb6abccc"
+  ],
+  "related": [
+   "surf.superposition"
+  ],
+  "misconceptions": [
+   "Stratigraphic units are based on acidity, alkalinity, oxidation"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.precambrian-eons",
+  "topic": "surface",
+  "title": "Precambrian = Hadean, Archean, Proterozoic",
+  "vi": "Tiền Cambri (Precambrian) gồm 3 liên đại: Hadean (Hỏa thành), Archean (Thái cổ), Proterozoic (Nguyên sinh).",
+  "rule": "Precambrian = 3 eons: Hadean → Archean → Proterozoic (then Phanerozoic)",
+  "questionIds": [
+   "1990229faa4f",
+   "3a5f704cd57e",
+   "4ab3dab74a31",
+   "4e6c2a77383c",
+   "c5fd525a25ac",
+   "f9d618edef94"
+  ],
+  "related": [
+   "surf.phanerozoic-eras",
+   "surf.proterozoic-subdivisions"
+  ],
+  "misconceptions": [
+   "Paleozoic is a Precambrian eon",
+   "Cambrian/Ordovician/Silurian are Precambrian"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.proterozoic-subdivisions",
+  "topic": "surface",
+  "title": "Proterozoic subdivisions",
+  "vi": "Liên đại Nguyên sinh (Proterozoic) chia thành 3 đại: Paleo-, Meso-, Neoproterozoic.",
+  "rule": "Proterozoic Eon → Paleoproterozoic, Mesoproterozoic, Neoproterozoic eras",
+  "questionIds": [
+   "94e7558a4729",
+   "f4a5b1d36110"
+  ],
+  "related": [
+   "surf.precambrian-eons"
+  ],
+  "misconceptions": [
+   "Proterozoic is divided into Archean–Proterozoic–Phanerozoic"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.phanerozoic-eras",
+  "topic": "surface",
+  "title": "Phanerozoic Eon = Paleozoic, Mesozoic, Cenozoic",
+  "vi": "Liên đại Hiển sinh (Phanerozoic) gồm 3 đại: Cổ sinh (Paleozoic), Trung sinh (Mesozoic), Tân sinh (Cenozoic) — không thuộc Archean/Precambrian.",
+  "rule": "Phanerozoic Eon contains the Paleozoic, Mesozoic and Cenozoic eras (not Archean/Precambrian; \"Mesozoic Eon\"/\"Quaternary Eon\" do not exist)",
+  "questionIds": [
+   "0bdf45e4ef8c",
+   "17ee5e37734d",
+   "7c041ae2008e",
+   "bd45d41c39c8",
+   "cdd58044736c"
+  ],
+  "related": [
+   "surf.era-order",
+   "surf.precambrian-eons"
+  ],
+  "misconceptions": [
+   "Mesozoic belongs to the Archean Eon",
+   "Mesozoic is an eon"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.era-order",
+  "topic": "surface",
+  "title": "Order of eras: Paleozoic → Mesozoic → Cenozoic",
+  "vi": "Thứ tự các đại: Cổ sinh → Trung sinh → Tân sinh; trước Mesozoic là Paleozoic.",
+  "rule": "Paleozoic (oldest) → Mesozoic → Cenozoic (most recent); era before Mesozoic = Paleozoic",
+  "questionIds": [
+   "09d9cf49adaa",
+   "27c3920e931d"
+  ],
+  "related": [
+   "surf.phanerozoic-eras"
+  ],
+  "misconceptions": [
+   "Precambrian is the era before the Mesozoic"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mesozoic-periods",
+  "topic": "surface",
+  "title": "Mesozoic periods: Triassic, Jurassic, Cretaceous",
+  "vi": "Đại Trung sinh gồm kỷ Trias (đầu tiên) – Jura – Creta.",
+  "rule": "Mesozoic = Triassic (first) → Jurassic → Cretaceous",
+  "questionIds": [
+   "2444c4715818",
+   "cdc0f342d833",
+   "92c45bdcbeea",
+   "d6119ff6d92b"
+  ],
+  "related": [
+   "surf.cenozoic-periods",
+   "surf.paleozoic-periods"
+  ],
+  "misconceptions": [
+   "Cretaceous belongs to the Cenozoic"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cenozoic-periods",
+  "topic": "surface",
+  "title": "Cenozoic periods: Paleogene, Neogene, Quaternary",
+  "vi": "Đại Tân sinh (gần nhất) gồm Paleogen, Neogen (cũ: Tertiary) và Đệ Tứ (Quaternary); Quaternary KHÔNG thuộc Cổ sinh.",
+  "rule": "Cenozoic (most recent era) = Paleogene + Neogene (old \"Tertiary\") + Quaternary; Quaternary is NOT Paleozoic",
+  "questionIds": [
+   "17859d72448f",
+   "459a2bba0d73",
+   "64c2051c5145",
+   "bdb4bc2bc606",
+   "8a0a8116e03d",
+   "f549f9f531ee"
+  ],
+  "related": [
+   "surf.mesozoic-periods",
+   "surf.paleozoic-periods"
+  ],
+  "misconceptions": [
+   "Quaternary belongs to the Paleozoic"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.paleozoic-periods",
+  "topic": "surface",
+  "title": "Paleozoic periods (Cambrian … Permian)",
+  "vi": "Đại Cổ sinh gồm Cambri, Ordovic, Silur, Devon, Carbon, Permi — Cambri không thuộc Tân sinh.",
+  "rule": "Paleozoic = Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian",
+  "questionIds": [
+   "6c3733008e1f"
+  ],
+  "related": [
+   "surf.cenozoic-periods",
+   "surf.mesozoic-periods"
+  ],
+  "misconceptions": [
+   "Cambrian is in the Cenozoic"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.time-unit-durations",
+  "topic": "surface",
+  "title": "Durations of geologic time units",
+  "vi": "Đại (era) kéo dài hàng trăm triệu năm; liên đại (eon) dài hơn nữa; kỷ, thế ngắn hơn (hàng chục triệu năm).",
+  "rule": "Eon > Era (several hundred million yr) > Period (tens of Myr) > Epoch",
+  "questionIds": [
+   "3ae88612f319",
+   "3efea628902c"
+  ],
+  "related": [
+   "surf.phanerozoic-eras"
+  ],
+  "misconceptions": [
+   "Periods last thousands of years",
+   "Eons last only millions of years"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.surface-processes-three",
+  "topic": "surface",
+  "title": "Three surface processes: weathering, mass wasting, erosion",
+  "vi": "3 quá trình bề mặt chính: phong hoá (weathering) – di chuyển khối (mass wasting) – xói mòn (erosion).",
+  "rule": "Major surface processes = Weathering – Mass wasting – Erosion",
+  "questionIds": [
+   "58d89259308a",
+   "dd82ad6206e3",
+   "0dd8730ea6e5",
+   "f28257b1f230"
+  ],
+  "related": [
+   "surf.weathering-causes"
+  ],
+  "misconceptions": [
+   "They are washout–transport–deposition"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-causes",
+  "topic": "surface",
+  "title": "Weathering agents: physical, chemical, biological",
+  "vi": "Phong hoá do các tác nhân vật lý, hoá học, sinh học.",
+  "rule": "Weathering factors = physical + chemical + biological",
+  "questionIds": [
+   "43eb3d8b39c9"
+  ],
+  "related": [
+   "surf.mechanical-weathering",
+   "surf.chemical-weathering-three-processes",
+   "surf.biochemical-weathering"
+  ],
+  "misconceptions": [
+   "Only physical and chemical"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mechanical-weathering",
+  "topic": "surface",
+  "title": "Mechanical (physical) weathering",
+  "vi": "Phong hoá cơ học phá vỡ đá thành mảnh nhưng KHÔNG đổi thành phần hoá học; trội ở nơi nhiệt độ ngày–đêm thay đổi mạnh (co giãn nhiệt).",
+  "rule": "Mechanical weathering breaks rock without chemical change; dominant where day–night temperature swings (thermal expansion/contraction)",
+  "questionIds": [
+   "ae4ebb0b0d4d"
+  ],
+  "related": [
+   "surf.exfoliation-mechanical",
+   "surf.chemical-weathering-three-processes",
+   "surf.mechanical-weathering-climate"
+  ],
+  "misconceptions": [
+   "Mechanical weathering changes composition"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.mechanical-weathering-climate",
+  "topic": "surface",
+  "title": "Mechanical weathering dominates with large temperature swings",
+  "vi": "Nơi nhiệt độ ngày–đêm thay đổi liên tục (khô hạn) → phong hoá CƠ HỌC trội do co giãn nhiệt.",
+  "rule": "Large day–night temperature changes → mechanical weathering by thermal expansion/contraction dominates",
+  "questionIds": [
+   "b064dc9712c3"
+  ],
+  "related": [
+   "surf.mechanical-weathering",
+   "surf.weathering-hot-humid"
+  ],
+  "misconceptions": [
+   "Chemical oxidation dominates there"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.exfoliation-mechanical",
+  "topic": "surface",
+  "title": "Exfoliation is mechanical weathering (course key)",
+  "vi": "Bong vỏ hành (exfoliation, kể cả \"spheroidal exfoliation\" theo khoá LMS) xếp vào phong hoá CƠ HỌC (giãn nở nhiệt, giảm tải) — không phải hoá học.",
+  "rule": "Exfoliation / onion-skin weathering = mechanical (thermal expansion, unloading), not chemical. LMS also files \"spheroidal exfoliation\" as mechanical",
+  "questionIds": [
+   "1eae76dd59d8",
+   "20656138f760",
+   "94093df321c0",
+   "96bb1535d4b4",
+   "ac7ba0f23329"
+  ],
+  "related": [
+   "surf.mechanical-weathering"
+  ],
+  "misconceptions": [
+   "Exfoliation is chemical because surface composition changes"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [
+   "96bb1535d4b4",
+   "ac7ba0f23329"
+  ],
+  "positional": []
+ },
+ {
+  "id": "surf.biochemical-weathering",
+  "topic": "surface",
+  "title": "Biological–chemical weathering",
+  "vi": "Vi khuẩn, thực vật tiết axit hữu cơ phá huỷ đá và hấp thụ nguyên tố → phong hoá SINH–HOÁ (biological-chemical).",
+  "rule": "Organisms (bacteria, plants) secreting organic acids that decompose rock = biological-chemical weathering (roots wedging = biological-physical)",
+  "questionIds": [
+   "07c8883e3496",
+   "126bbc4a64f9",
+   "81997a1efb0f"
+  ],
+  "related": [
+   "surf.weathering-causes",
+   "surf.chemical-weathering-three-processes"
+  ],
+  "misconceptions": [
+   "Plain chemical weathering",
+   "Biological-physical weathering"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.chemical-weathering-three-processes",
+  "topic": "surface",
+  "title": "Chemical weathering: dissolution, oxidation, hydrolysis",
+  "vi": "Phong hoá hoá học có 3 quá trình chính: HOÀ TAN – OXY HOÁ – THUỶ PHÂN (\"Hoà – Ô – Thuỷ\"); không phải khử/trung hoà, không phải chỉ 2 quá trình.",
+  "rule": "Chemical weathering = 3 processes: dissolution, oxidation, hydrolysis (NOT reduction/neutralization; not two processes)",
+  "questionIds": [
+   "1ac98d43888c",
+   "223a65ab07e3",
+   "5c9b6b005fe4",
+   "deabca87e5e3"
+  ],
+  "related": [
+   "surf.weathering-hot-humid",
+   "surf.karst-chemical-weathering"
+  ],
+  "misconceptions": [
+   "Reduction and oxidation are the two processes",
+   "Reduction–neutralization–oxidation"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-hot-humid",
+  "topic": "surface",
+  "title": "Chemical weathering is fastest in hot, wet climates",
+  "vi": "Phong hoá hoá học mạnh nhất khi nhiệt độ cao và nhiều nước (nóng ẩm); sản phẩm điển hình ở nhiệt đới ẩm là laterit đỏ nâu (silicat bị phân huỷ, tích tụ oxit Fe, Al).",
+  "rule": "Chemical weathering rate ↑ with high temperature + abundant water (hot & humid); humid-tropic product = laterite (silicates decomposed → residual Fe & Al oxides)",
+  "questionIds": [
+   "a0ed15c7bb29",
+   "b46b27ac290c",
+   "1f1266cb2e63",
+   "4791bfd9bfb8"
+  ],
+  "related": [
+   "surf.laterite-groundwater-leaching",
+   "surf.chemical-weathering-three-processes"
+  ],
+  "misconceptions": [
+   "Cold, dry or high-pressure conditions speed it up",
+   "Laterite comes from physical weathering or erosion"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-stages-zonation",
+  "topic": "surface",
+  "title": "Two properties of weathering: staged and zonal",
+  "vi": "Phong hoá có 2 tính chất: tính giai đoạn (staged) và tính phân đới (zonation).",
+  "rule": "Weathering has 2 characteristics: staged nature + zonation",
+  "questionIds": [
+   "61d1104a4383",
+   "9043ca5a0602"
+  ],
+  "related": [
+   "surf.weathering-crust"
+  ],
+  "misconceptions": [
+   "Natural and artificial",
+   "Foliation and bedding"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-time-new-minerals",
+  "topic": "surface",
+  "title": "Longer weathering → more new minerals",
+  "vi": "Thời gian phong hoá càng dài, càng nhiều vật liệu bị phá huỷ để tạo khoáng vật mới (không tái kết tinh trở lại trạng thái cũ).",
+  "rule": "The longer the weathering time, the more material is broken down into new minerals",
+  "questionIds": [
+   "4074c9b55b4d",
+   "abf4f7b3a155"
+  ],
+  "related": [
+   "surf.weathering-factors"
+  ],
+  "misconceptions": [
+   "Material recrystallizes back to its original state"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-factors",
+  "topic": "surface",
+  "title": "Weathering rates differ between rocks",
+  "vi": "Mỗi loại đá phong hoá với tốc độ khác nhau (thành phần, độ cứng, khí hậu).",
+  "rule": "Weathering rate depends on rock composition/hardness/climate → NOT the same for all rocks",
+  "questionIds": [
+   "de12320b630c",
+   "eb1e70d84bf2"
+  ],
+  "related": [
+   "surf.weathering-time-new-minerals"
+  ],
+  "misconceptions": [
+   "All rocks weather at the same rate"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-crust",
+  "topic": "surface",
+  "title": "Weathering crust",
+  "vi": "Vỏ phong hoá: lớp mỏng ngoài cùng của vỏ lục địa gồm sản phẩm phong hoá TẠI CHỖ.",
+  "rule": "Weathering crust = thin outer layer of CONTINENTAL crust made of in-place (residual) weathering products",
+  "questionIds": [
+   "fb80f179f3c3"
+  ],
+  "related": [
+   "surf.weathering-hot-humid",
+   "surf.weathering-stages-zonation"
+  ],
+  "misconceptions": [
+   "Ocean floor sediment layer",
+   "Whole oceanic crust"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.karst-chemical-weathering",
+  "topic": "surface",
+  "title": "Karst caves form by chemical weathering",
+  "vi": "Hang karst hình thành chủ yếu do phong hoá HOÁ HỌC (hoà tan đá vôi), không phải cơ học hay sinh học.",
+  "rule": "Karst caves/topography = chemical weathering (dissolution of limestone), NOT mechanical/physical",
+  "questionIds": [
+   "0d9259c6af07",
+   "e99fdc159e41",
+   "21d2e0df8aef",
+   "242953f39215",
+   "60aadc689cae",
+   "e86ec40091e0",
+   "ea49c0208442"
+  ],
+  "related": [
+   "surf.limestone-carbonic-acid",
+   "surf.karst-conditions"
+  ],
+  "misconceptions": [
+   "Karst caves are the result of mechanical weathering",
+   "Karst forms only by physical erosion of groundwater flow"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.limestone-carbonic-acid",
+  "topic": "surface",
+  "title": "Limestone dissolves in carbonic acid",
+  "vi": "Đá vôi (calcite) bị hoà tan bởi nước mưa/nước ngầm kết hợp CO₂ tạo axit cacbonic H₂CO₃.",
+  "rule": "Rain/groundwater + CO₂ → carbonic acid H₂CO₃ → dissolves calcite (CaCO₃)",
+  "questionIds": [
+   "4629614e7b32",
+   "8c3a3327ed2e",
+   "d6ca25b5f99f"
+  ],
+  "related": [
+   "surf.karst-chemical-weathering",
+   "min.limestone-chemical-sedimentary"
+  ],
+  "misconceptions": [
+   "Sodium in seawater replaces calcium",
+   "Heat/pressure or sunlight dissolve limestone"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.karst-conditions",
+  "topic": "surface",
+  "title": "Conditions for karst: soluble, permeable rock + groundwater",
+  "vi": "Karst hình thành ở đá DỄ HOÀ TAN và thấm tốt (đá vôi, dolomit, thạch cao, muối) do nước ngầm hoà tan → không chỉ ở đá vôi, liên quan chặt với nước ngầm.",
+  "rule": "Karst needs easily dissolved, permeable rock (limestone, dolomite, gypsum, salt) + circulating groundwater; not limestone-only; strongly linked to groundwater",
+  "questionIds": [
+   "35e3f07c98dd",
+   "38a94249ea75",
+   "c01729a3e042"
+  ],
+  "related": [
+   "surf.karst-chemical-weathering",
+   "surf.groundwater-geologic-activities"
+  ],
+  "misconceptions": [
+   "Karst occurs only in limestone",
+   "Karst has no relation to groundwater"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-vs-subsurface",
+  "topic": "surface",
+  "title": "Groundwater is part of subsurface water",
+  "vi": "Nước ngầm (groundwater) LÀ nước dưới đất (subsurface water) nhưng chỉ là một phần của nó → hai khái niệm không đồng nhất.",
+  "rule": "Groundwater ⊂ subsurface water: groundwater is subsurface water, but not all subsurface water is groundwater",
+  "questionIds": [
+   "21272d622183",
+   "4bfe4ea9c849"
+  ],
+  "related": [
+   "surf.groundwater-storage-classes"
+  ],
+  "misconceptions": [
+   "They are completely identical",
+   "Subsurface water is groundwater"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-storage-classes",
+  "topic": "surface",
+  "title": "Groundwater classification by storage conditions",
+  "vi": "Theo điều kiện tàng trữ: nước đới thông khí, nước ngầm (tầng chứa nước đầu tiên), nước giữa tầng có áp/không áp.",
+  "rule": "By storage: unsaturated-zone water, groundwater (first aquifer), confined/unconfined interlayer water",
+  "questionIds": [
+   "1ffaf21245bf"
+  ],
+  "related": [
+   "surf.unsaturated-zone",
+   "surf.saturated-zone"
+  ],
+  "misconceptions": [
+   "Surface water vs groundwater",
+   "Temporary vs permanent hardness"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.unsaturated-zone",
+  "topic": "surface",
+  "title": "Unsaturated (aeration) zone",
+  "vi": "Đới thông khí (unsaturated zone): từ mặt đất đến mực nước ngầm cao nhất MÙA LŨ; chứa nước mao dẫn, hấp phụ, màng mỏng, độ ẩm đất, thấu kính nước, nước cồn cát.",
+  "rule": "Unsaturated zone = ground surface → highest flood-season water table; holds capillary, adsorbed, film water, soil moisture, water lenses, dune water",
+  "questionIds": [
+   "2222fc1c9c25",
+   "a32cedcdd0dc"
+  ],
+  "related": [
+   "surf.saturated-zone",
+   "surf.groundwater-storage-classes"
+  ],
+  "misconceptions": [
+   "Boundary is the dry-season level",
+   "Capillary water is confined water"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.saturated-zone",
+  "topic": "surface",
+  "title": "Zone of saturation",
+  "vi": "Đới bão hoà: vùng DƯỚI mực nước ngầm, lỗ rỗng chứa đầy nước.",
+  "rule": "Saturated zone = below the water table, pores completely filled with water",
+  "questionIds": [
+   "ce33e85d17f6"
+  ],
+  "related": [
+   "surf.unsaturated-zone"
+  ],
+  "misconceptions": [
+   "Area above the water table with air in pores"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.permeability-grain-size",
+  "topic": "surface",
+  "title": "Finer grains → lower permeability",
+  "vi": "Hạt càng mịn, độ thấm càng THẤP: sét và đá không nứt nẻ thấm kém hơn cát rất nhiều.",
+  "rule": "Permeability decreases with grain size: clay & unfractured rock ≪ sand/gravel",
+  "questionIds": [
+   "5cebd5966b07",
+   "c27dadd7673a",
+   "cfa4c6c6cd1d"
+  ],
+  "related": [
+   "surf.aquifer-vs-aquitard"
+  ],
+  "misconceptions": [
+   "Smaller grains → higher permeability",
+   "Clay is more permeable than sand"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.aquifer-vs-aquitard",
+  "topic": "surface",
+  "title": "Aquitard (confining layer)",
+  "vi": "Lớp cách nước (aquitard): lớp thấm rất kém như sét, coi như không cho nước qua.",
+  "rule": "Aquitard = low-permeability layer (e.g. clay) that (practically) does not let water through",
+  "questionIds": [
+   "d5fcd8b56382",
+   "f3bb42007ba0"
+  ],
+  "related": [
+   "surf.permeability-grain-size"
+  ],
+  "misconceptions": [
+   "Fractured granite or karst is an aquitard"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.hydraulic-gradient",
+  "topic": "surface",
+  "title": "Groundwater moves slowly under gravity",
+  "vi": "Nước ngầm chuyển động CHẬM, chủ yếu do trọng lực (không do quán tính tự quay của Trái Đất).",
+  "rule": "Groundwater flow is driven mainly by gravity and is slow (not by Earth-rotation inertia)",
+  "questionIds": [
+   "67b4193b4e58",
+   "ecab356db43e"
+  ],
+  "related": [
+   "surf.permeability-grain-size"
+  ],
+  "misconceptions": [
+   "Groundwater moves fast due to Earth’s rotation"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-pollution",
+  "topic": "surface",
+  "title": "Groundwater can be polluted",
+  "vi": "Nước ngầm trong tầng chứa nước KHÔNG luôn sạch — vẫn có thể bị ô nhiễm.",
+  "rule": "Aquifer groundwater can be contaminated (not always clean)",
+  "questionIds": [
+   "cb8ee2e9fa4b"
+  ],
+  "related": [
+   "surf.land-subsidence-groundwater"
+  ],
+  "misconceptions": [
+   "Groundwater is always clean"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.desert-groundwater",
+  "topic": "surface",
+  "title": "Deserts can have groundwater",
+  "vi": "Dưới sa mạc Sahara vẫn có nước ngầm (tầng chứa nước hoá thạch lớn).",
+  "rule": "Groundwater exists even under deserts (Sahara has large fossil aquifers)",
+  "questionIds": [
+   "d74f8a41e413"
+  ],
+  "related": [
+   "surf.groundwater-vs-subsurface"
+  ],
+  "misconceptions": [
+   "There is no groundwater under the Sahara"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.groundwater-geologic-activities",
+  "topic": "surface",
+  "title": "Geological activities of groundwater",
+  "vi": "Hoạt động địa chất của nước ngầm: suối nước nóng, mạch phun (geyser), địa hình karst, hố sụt.",
+  "rule": "Groundwater geologic work = hot springs + geysers + karst topography + sinkholes (all)",
+  "questionIds": [
+   "cfe3e5af8aab"
+  ],
+  "related": [
+   "surf.karst-conditions"
+  ],
+  "misconceptions": [
+   "Only karst and sinkholes",
+   "Producing tap water"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.land-subsidence-groundwater",
+  "topic": "surface",
+  "title": "Land subsidence from groundwater over-extraction",
+  "vi": "Khai thác nước ngầm quá mức là nguyên nhân chính gây sụt lún đất.",
+  "rule": "Excessive groundwater extraction → land subsidence",
+  "questionIds": [
+   "06111ab4ddfb"
+  ],
+  "related": [
+   "surf.groundwater-pollution"
+  ],
+  "misconceptions": [
+   "Riverbank erosion or rain causes subsidence"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.delta-shape",
+  "topic": "surface",
+  "title": "Delta: triangle, apex upstream, base to the sea",
+  "vi": "Châu thổ (delta): vùng bồi tụ ở cửa sông hình tam giác, ĐỈNH hướng thượng nguồn, ĐÁY loe ra biển.",
+  "rule": "Delta = triangular depositional area at river mouth; apex → upstream, base → sea",
+  "questionIds": [
+   "0950ae357fd2",
+   "3483fdd375ea",
+   "772a596fdada",
+   "8724a4b8eb29",
+   "a04d95aaaf42",
+   "e8ed89d9d550"
+  ],
+  "related": [
+   "surf.river-terrace",
+   "surf.downstream-energy-deposition"
+  ],
+  "misconceptions": [
+   "Apex faces the sea",
+   "Direction set by Earth’s rotation"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.river-terrace",
+  "topic": "surface",
+  "title": "River terrace",
+  "vi": "Thềm sông: bãi bồi cũ bị bỏ lại trên cao do nâng kiến tạo hoặc mực nước biển hạ.",
+  "rule": "River terrace = former floodplain left elevated by regional uplift or sea-level fall",
+  "questionIds": [
+   "6a16c786931f"
+  ],
+  "related": [
+   "surf.delta-shape"
+  ],
+  "misconceptions": [
+   "A terrace is a triangular deposit"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.oxbow-lower-course",
+  "topic": "surface",
+  "title": "Oxbow lakes are typical of the lower course",
+  "vi": "Uốn khúc mạnh và hồ móng ngựa (oxbow lake) đặc trưng cho HẠ LƯU sông.",
+  "rule": "Strong meanders + oxbow lakes = characteristic of the downstream / lower course",
+  "questionIds": [
+   "0d3e82874a95",
+   "3433892c80e9",
+   "359a1d78e9a5",
+   "e9531fa22387",
+   "ff0c0aade267"
+  ],
+  "related": [
+   "surf.oxbow-origin",
+   "surf.meanders-mid-and-lower"
+  ],
+  "misconceptions": [
+   "Oxbow lakes belong to the upper or middle course"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.oxbow-origin",
+  "topic": "surface",
+  "title": "Oxbow lake origin",
+  "vi": "Hồ móng ngựa trước đây là một khúc sông uốn khúc bị cắt rời.",
+  "rule": "Oxbow lake = cut-off meander, formerly a section of the river",
+  "questionIds": [
+   "0ed0b100fbcd"
+  ],
+  "related": [
+   "surf.oxbow-lower-course"
+  ],
+  "misconceptions": [
+   "A former crater or evaporated lake"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.meanders-mid-and-lower",
+  "topic": "surface",
+  "title": "Meanders occur in middle and lower courses",
+  "vi": "Lòng sông chữ U, uốn khúc gặp ở cả TRUNG LƯU và HẠ LƯU; thượng lưu có thung lũng chữ V.",
+  "rule": "U-shaped meandering channels occur in BOTH midstream and downstream (upstream = V-valley) → meanders are not downstream-only",
+  "questionIds": [
+   "4d551835cf67",
+   "882b64a80d14"
+  ],
+  "related": [
+   "surf.oxbow-lower-course",
+   "surf.downstream-energy-deposition"
+  ],
+  "misconceptions": [
+   "Meanders only occur downstream"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.downstream-energy-deposition",
+  "topic": "surface",
+  "title": "Reduced stream energy → meandering & deposition downstream",
+  "vi": "Về hạ lưu độ dốc thoải, năng lượng dòng chảy GIẢM → sông uốn khúc và bồi tụ mạnh nhất.",
+  "rule": "Downstream: gentle gradient, reduced stream energy → meandering and strongest deposition",
+  "questionIds": [
+   "ba39b8df8b11",
+   "3e9de99b0687"
+  ],
+  "related": [
+   "surf.meanders-mid-and-lower",
+   "surf.longitudinal-profile"
+  ],
+  "misconceptions": [
+   "Meandering is caused by increased stream energy",
+   "Deposition is strongest upstream"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.longitudinal-profile",
+  "topic": "surface",
+  "title": "River longitudinal profile",
+  "vi": "Trắc diện dọc sông: đồ thị cao độ đáy sông từ thượng nguồn đến hạ lưu; dốc ở thượng lưu, thoải dần về cửa; sông chảy từ cao xuống thấp.",
+  "rule": "Longitudinal profile = riverbed elevation from source to mouth; steep upstream, gentle near mouth; rivers flow high → low",
+  "questionIds": [
+   "21f2d4d0bc7b",
+   "d6cd6e8d40c5",
+   "d23cabd8effb"
+  ],
+  "related": [
+   "surf.flow-velocity-controls",
+   "surf.downstream-energy-deposition"
+  ],
+  "misconceptions": [
+   "Rivers flow from low to high elevation"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.flow-velocity-controls",
+  "topic": "surface",
+  "title": "Flow velocity controls erosion and transport",
+  "vi": "Độ dốc lớn → vận tốc lớn; vận tốc dòng chảy là yếu tố chính quyết định khả năng xói lở và vận chuyển trầm tích của sông.",
+  "rule": "Steeper gradient → faster flow; flow velocity is the main control on river erosion rate and transport capacity",
+  "questionIds": [
+   "213b863c8447",
+   "70dee18933f9",
+   "d97c93fd6e59"
+  ],
+  "related": [
+   "surf.longitudinal-profile",
+   "surf.turbulent-flow-transport",
+   "surf.cut-bank-point-bar"
+  ],
+  "misconceptions": [
+   "Hard riverbeds or flow direction control erosion"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.turbulent-flow-transport",
+  "topic": "surface",
+  "title": "Turbulent flow transports sediment better",
+  "vi": "Dòng rối (turbulent) khuấy trộn, nâng hạt tốt hơn dòng chảy tầng (laminar) → vận chuyển trầm tích hiệu quả hơn.",
+  "rule": "Turbulent flow lifts and carries sediment more effectively than laminar flow",
+  "questionIds": [
+   "884d788d4ea5"
+  ],
+  "related": [
+   "surf.flow-velocity-controls"
+  ],
+  "misconceptions": [
+   "Laminar flow transports more"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cut-bank-point-bar",
+  "topic": "surface",
+  "title": "Erode one bank, deposit on the other",
+  "vi": "\"Lở bên này bồi bên kia\": bờ lõm (lở) có vận tốc LỚN nhất và chỗ sâu nhất; bờ lồi (bồi) có vận tốc NHỎ nhất.",
+  "rule": "In a bend: outer/cut bank = highest velocity, deepest, eroding; inner bank (point bar) = lowest velocity, depositing",
+  "questionIds": [
+   "52389149a6fb",
+   "d646f0116823",
+   "31c3947c5b68"
+  ],
+  "related": [
+   "surf.flow-velocity-controls"
+  ],
+  "misconceptions": [
+   "Both banks have the same velocity"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.river-transport-modes",
+  "topic": "surface",
+  "title": "Rivers transport sediment mechanically and chemically",
+  "vi": "Sông vận chuyển cả cơ học (lăn, nhảy, lơ lửng) và hoá học (hoà tan) → không chỉ cơ học.",
+  "rule": "River load = mechanical (bed load: rolling/saltation; suspended) + chemical (dissolved load)",
+  "questionIds": [
+   "24ad3d15b0d0"
+  ],
+  "related": [
+   "surf.river-sediment-source"
+  ],
+  "misconceptions": [
+   "Rivers only transport mechanically"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.river-sediment-source",
+  "topic": "surface",
+  "title": "River sediments come from basin erosion",
+  "vi": "Trầm tích sông/lòng sông có nguồn gốc chủ yếu từ xói mòn và vận chuyển đất đá trong lưu vực.",
+  "rule": "River sediment = erosion + transport of soil and rock from the drainage basin",
+  "questionIds": [
+   "53f622849d80",
+   "73d6c008b713",
+   "9a2163cff1f9",
+   "a3b0e6bab2ee"
+  ],
+  "related": [
+   "surf.river-transport-modes"
+  ],
+  "misconceptions": [
+   "From organisms, evaporation, sea or human activity"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.riverbed-change",
+  "topic": "surface",
+  "title": "Riverbeds change naturally",
+  "vi": "Lòng sông luôn biến đổi theo thời gian do xói lở, bồi tụ tự nhiên.",
+  "rule": "Riverbeds change over time through natural erosion/deposition",
+  "questionIds": [
+   "40d9b9f4080a"
+  ],
+  "related": [
+   "surf.cut-bank-point-bar"
+  ],
+  "misconceptions": [
+   "Riverbeds are fixed"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.climate-river-discharge",
+  "topic": "surface",
+  "title": "Climate change affects river discharge",
+  "vi": "Biến đổi khí hậu làm thay đổi lượng mưa → thay đổi lưu lượng sông.",
+  "rule": "Climate change alters precipitation → alters river discharge",
+  "questionIds": [
+   "162d126252ad"
+  ],
+  "related": [
+   "surf.stream-order-discharge"
+  ],
+  "misconceptions": [
+   "Discharge is independent of climate"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.stream-order-discharge",
+  "topic": "surface",
+  "title": "Higher stream order → greater discharge",
+  "vi": "Cấp sông (stream order) càng lớn, lưu lượng càng lớn.",
+  "rule": "Larger stream order → larger discharge",
+  "questionIds": [
+   "d52e2f48d7c5"
+  ],
+  "related": [
+   "surf.climate-river-discharge"
+  ],
+  "misconceptions": [
+   "Stream order is unrelated to discharge"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.downstream-fining",
+  "topic": "surface",
+  "title": "Downstream fining (and better sorting)",
+  "vi": "Về hạ lưu trầm tích nhìn chung MỊN hơn và chọn lọc TỐT hơn; nhưng vẫn có thể gặp hạt thô (lũ lớn) — không tuyệt đối.",
+  "rule": "Toward downstream, sediments generally become finer and better sorted; coarse grains can still occur (floods) → \"cannot occur\" is false",
+  "questionIds": [
+   "656d17c4eb7c",
+   "568419e50a5d",
+   "c0032604b61a"
+  ],
+  "related": [
+   "surf.transport-distance-maturity",
+   "surf.low-energy-environment"
+  ],
+  "misconceptions": [
+   "Downstream sediments are poorly sorted",
+   "Coarse sediment can never occur downstream"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.transport-distance-maturity",
+  "topic": "surface",
+  "title": "Farther from source → rounder, better sorted",
+  "vi": "Càng xa nguồn, hạt càng tròn, nhẵn và chọn lọc tốt hơn; trầm tích sông gần nguồn chọn lọc KÉM hơn biển sâu.",
+  "rule": "Greater transport distance → more rounded, smoother, better sorted; river (near source) sorting is worse than deep marine",
+  "questionIds": [
+   "1df0578a3131",
+   "6bc62d01a788",
+   "8d844302fa46"
+  ],
+  "related": [
+   "surf.downstream-fining",
+   "surf.low-energy-environment"
+  ],
+  "misconceptions": [
+   "Farther grains become more angular",
+   "Rivers are better sorted than deep sea"
+  ],
+  "diagram": "river-profile",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.low-energy-environment",
+  "topic": "surface",
+  "title": "Energy controls grain size: coarse = high energy, fine = low energy",
+  "vi": "Môi trường năng lượng CAO (suối chảy xiết, lòng sông, bờ biển sóng mạnh) tích tụ hạt thô (cuội, sỏi, cát → conglomerate); năng lượng THẤP (hồ lặng, đầm, biển sâu) tích tụ hạt mịn (sét, bột).",
+  "rule": "High-energy (fast streams, riverbeds, wave-beaten coasts) → coarse, rolling grains (gravel, pebbles, conglomerate); low-energy (calm lake, swamp, deep sea) → fine clay/silt",
+  "questionIds": [
+   "03563f0c4aea",
+   "1729f893e135",
+   "1ea1a077f07d",
+   "33e4d5594e6f",
+   "64a051646de1",
+   "74b5318a5086",
+   "8d0c8cb0eb15",
+   "c22bb9553b6b",
+   "c31d468bbe66",
+   "cf9657319210",
+   "da17b8994395"
+  ],
+  "related": [
+   "surf.downstream-fining",
+   "surf.clastic-grain-size-classification"
+  ],
+  "misconceptions": [
+   "Coarse sediment settles in low-energy settings",
+   "Deep ocean is high-energy"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.clastic-grain-size-classification",
+  "topic": "surface",
+  "title": "Clastic sediments/rocks are classified by grain size",
+  "vi": "Trầm tích vụn và đá trầm tích vụn phân loại chủ yếu theo KÍCH THƯỚC HẠT (cuội, cát, bột, sét).",
+  "rule": "Clastic particles/rocks classified by grain size (gravel → sand → silt → clay)",
+  "questionIds": [
+   "4e9dc442518b",
+   "ac3022bc4984",
+   "cbf89dab0192",
+   "d4f07b9ed576"
+  ],
+  "related": [
+   "surf.low-energy-environment"
+  ],
+  "misconceptions": [
+   "By cement or chemical composition"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sand-clastic-sediment",
+  "topic": "surface",
+  "title": "Sand deposits are clastic (mechanical) sediment",
+  "vi": "Cát do gió, nước vận chuyển và lắng đọng (vd. bãi cát miền Trung) là trầm tích VỤN (cơ học): phong hoá → vận chuyển → lắng đọng cơ học.",
+  "rule": "Wind/water-transported sand (e.g. Central Vietnam beaches) = clastic/mechanical sediment from weathering → transport → deposition",
+  "questionIds": [
+   "479ae2e973c4",
+   "6e2eafea9beb",
+   "e45d8f53ec6f"
+  ],
+  "related": [
+   "surf.clastic-grain-size-classification",
+   "surf.sandstone-quartz"
+  ],
+  "misconceptions": [
+   "Coastal sand is chemical or biological sediment"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sandstone-quartz",
+  "topic": "surface",
+  "title": "Sandstone is mainly quartz",
+  "vi": "Cát kết (sandstone) có thành phần chủ yếu là thạch anh (quartz).",
+  "rule": "Sandstone ≈ mostly quartz grains",
+  "questionIds": [
+   "0a1d59764d07",
+   "3d1e3554438d",
+   "85dd73d1fc48",
+   "98448636a7f8"
+  ],
+  "related": [
+   "surf.sand-clastic-sediment",
+   "surf.chert-silica"
+  ],
+  "misconceptions": [
+   "Basalt or shale is mainly quartz"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.chert-silica",
+  "topic": "surface",
+  "title": "Chert is SiO₂ sedimentary rock",
+  "vi": "Chert (đá phiến silic) là đá trầm tích chủ yếu SiO₂.",
+  "rule": "Chert = sedimentary rock made mainly of SiO₂ (microcrystalline quartz)",
+  "questionIds": [
+   "4cd825a0a04a"
+  ],
+  "related": [
+   "surf.sandstone-quartz"
+  ],
+  "misconceptions": [
+   "Chert is not sedimentary"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.limestone-chemical-sedimentary",
+  "topic": "mineralogy",
+  "title": "Limestone = chemical/biochemical sedimentary rock (Ha Long, Phong Nha)",
+  "vi": "Đá vôi chủ yếu là CaCO₃, là đá trầm tích hoá học / sinh hoá (vd. Hạ Long, Phong Nha – Kẻ Bàng: tích tụ CaCO₃ rồi nâng kiến tạo, không liên quan magma).",
+  "rule": "Limestone = CaCO₃, chemical/biochemical sedimentary rock; Ha Long & Phong Nha–Kẻ Bàng limestone = CaCO₃ accumulation + tectonic uplift, not igneous",
+  "questionIds": [
+   "a4beeb5bcf1f",
+   "ab93c599b497",
+   "dc49787317f2",
+   "f74faed63a42"
+  ],
+  "related": [
+   "surf.limestone-carbonic-acid",
+   "min.marble-from-limestone"
+  ],
+  "misconceptions": [
+   "Ha Long limestone is clastic or igneous"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.limestone-caco3",
+  "topic": "mineralogy",
+  "title": "Limestone is mainly CaCO₃ (calcite)",
+  "vi": "Đá vôi chủ yếu là CaCO₃ (calcite).",
+  "rule": "Limestone = mainly calcite CaCO₃ (NaCl = halite, FeS₂ = pyrite, Na₂CO₃ = soda are distractors)",
+  "questionIds": [
+   "e38205e84c2b"
+  ],
+  "related": [
+   "min.limestone-chemical-sedimentary",
+   "surf.limestone-carbonic-acid"
+  ],
+  "misconceptions": [
+   "Limestone is NaCl or Na₂CO₃"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sedimentary-rock-formation",
+  "topic": "surface",
+  "title": "How and where sedimentary rocks form",
+  "vi": "Đá trầm tích hình thành TRÊN BỀ MẶT (lòng sông, hồ, biển, châu thổ) qua lắng đọng → nén chặt → gắn kết vật liệu bở rời; sâu, nóng, áp cao là biến chất.",
+  "rule": "Sedimentary rocks form at the surface (rivers, lakes, seas, deltas) by deposition → compaction → cementation; deep high P–T = metamorphism",
+  "questionIds": [
+   "b2f1c672f42f",
+   "f7795f6d9fa0",
+   "a496765d2078"
+  ],
+  "related": [
+   "surf.bedding",
+   "min.marble-from-limestone"
+  ],
+  "misconceptions": [
+   "Sedimentary rocks form deep at high pressure and temperature"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.bedding",
+  "topic": "surface",
+  "title": "Bedding: hallmark of sedimentary rocks",
+  "vi": "Đặc trưng cơ bản của đá trầm tích là cấu tạo PHÂN LỚP (bedding), có tính nhịp (rhythmicity); mỗi mặt phân lớp đánh dấu kết thúc một giai đoạn lắng đọng và bắt đầu giai đoạn mới.",
+  "rule": "Basic feature of sedimentary rocks = bedding (rhythmic layering); each bedding plane marks the end of one depositional stage and start of another (foliation = metamorphic, vesicles/flow = igneous)",
+  "questionIds": [
+   "78329ad9d741",
+   "f3faf1af2ed5",
+   "207af7ce3fe9",
+   "86d56d64fa45"
+  ],
+  "related": [
+   "surf.cross-bedding",
+   "surf.sedimentary-rock-formation"
+  ],
+  "misconceptions": [
+   "Foliation is the sedimentary hallmark",
+   "Bedding is random"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cross-bedding",
+  "topic": "surface",
+  "title": "Cross-bedding forms in water/wind deposits",
+  "vi": "Phân lớp xiên (cross-bedding) gặp trong trầm tích do dòng nước và gió (đụn cát, lòng sông).",
+  "rule": "Cross-bedding = sediments deposited by currents of water or wind (dunes, river channels)",
+  "questionIds": [
+   "7f0f9235e3c8",
+   "e98bb1d341ff"
+  ],
+  "related": [
+   "surf.bedding"
+  ],
+  "misconceptions": [
+   "Cross-bedding is tectonic or volcanic"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sedimentary-fossils",
+  "topic": "surface",
+  "title": "Sedimentary rocks commonly contain fossils",
+  "vi": "Đá trầm tích thường chứa hoá thạch (hình thành ở điều kiện bề mặt, không bị nung chảy).",
+  "rule": "Fossils are commonly preserved in sedimentary rocks",
+  "questionIds": [
+   "f542251c7bc5"
+  ],
+  "related": [
+   "surf.fossil-dating-relative"
+  ],
+  "misconceptions": [
+   "Fossils occur mainly in igneous rocks"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sedimentary-coverage",
+  "topic": "surface",
+  "title": "Sedimentary rocks cover ~75% of the surface",
+  "vi": "Đá trầm tích phủ khoảng 75% bề mặt (lục địa) nhưng chỉ ~5% thể tích vỏ Trái Đất.",
+  "rule": "~75% of Earth’s surface rocks are sedimentary (but only ~5% of crustal volume)",
+  "questionIds": [
+   "dd2257cf1ce4",
+   "f76f17bcc663"
+  ],
+  "related": [
+   "surf.sedimentary-rock-formation"
+  ],
+  "misconceptions": [
+   "5% (confusing area with volume)"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.sedimentary-environment-sorting",
+  "topic": "surface",
+  "title": "Sedimentary environment indicates sorting (course key)",
+  "vi": "Theo khoá LMS: môi trường trầm tích giúp xác định / chỉ thị độ CHỌN LỌC (sorting) của trầm tích.",
+  "rule": "Sedimentary environment (energy, transport) ↔ sediment sorting; LMS answer = \"sorting\"",
+  "questionIds": [
+   "c4fb0d49aa85",
+   "d23b531d4c6e"
+  ],
+  "related": [
+   "surf.transport-distance-maturity",
+   "surf.low-energy-environment"
+  ],
+  "misconceptions": [
+   "It indicates climate change or human impact"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.fold-vs-fault-deformation",
+  "topic": "surface",
+  "title": "Folds = ductile, faults = fracture (brittle) deformation",
+  "vi": "Nếp uốn là kết quả biến dạng DẺO (ductile); đứt gãy là kết quả biến dạng phá huỷ (fracture/brittle).",
+  "rule": "Folds ← ductile deformation; faults ← fracture (brittle) deformation (course term: \"fracture deformation\")",
+  "questionIds": [
+   "068c9f2fe23f",
+   "a8a9cbdae163",
+   "d83301d9132a",
+   "df7e4a953037"
+  ],
+  "related": [
+   "surf.stress-types-effects",
+   "surf.yield-point-ductile"
+  ],
+  "misconceptions": [
+   "Folds are brittle deformation",
+   "Faults are ductile"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.deformation-definition",
+  "topic": "surface",
+  "title": "Deformation (definition)",
+  "vi": "Biến dạng (deformation): mọi thay đổi hình dạng hoặc kích thước ban đầu của khối đá do hoạt động kiến tạo.",
+  "rule": "Deformation = any change in original shape/size of a rock body due to tectonic stress",
+  "questionIds": [
+   "de517e7cc793"
+  ],
+  "related": [
+   "surf.fold-vs-fault-deformation"
+  ],
+  "misconceptions": [
+   "Mass movement or weathering"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.yield-point-ductile",
+  "topic": "surface",
+  "title": "Beyond the yield point: ductile (plastic) deformation",
+  "vi": "Trên đường cong ứng suất–biến dạng, vượt điểm chảy (yield point) vật liệu bắt đầu biến dạng DẺO (vĩnh viễn), chưa phá huỷ/giòn ngay.",
+  "rule": "Stress–strain curve: elastic → past yield point = ductile/plastic (permanent) deformation → fracture only later",
+  "questionIds": [
+   "289fa81cebbd",
+   "64201244e3c2"
+  ],
+  "related": [
+   "surf.fold-vs-fault-deformation"
+  ],
+  "misconceptions": [
+   "Past the yield point the material immediately fails / becomes brittle"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.stress-types-effects",
+  "topic": "surface",
+  "title": "Tension stretches, compression folds, shear slides",
+  "vi": "Ứng suất kéo (tensional) làm giãn đá; nén ép (compressional) kéo dài tạo nếp uốn; ứng suất cắt (shear) gây trượt, dịch chuyển.",
+  "rule": "Tensional → stretches rock; compressional (prolonged) → shortens/folds; shear → sliding/displacement",
+  "questionIds": [
+   "33e70ccb1299",
+   "f863dfe5d463",
+   "ed92f354efd4"
+  ],
+  "related": [
+   "surf.uniform-vs-differential-stress",
+   "surf.fold-vs-fault-deformation"
+  ],
+  "misconceptions": [
+   "Tension compresses rock",
+   "Shear stretches rock"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.uniform-vs-differential-stress",
+  "topic": "surface",
+  "title": "Uniform vs differential stress",
+  "vi": "Ứng suất đều (uniform): lực bằng nhau theo MỌI phương (như áp suất thuỷ tĩnh); ứng suất lệch (differential): lực KHÔNG bằng nhau theo các phương.",
+  "rule": "Uniform (confining) stress = equal in all directions; differential stress = unequal in different directions",
+  "questionIds": [
+   "4b0641840f74",
+   "fb2bc729a7bd"
+  ],
+  "related": [
+   "surf.stress-types-effects"
+  ],
+  "misconceptions": [
+   "Uniform = equal in one direction"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.fault-types",
+  "topic": "surface",
+  "title": "Fault types by hanging-wall motion",
+  "vi": "Đứt gãy thuận (normal): cánh treo đi XUỐNG; nghịch (reverse): cánh treo đi LÊN; chờm (thrust): đứt gãy nghịch góc dốc < 15°; trượt bằng (strike-slip): mặt thẳng đứng, chuyển động song song đường phương.",
+  "rule": "Normal: hanging wall DOWN; reverse: hanging wall UP; thrust = reverse fault with dip < 15°; strike-slip: vertical plane, motion parallel to strike",
+  "questionIds": [
+   "53d54e00999d",
+   "8e9aedf0a3b2",
+   "9561e67529ad",
+   "fb709a93941b"
+  ],
+  "related": [
+   "surf.normal-fault-extension",
+   "surf.strike-and-dip"
+  ],
+  "misconceptions": [
+   "Normal fault hanging wall moves up",
+   "Thrust dip angle < 55°"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.normal-fault-extension",
+  "topic": "surface",
+  "title": "Normal faults: tension → horsts & grabens",
+  "vi": "Đứt gãy thuận hình thành do ứng suất KÉO, tạo địa hào (graben) và địa luỹ (horst) — không tạo đồng bằng châu thổ.",
+  "rule": "Normal faults form under tensional stress and create grabens & horsts (not delta plains)",
+  "questionIds": [
+   "fe08b9e33095",
+   "9761517f9987",
+   "dbb4149ebecf"
+  ],
+  "related": [
+   "surf.fault-types",
+   "surf.stress-types-effects"
+  ],
+  "misconceptions": [
+   "Normal faults form under compression",
+   "Normal faults create delta plains"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.strike-and-dip",
+  "topic": "surface",
+  "title": "Strike and dip of a bedding plane",
+  "vi": "Đường phương (strike): giao tuyến của mặt lớp với mặt phẳng nằm ngang; hướng dốc (dip direction): vuông góc đường phương, chỉ hướng lớp nghiêng xuống.",
+  "rule": "Strike = horizontal line of intersection of bedding plane with a horizontal plane; dip direction ⟂ strike, pointing down-slope of the layer",
+  "questionIds": [
+   "58c2d11edbc2",
+   "5a5b5749d521",
+   "6e043e0b066c"
+  ],
+  "related": [
+   "surf.fault-types"
+  ],
+  "misconceptions": [
+   "Strike parallels the fold axis",
+   "Dip is parallel to strike"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.anticline-core-older",
+  "topic": "surface",
+  "title": "Anticline: oldest rocks in the core",
+  "vi": "Nếp lồi (anticline): nhân là đá CỔ nhất, hai cánh trẻ dần; nếp lõm (syncline) ngược lại.",
+  "rule": "Anticline = oldest rocks in center, younger outward; syncline = youngest in center",
+  "questionIds": [
+   "15c1d2a87842"
+  ],
+  "related": [
+   "surf.anticline-petroleum-trap"
+  ],
+  "misconceptions": [
+   "Syncline has older rocks in the core"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.anticline-petroleum-trap",
+  "topic": "surface",
+  "title": "Petroleum accumulates in anticlines",
+  "vi": "Dầu khí (nhẹ) di chuyển lên và tích tụ ở đỉnh nếp lồi (anticline) – bẫy cấu trúc.",
+  "rule": "Oil/gas migrate upward and are trapped at the crest of anticlines",
+  "questionIds": [
+   "d6f8bf835c04"
+  ],
+  "related": [
+   "surf.anticline-core-older",
+   "surf.bach-ho-fractured-granite"
+  ],
+  "misconceptions": [
+   "Petroleum accumulates in synclines"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.fold-study-purpose",
+  "topic": "surface",
+  "title": "Why study folds (Vietnam)",
+  "vi": "Nghiên cứu nếp uốn trong đá trầm tích ở Việt Nam giúp hiểu cấu trúc địa tầng và lịch sử hình thành địa chất của vùng.",
+  "rule": "Studying folds → understand stratigraphic structure and geological history of the region",
+  "questionIds": [
+   "1558385b89ec",
+   "60decb4547c7",
+   "e331997dab50"
+  ],
+  "related": [
+   "surf.fold-vs-fault-deformation"
+  ],
+  "misconceptions": [
+   "To predict climate, tourism or landslides"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.vn-faults-mountains",
+  "topic": "surface",
+  "title": "Faults in Vietnam relate to mountain building",
+  "vi": "Đứt gãy trong đá ở Việt Nam chủ yếu liên quan tới hình thành các dãy núi lớn, không phải các đồng bằng châu thổ (sông Hồng, Mekong).",
+  "rule": "Vietnam’s faults are mainly related to forming large mountain ranges, not delta plains",
+  "questionIds": [
+   "d91572968c64",
+   "e6b0d959653e"
+  ],
+  "related": [
+   "geo.vn-northwest-collision-uplift",
+   "surf.normal-fault-extension"
+  ],
+  "misconceptions": [
+   "Faults formed the Red River and Mekong deltas"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.saturated-soil-landslide",
+  "topic": "surface",
+  "title": "Water-saturated soil → higher landslide risk",
+  "vi": "Đất bão hoà / quá nhiều nước → giảm lực liên kết, tăng nguy cơ trượt lở.",
+  "rule": "Oversaturated soil → lower cohesion/friction → landslide risk increases",
+  "questionIds": [
+   "1100b9d4e01b",
+   "4cc82edfd0b0",
+   "de721f90d8e9"
+  ],
+  "related": [
+   "surf.slope-stability-factors"
+  ],
+  "misconceptions": [
+   "Water increases cohesion and stability"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.slope-stability-factors",
+  "topic": "surface",
+  "title": "Factors controlling mass movement",
+  "vi": "Chuyển động khối chịu ảnh hưởng của trọng lực, góc dốc, nước và vật liệu; làm dốc sườn tăng nguy cơ trượt; neo, phụt vữa, thoát nước là biện pháp gia cố.",
+  "rule": "Mass movement depends on gravity, slope angle, water, material (all); steepening a slope raises risk; anchors, grouting, drainage stabilize",
+  "questionIds": [
+   "2883cb62247d",
+   "4c173aa32988"
+  ],
+  "related": [
+   "surf.saturated-soil-landslide",
+   "surf.rock-fall",
+   "surf.landslide-triggers"
+  ],
+  "misconceptions": [
+   "Drainage or anchors increase landslide risk"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "4c173aa32988"
+  ]
+ },
+ {
+  "id": "surf.rock-fall",
+  "topic": "surface",
+  "title": "Rock fall: strong rock falling from steep cliffs",
+  "vi": "Đá cứng, gắn kết tốt (đá kết tinh, đá trầm tích) dịch chuyển kiểu RƠI (fall); đá rơi xảy ra ở vách dốc đứng (khoá LMS: \"chỉ ở vách dốc đứng\").",
+  "rule": "Strong, well-cemented rock moves by FALL (free fall from steep cliffs), unlike slides/flows of soil",
+  "questionIds": [
+   "619b0a22c7e7",
+   "89a2d1239aab"
+  ],
+  "related": [
+   "surf.slope-stability-factors",
+   "surf.creep"
+  ],
+  "misconceptions": [
+   "Strong rock moves by flow"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.creep",
+  "topic": "surface",
+  "title": "Creep",
+  "vi": "Trườn (creep): vật liệu bở rời dịch chuyển xuống dốc RẤT CHẬM trong thời gian dài.",
+  "rule": "Creep = very slow, long-term downslope movement of mostly unconsolidated material",
+  "questionIds": [
+   "c9d97b7f0b97"
+  ],
+  "related": [
+   "surf.rock-fall"
+  ],
+  "misconceptions": [
+   "Slump or earthflow"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.vegetation-landslide",
+  "topic": "surface",
+  "title": "Vegetation effect on landslides (course key)",
+  "vi": "Theo khoá LMS: thực vật có thể giảm hoặc tăng trượt lở tuỳ mùa (rễ giữ đất vs. tăng tải/giữ nước).",
+  "rule": "Vegetation may reduce or increase landslide activity depending on season (roots bind soil vs. add load/water)",
+  "questionIds": [
+   "f86b6ecf745b"
+  ],
+  "related": [
+   "surf.saturated-soil-landslide"
+  ],
+  "misconceptions": [
+   "Vegetation has no effect"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.bach-ho-fractured-granite",
+  "topic": "surface",
+  "title": "Bach Ho oil field: fractured granite basement",
+  "vi": "Mỏ Bạch Hổ: dầu chứa chủ yếu trong móng granit nứt nẻ (độ rỗng do nứt nẻ).",
+  "rule": "Bach Ho reservoir = fractured granite basement (fracture porosity)",
+  "questionIds": [
+   "52419fde344e",
+   "e9bbadfa054d"
+  ],
+  "related": [
+   "surf.anticline-petroleum-trap"
+  ],
+  "misconceptions": [
+   "Oil comes from sandstone/limestone"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.vn-basalt-plateaus",
+  "topic": "surface",
+  "title": "Central Highlands plateaus are basalt",
+  "vi": "Cao nguyên Đắk Nông, Pleiku chủ yếu cấu tạo bởi đá basalt.",
+  "rule": "Đắk Nông & Pleiku plateaus = mainly basalt",
+  "questionIds": [
+   "18a10393e949"
+  ],
+  "related": [
+   "min.limestone-chemical-sedimentary"
+  ],
+  "misconceptions": [
+   "They are marine sedimentary or karst"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.field-notes-basis",
+  "topic": "other",
+  "title": "Field notes basis (course key)",
+  "vi": "Theo khoá LMS (suy ra): ghi chép thực địa chủ yếu dựa trên báo cáo địa chất (geological reports).",
+  "rule": "LMS key: field notes are mainly based on geological reports",
+  "questionIds": [
+   "5473738d8ae6"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Stratigraphic columns"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "5473738d8ae6"
+  ]
+ },
+ {
+  "id": "geo.earth-layers-mechanical",
+  "topic": "geophysics",
+  "title": "Earth’s layers classified by mechanical properties",
+  "vi": "Các lớp Trái Đất (thạch quyển, quyển mềm…) được phân chia chủ yếu theo tính chất CƠ HỌC (theo đáp án khoá).",
+  "rule": "Earth layers (lithosphere, asthenosphere, …) classified mainly by mechanical properties (vs. compositional: crust/mantle/core)",
+  "questionIds": [
+   "23786cd54b50",
+   "4a002cb111ac",
+   "68d0f6cea7ee",
+   "c654615d72ca",
+   "f5a70fa93c45",
+   "d29dc32af5ae"
+  ],
+  "related": [],
+  "misconceptions": [
+   "By rock age, fossils or pH"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continental-drift-evidence",
+  "topic": "geophysics",
+  "title": "Evidence for continental drift",
+  "vi": "Bằng chứng trôi dạt lục địa: lục địa và dãy núi khớp nhau ở các vùng xa, hoá thạch, cổ khí hậu — tất cả.",
+  "rule": "Continental drift evidence = continental fit + matching mountain belts + fossils + paleoclimate (all)",
+  "questionIds": [
+   "58609a0b5f74",
+   "7d55db42391f"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Only one of these lines of evidence"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": [
+   "7d55db42391f"
+  ]
+ },
+ {
+  "id": "geo.vn-northwest-collision-uplift",
+  "topic": "geophysics",
+  "title": "Northwest Vietnam mountains from plate collision",
+  "vi": "Địa hình núi non Tây Bắc (Tây Tiến) hình thành chủ yếu do va chạm mảng kiến tạo gây nâng lên.",
+  "rule": "NW Vietnam mountains = tectonic plate collision → uplift",
+  "questionIds": [
+   "c663794efe5f"
+  ],
+  "related": [
+   "surf.vn-faults-mountains",
+   "geo.continental-collision-fold-mountains"
+  ],
+  "misconceptions": [
+   "Formed by weathering or alluvial deposition"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.marble-from-limestone",
+  "topic": "mineralogy",
+  "title": "Limestone → marble by metamorphism",
+  "vi": "Đá vôi biến thành đá hoa (marble) dưới nhiệt độ và áp suất cao (biến chất).",
+  "rule": "Limestone + high temperature & pressure → marble (metamorphism)",
+  "questionIds": [
+   "948407221831"
+  ],
+  "related": [
+   "min.limestone-chemical-sedimentary"
+  ],
+  "misconceptions": [
+   "Marble forms by weathering or evaporation"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.weather-occurs-in-atmosphere",
+  "topic": "atmosphere",
+  "title": "Atmospheric vs non-atmospheric phenomena",
+  "vi": "Gió, sương mù, mưa xảy ra trong khí quyển; lắng đọng trầm tích đáy biển KHÔNG thuộc khí quyển.",
+  "rule": "Wind, fog, rain = atmospheric phenomena; ocean-floor sediment deposition is NOT",
+  "questionIds": [
+   "14bdba852e04"
+  ],
+  "related": [],
+  "misconceptions": [],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]

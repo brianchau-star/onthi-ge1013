@@ -1,0 +1,1693 @@
+[
+ {
+  "id": "geo.earth-main-layers",
+  "topic": "geophysics",
+  "title": "Main layers of the Earth: crust, mantle, core",
+  "vi": "Trái Đất gồm 3 lớp chính từ ngoài vào: crust (vỏ) → mantle (manti) → core (nhân). Mantle nằm giữa crust và outer core.",
+  "rule": "Outside→inside: crust → mantle → core (outer, inner). Mantle lies between crust and outer core; outermost layer = crust.",
+  "questionIds": [
+   "e4cb2609a7a1",
+   "03604686e207",
+   "a8d39a09002b",
+   "b104e92fb115",
+   "1a737e5df322",
+   "a340e9a66498",
+   "5db445cd27e1",
+   "6bc876a3805b",
+   "5442915ae5ea",
+   "7a365f48e49f",
+   "b1c67037fcf2",
+   "ffe468b6d71c",
+   "758117088899",
+   "ad67d10758dd"
+  ],
+  "related": [
+   "geo.earth-structure-lithosphere-mantle-core",
+   "geo.mantle-layers-order"
+  ],
+  "misconceptions": [
+   "Ozone layer or lithosphere listed as a main compositional layer"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.earth-structure-lithosphere-mantle-core",
+  "topic": "geophysics",
+  "title": "Earth structure order: lithosphere – mantle – core",
+  "vi": "Khi đề hỏi \"structure\" và có lithosphere: thứ tự ngoài vào là lithosphere → mantle → core.",
+  "rule": "Outside→inside (mechanical): lithosphere → mantle → core. Reject orders with core before mantle or crust inside lithosphere-core.",
+  "questionIds": [
+   "2c4c8d565545",
+   "81518be3d4ab",
+   "f4c5075365c7",
+   "f5585887bf5b",
+   "8be7febb1b42"
+  ],
+  "related": [
+   "geo.earth-main-layers",
+   "geo.lithosphere-crust-upper-mantle"
+  ],
+  "misconceptions": [
+   "Continental crust – lithosphere – core (lithosphere already contains crust)"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.mantle-layers-order",
+  "topic": "geophysics",
+  "title": "Mantle layers: upper mantle – transition zone – lower mantle",
+  "vi": "Manti từ ngoài vào: upper mantle → transition zone → lower mantle.",
+  "rule": "Mantle outside→inside: upper mantle → transition zone → lower mantle (outer core is NOT part of mantle).",
+  "questionIds": [
+   "03409c6d7247",
+   "b820267a04b4",
+   "5d2fb5f60b1e",
+   "768da4516180"
+  ],
+  "related": [
+   "geo.earth-main-layers"
+  ],
+  "misconceptions": [
+   "Reversed order (lower mantle first)",
+   "Outer core counted as a mantle layer"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.lithosphere-crust-upper-mantle",
+  "topic": "geophysics",
+  "title": "Lithosphere = crust + uppermost mantle",
+  "vi": "Thạch quyển (lithosphere) = vỏ Trái Đất (continental/oceanic crust) + phần trên cùng của manti (upper mantle).",
+  "rule": "Lithosphere = crust (continental/oceanic) + upper(most) mantle; outside→inside: crust, upper mantle.",
+  "questionIds": [
+   "ce9404a15d0f",
+   "431f85900415",
+   "bfc0057a09cc",
+   "b55d7375f8b7",
+   "0f612a6824df",
+   "282458f5ffaf",
+   "de3b8e80f413",
+   "4259b14ee97f"
+  ],
+  "related": [
+   "geo.asthenosphere-below-lithosphere",
+   "geo.tectonic-plate-definition"
+  ],
+  "misconceptions": [
+   "Lithosphere = crust only",
+   "Lithosphere includes lower mantle or core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.asthenosphere-below-lithosphere",
+  "topic": "geophysics",
+  "title": "Asthenosphere lies directly beneath the lithosphere; plates ride on it",
+  "vi": "Quyển mềm (asthenosphere) nằm ngay dưới lithosphere; các mảng kiến tạo nằm/trượt trên asthenosphere.",
+  "rule": "Directly below lithosphere = asthenosphere; tectonic plates rest on the asthenosphere.",
+  "questionIds": [
+   "522a00687005",
+   "0dbfd8f37821",
+   "3dd01f9e193b",
+   "6a55d37e74d8",
+   "a02145526b87"
+  ],
+  "related": [
+   "geo.asthenosphere-solid-ductile",
+   "geo.lithosphere-crust-upper-mantle"
+  ],
+  "misconceptions": [
+   "Plates float on the outer core",
+   "Hydrosphere lies below lithosphere"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.asthenosphere-solid-ductile",
+  "topic": "geophysics",
+  "title": "Asthenosphere: solid but ductile (plastic)",
+  "vi": "Asthenosphere là chất rắn nhưng biến dạng dẻo (ductile/plastic) – không phải lỏng như outer core.",
+  "rule": "Solid yet capable of ductile/plastic deformation = asthenosphere (outer core is liquid; inner core and crust are rigid).",
+  "questionIds": [
+   "d0d7f13e4bf3",
+   "0e9fe6042c8c",
+   "8c1c02fa8fcf"
+  ],
+  "related": [
+   "geo.asthenosphere-below-lithosphere",
+   "geo.outer-core-liquid"
+  ],
+  "misconceptions": [
+   "Outer core is the ductile solid layer"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.outer-core-liquid",
+  "topic": "geophysics",
+  "title": "Outer core is liquid (high temperature)",
+  "vi": "Nhân ngoài (outer core) ở trạng thái lỏng do nhiệt độ cao (áp suất chưa đủ làm rắn như inner core).",
+  "rule": "Outer core = liquid because of high temperature (inner core solid because of pressure).",
+  "questionIds": [
+   "a2943e48373f",
+   "242d9618c416",
+   "666db74e91c1",
+   "f35d00a763dd",
+   "f44e1fcd1da0"
+  ],
+  "related": [
+   "geo.asthenosphere-solid-ductile",
+   "geo.geothermal-gradient"
+  ],
+  "misconceptions": [
+   "Outer core is solid due to high pressure (that is the inner core)",
+   "Outer core is gas/plasma"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.geothermal-gradient",
+  "topic": "geophysics",
+  "title": "Temperature increases with depth: inner core hottest",
+  "vi": "Nhiệt độ tăng theo độ sâu (geothermal gradient) → inner core nóng nhất; crust KHÔNG phải lớp nóng nhất (nhiệt Mặt Trời/hiệu ứng nhà kính không liên quan).",
+  "rule": "Geothermal gradient: T rises with depth → hottest layer = inner core; crust is the coolest solid layer.",
+  "questionIds": [
+   "0f65d7761c01",
+   "2f4fbb06f16a",
+   "75bfd731c9bd",
+   "84f84a2d4975",
+   "c342fd51ca70",
+   "1cbe40eea683",
+   "d084f94eaf8c",
+   "ead9db47943c",
+   "1ed0bf5fdf0f"
+  ],
+  "related": [
+   "geo.outer-core-liquid"
+  ],
+  "misconceptions": [
+   "Crust is hottest because of Sun/greenhouse effect",
+   "Nuclear forces of the core cause the gradient"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.no-direct-sampling-core",
+  "topic": "geophysics",
+  "title": "No one has drilled to the core",
+  "vi": "Con người CHƯA từng khoan tới nhân; cấu trúc bên trong được biết qua sóng địa chấn.",
+  "rule": "Deepest boreholes ~12 km (crust only) → Earth interior known indirectly (seismic waves), not by drilling.",
+  "questionIds": [
+   "ee8f12ac5b8d",
+   "c754b57c7d9a"
+  ],
+  "related": [
+   "geo.earth-main-layers"
+  ],
+  "misconceptions": [
+   "Humans have drilled to the core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.crust-rigid-brittle",
+  "topic": "geophysics",
+  "title": "Crust: rigid and brittle outermost layer",
+  "vi": "Đặc điểm chính của vỏ Trái Đất: cứng và giòn (rigid and brittle).",
+  "rule": "Main characteristic of the crust = rigid & brittle (not soft/ductile, not liquid magma).",
+  "questionIds": [
+   "0ed18f9c1b1c",
+   "d9a7a57767a2",
+   "e71b59259c81",
+   "61160923f91d",
+   "76fe37bc9739"
+  ],
+  "related": [
+   "geo.crust-ductile-and-brittle",
+   "geo.asthenosphere-solid-ductile"
+  ],
+  "misconceptions": [
+   "Crust is soft and ductile"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.crust-ductile-and-brittle",
+  "topic": "geophysics",
+  "title": "Crust can deform both brittlely and ductilely",
+  "vi": "Dù vỏ cứng, nó vẫn có thể biến dạng dẻo (ductile, ở sâu/nhiệt cao) chứ không chỉ biến dạng giòn → câu \"only brittle\" là FALSE.",
+  "rule": "Rigid crust ≠ only brittle deformation: folding (ductile) also occurs → \"only brittle deformation\" is false.",
+  "questionIds": [
+   "a98b662232ee"
+  ],
+  "related": [
+   "geo.crust-rigid-brittle",
+   "geo.deformation-definition"
+  ],
+  "misconceptions": [
+   "Rigid crust can only fault, never fold"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.oceanic-crust-thinner-denser",
+  "topic": "geophysics",
+  "title": "Oceanic crust is thinner and denser than continental crust",
+  "vi": "Vỏ đại dương mỏng hơn và đặc (nặng) hơn vỏ lục địa.",
+  "rule": "Oceanic crust: thinner + denser (basaltic) vs continental crust: thicker + lighter (granitic).",
+  "questionIds": [
+   "145d827801c4",
+   "3238f18a22f0",
+   "45a131ea2af9",
+   "38ac3a3a442d",
+   "a0345facc6b8",
+   "d46e3fc40c25",
+   "7f2ff038d6a3"
+  ],
+  "related": [
+   "geo.oceanic-crust-thickness",
+   "geo.continental-crust-lighter-older"
+  ],
+  "misconceptions": [
+   "Oceanic crust is thicker and lighter",
+   "Oceanic crust contains no rock/magma"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.oceanic-crust-thickness",
+  "topic": "geophysics",
+  "title": "Oceanic crust is ~5–10 km thick",
+  "vi": "Vỏ đại dương dày khoảng 5–10 km (vỏ lục địa ~30–70 km; mảng ~100 km).",
+  "rule": "Oceanic crust ≈ 5–10 km (continental 20–70 km, plate/lithosphere ≈ 100 km).",
+  "questionIds": [
+   "4ef8e4131aae",
+   "d2464b02bec5",
+   "69da5db3d9a7"
+  ],
+  "related": [
+   "geo.oceanic-crust-thinner-denser",
+   "geo.tectonic-plate-definition"
+  ],
+  "misconceptions": [
+   "Confusing with plate thickness 100 km"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continental-crust-lighter-older",
+  "topic": "geophysics",
+  "title": "Continental crust is thicker because it is lighter and older",
+  "vi": "Vỏ lục địa dày hơn vì cấu tạo từ đá nhẹ hơn (granitic) và thường già hơn (không bị hút chìm).",
+  "rule": "Continental crust thicker: composed of lighter (less dense, buoyant) and generally older rocks.",
+  "questionIds": [
+   "0e5458481715",
+   "37929b4daa61"
+  ],
+  "related": [
+   "geo.oceanic-crust-thinner-denser",
+   "geo.subduction-destroys-oceanic-crust"
+  ],
+  "misconceptions": [
+   "Thicker because of stronger weathering or human deposition"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.tectonic-plate-definition",
+  "topic": "geophysics",
+  "title": "Tectonic plate: rigid crust + uppermost mantle, ~100 km thick",
+  "vi": "Mảng kiến tạo = lớp vỏ cứng + phần trên cùng của manti, dày trung bình ~100 km.",
+  "rule": "Plate = rigid crust + uppermost mantle (a slab of lithosphere), average thickness ≈ 100 km (not 10 km, not crust only).",
+  "questionIds": [
+   "6fb082b0cbf0",
+   "84fffccdf603",
+   "e39ae4af94fc",
+   "f086037841c0",
+   "621ce8b7f56f",
+   "f193e943bfdd",
+   "564279beaf82",
+   "12d4e2b7940d",
+   "a5b8a1a3bbd9"
+  ],
+  "related": [
+   "geo.plate-vs-lithosphere-not-identical",
+   "geo.lithosphere-crust-upper-mantle",
+   "geo.oceanic-crust-thickness"
+  ],
+  "misconceptions": [
+   "Plate = outer crust only (~10 km)",
+   "100 m / 100 ft units"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-vs-lithosphere-not-identical",
+  "topic": "geophysics",
+  "title": "\"Tectonic plate\" and \"lithosphere\" are not identical terms",
+  "vi": "Mảng kiến tạo là một MẢNH của lithosphere, nên hai thuật ngữ KHÔNG hoàn toàn đồng nghĩa → FALSE.",
+  "rule": "Lithosphere = whole rigid outer shell; a plate = one broken piece of it → \"completely identical\" is false.",
+  "questionIds": [
+   "2083253b8207",
+   "9506a2f755d1",
+   "6cc38ef00fbf"
+  ],
+  "related": [
+   "geo.tectonic-plate-definition"
+  ],
+  "misconceptions": [
+   "Plate and lithosphere are exactly the same thing"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-composition-both-crusts",
+  "topic": "geophysics",
+  "title": "A plate can carry both continental and oceanic crust",
+  "vi": "Một mảng có thể gồm cả vỏ lục địa và vỏ đại dương (vd. mảng Bắc Mỹ).",
+  "rule": "A tectonic plate may include BOTH continental and oceanic crust (not \"only\" one; never only mantle).",
+  "questionIds": [
+   "05dba4490111",
+   "bb2b460f9760",
+   "9d50506f7a54"
+  ],
+  "related": [
+   "geo.tectonic-plate-definition"
+  ],
+  "misconceptions": [
+   "A plate is only oceanic or only continental"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.seven-major-plates",
+  "topic": "geophysics",
+  "title": "There are 7 major tectonic plates",
+  "vi": "Có 7 mảng kiến tạo lớn → các câu \"chỉ có 3 / 5 mảng\" đều FALSE.",
+  "rule": "7 major plates (Pacific, North American, South American, Eurasian, African, Indo-Australian, Antarctic) → \"only 3/5 plates\" = false.",
+  "questionIds": [
+   "553666a4d3dc",
+   "cea9b1a84721",
+   "63a2355ae617",
+   "d6cec743f0a0",
+   "638f8738be7c",
+   "c062c46206af",
+   "4290786b3a9a",
+   "639f5e3155d6",
+   "b1776f8786f5",
+   "a0df6c9064a2",
+   "94a5366ab68a"
+  ],
+  "related": [
+   "geo.pacific-largest-plate"
+  ],
+  "misconceptions": [
+   "Only 3 or 5 plates"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.pacific-largest-plate",
+  "topic": "geophysics",
+  "title": "The Pacific Plate is the largest plate (by area)",
+  "vi": "Mảng Thái Bình Dương (Pacific) lớn nhất về diện tích – không phải Antarctic hay Eurasian; \"thickest\" là bẫy.",
+  "rule": "Largest plate by area = Pacific Plate (not Antarctic, not Eurasian; Pangaea is not a plate; \"thickest\" is a distractor).",
+  "questionIds": [
+   "5d4b62d006b3",
+   "bc18fef5e17c",
+   "396c0f5323ec",
+   "32c993fbd087",
+   "d2ebd752a6ae",
+   "bfcbf38e1421",
+   "e60d76695d38",
+   "b9acb6dfef3d",
+   "ba537c9fb506",
+   "87e74efe113a",
+   "1bcdb73a75f0"
+  ],
+  "related": [
+   "geo.seven-major-plates"
+  ],
+  "misconceptions": [
+   "Antarctic is largest because it covers a continent",
+   "Pacific is the thickest plate"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-motion-slow-continuous",
+  "topic": "geophysics",
+  "title": "Plates move slowly and continuously (~2–5 cm/yr) and are still moving",
+  "vi": "Mảng di chuyển CHẬM nhưng LIÊN TỤC, khoảng 2–5 cm/năm, và hiện vẫn đang chuyển động.",
+  "rule": "Plate motion: very slow but continuous, ≈ 2–5 cm/year, ongoing today (\"fast\", \"not continuous\", \"m/year\" = wrong).",
+  "questionIds": [
+   "7ebb30a485db",
+   "99aceeb8c4d3",
+   "05070cbbd77d",
+   "459b5c518b1d",
+   "b728645f8948",
+   "ba14f936c393",
+   "3895283fb568",
+   "ce7fe4044afa"
+  ],
+  "related": [
+   "geo.mantle-convection-drives-plates"
+  ],
+  "misconceptions": [
+   "Plates move fast but intermittently",
+   "Speed in m/year"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.mantle-convection-drives-plates",
+  "topic": "geophysics",
+  "title": "Mantle convection drives plate motion",
+  "vi": "Đối lưu vật chất trong manti (mantle convection) là động lực làm mảng kiến tạo chuyển động.",
+  "rule": "Driver of plate motion = convection of material in the mantle (not tides, Coriolis, ocean buoyancy).",
+  "questionIds": [
+   "5bd8c8fe792a",
+   "865e1d76e875",
+   "67a98901fe01",
+   "2a9c8951b6bf",
+   "53dcb823cf83",
+   "b3353ab636c7"
+  ],
+  "related": [
+   "geo.plate-motion-slow-continuous",
+   "geo.plate-direction-change-interaction"
+  ],
+  "misconceptions": [
+   "Coriolis or tidal forces move plates",
+   "Convection cools the core / changes orbit"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-direction-change-interaction",
+  "topic": "geophysics",
+  "title": "Plate direction changes through interaction with other plates",
+  "vi": "Mảng có thể đổi hướng chuyển động do tương tác với các mảng khác (không phải do con người hay khí hậu).",
+  "rule": "A plate changes direction because of interactions with other plates (not climate change or human activity).",
+  "questionIds": [
+   "d083d31c39f7",
+   "e35cef26e5aa",
+   "300ff3924204"
+  ],
+  "related": [
+   "geo.mantle-convection-drives-plates"
+  ],
+  "misconceptions": [
+   "Human resource extraction changes plate direction"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-tectonics-explains-crust-movement",
+  "topic": "geophysics",
+  "title": "Plate tectonics explains the movement of Earth's crust",
+  "vi": "Thuyết kiến tạo mảng giải thích sự chuyển động của vỏ Trái Đất (không phải để giải thích riêng Hawaii hay sự tuyệt chủng khủng long).",
+  "rule": "Plate tectonic theory = explains movement of Earth's crust/lithosphere (mantle convection is the cause, not what it explains).",
+  "questionIds": [
+   "e85331702c5c",
+   "2a18a7d20401",
+   "5eb289af8cb1",
+   "52e8dadf0c31",
+   "e8af8c6de94f",
+   "2f27c0fc374d"
+  ],
+  "related": [
+   "geo.plate-tectonics-evidence-three-pillars",
+   "geo.mantle-convection-drives-plates"
+  ],
+  "misconceptions": [
+   "Plate tectonics explains Hawaiian volcanoes / dinosaur extinction"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.plate-tectonics-evidence-three-pillars",
+  "topic": "geophysics",
+  "title": "Plate tectonics is supported by continental drift, global seismology and sea-floor spreading",
+  "vi": "Thuyết kiến tạo mảng dựa trên 3 trụ cột: continental drift + global seismology + sea-floor spreading (chọn đáp án đủ cả 3 / \"All of the above\").",
+  "rule": "Plate tectonics = continental drift + global seismology + sea-floor spreading → pick the option with all three.",
+  "questionIds": [
+   "77eacb4d6b25",
+   "9711509ee101"
+  ],
+  "related": [
+   "geo.continental-drift-evidence",
+   "geo.hess-seafloor-spreading"
+  ],
+  "misconceptions": [
+   "Only two of the three pillars"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "9711509ee101"
+  ]
+ },
+ {
+  "id": "geo.wegener-continental-drift",
+  "topic": "geophysics",
+  "title": "Alfred Wegener proposed continental drift",
+  "vi": "Alfred Wegener đề xuất giả thuyết trôi dạt lục địa (continental drift); Harry Hess đề xuất sea-floor spreading.",
+  "rule": "Continental drift → Alfred Wegener (sea-floor spreading → Harry Hess; Friedrich Wegener/Heinrich Hertz = distractors).",
+  "questionIds": [
+   "473dc59b7816",
+   "587a0fee5699",
+   "6cd3f3533995"
+  ],
+  "related": [
+   "geo.hess-seafloor-spreading",
+   "geo.pangaea-breakup-250ma"
+  ],
+  "misconceptions": [
+   "Harry Hess proposed continental drift"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.pangaea-breakup-250ma",
+  "topic": "geophysics",
+  "title": "Pangaea began breaking apart ~250 million years ago",
+  "vi": "Theo Wegener, siêu lục địa Pangaea bắt đầu tách ra khoảng 250 triệu năm trước (không phải 500 triệu năm do thiên thạch).",
+  "rule": "Pangaea breakup began ≈ 250 million years ago (not billion/thousand; not 500 Ma meteorite impact).",
+  "questionIds": [
+   "28145629635c",
+   "8f1783c497e3",
+   "96495319aaff",
+   "bf99950977c6",
+   "b2d21ed7f684",
+   "1797e94451d7"
+  ],
+  "related": [
+   "geo.wegener-continental-drift"
+  ],
+  "misconceptions": [
+   "500 Ma meteorite impact",
+   "250 billion years"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continental-drift-evidence",
+  "topic": "geophysics",
+  "title": "Evidence for continental drift: fossils, matching mountain belts, paleoclimate, fitting coastlines",
+  "vi": "Bằng chứng trôi dạt lục địa: hoá thạch giống nhau trên các lục địa, dãy núi khớp nhau, cổ khí hậu, đường bờ biển khớp → thuyết có bằng chứng.",
+  "rule": "Continental drift evidence = identical fossils, matching continents & mountain belts, paleoclimate → theory is supported (not \"no evidence\").",
+  "questionIds": [
+   "4f92c60c98a0",
+   "0496b5230981",
+   "695fcfd8b43f",
+   "1850ae0baf6c",
+   "cbce066b26e0",
+   "8639aa4b017a",
+   "d273717bce1f",
+   "13a4ff0552e2"
+  ],
+  "related": [
+   "geo.wegener-continental-drift",
+   "geo.plate-tectonics-evidence-three-pillars"
+  ],
+  "misconceptions": [
+   "Continental drift is still an unsupported hypothesis"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": [
+   "8639aa4b017a"
+  ]
+ },
+ {
+  "id": "geo.hess-seafloor-spreading",
+  "topic": "geophysics",
+  "title": "Harry Hess proposed sea-floor spreading",
+  "vi": "Harry Hess đề xuất thuyết tách giãn đáy đại dương (sea-floor spreading).",
+  "rule": "Sea-floor spreading → Harry Hess (continental drift → Wegener).",
+  "questionIds": [
+   "72e8a71613d3",
+   "5fc0650cb102",
+   "0f9e1ca7a255",
+   "2a6589f92b7a"
+  ],
+  "related": [
+   "geo.wegener-continental-drift",
+   "geo.seafloor-age-from-ridge"
+  ],
+  "misconceptions": [
+   "Wegener proposed sea-floor spreading"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.seafloor-age-from-ridge",
+  "topic": "geophysics",
+  "title": "Sea floor is youngest at ridges and older away from them",
+  "vi": "Theo mô hình Hess: đáy biển trẻ nhất ở sống núi giữa đại dương (ridge), càng xa ridge càng già.",
+  "rule": "Seafloor age: youngest at mid-ocean ridges, increases with distance from the ridge.",
+  "questionIds": [
+   "6f1a388ec444",
+   "0e27be9d45ae",
+   "5817591b3956",
+   "2e0bea5498fc",
+   "95d93bdce983",
+   "a1190c96b90d",
+   "0f9a64efa35f"
+  ],
+  "related": [
+   "geo.mid-ocean-ridge-divergent",
+   "geo.hess-seafloor-spreading"
+  ],
+  "misconceptions": [
+   "Youngest at ocean margins / coral reefs"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.mid-ocean-ridge-divergent",
+  "topic": "geophysics",
+  "title": "Mid-ocean ridges = divergent boundaries where new (basaltic) oceanic crust forms",
+  "vi": "Sống núi giữa đại dương là ranh giới tách giãn (divergent): sea-floor spreading tạo vỏ đại dương mới bằng basalt.",
+  "rule": "Mid-ocean ridge = divergent boundary → sea-floor spreading → new oceanic crust (basalt) forms there.",
+  "questionIds": [
+   "3994416b0a9b",
+   "6740d7152ff9",
+   "d6b465a4f43a",
+   "4c2f307e79e3",
+   "9ae941310b04",
+   "8a017d55e690",
+   "b6c262408011",
+   "027403a1612d",
+   "08a11a0604c7",
+   "dbbe8f4a7760",
+   "4ddc3563560c"
+  ],
+  "related": [
+   "geo.seafloor-age-from-ridge",
+   "geo.divergent-definition",
+   "geo.ridge-thermal-uplift",
+   "geo.subduction-destroys-oceanic-crust"
+  ],
+  "misconceptions": [
+   "New crust forms at trenches",
+   "Ridges form by convergence"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.ridge-thermal-uplift",
+  "topic": "geophysics",
+  "title": "Ocean floor is uplifted at ridges because hot asthenosphere swells",
+  "vi": "Đáy đại dương bị nâng lên (thành ridge) vì asthenosphere nóng lên, phồng và giãn nở.",
+  "rule": "Ridge uplift: heated asthenosphere bulges/expands upward → mid-ocean ridge (not plate convergence).",
+  "questionIds": [
+   "1435de81b8e1",
+   "4fec5fd89dfd"
+  ],
+  "related": [
+   "geo.mid-ocean-ridge-divergent"
+  ],
+  "misconceptions": [
+   "Uplift caused by plates converging or interlocking"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.subduction-destroys-oceanic-crust",
+  "topic": "geophysics",
+  "title": "Subduction destroys old oceanic crust",
+  "vi": "Vỏ đại dương cũ bị phá huỷ (tiêu biến) tại đới hút chìm (subduction).",
+  "rule": "Old oceanic crust is destroyed by subduction (created at ridges, consumed at trenches).",
+  "questionIds": [
+   "a4de0ceb5d83",
+   "dd979a9a2060",
+   "ee1c1dbc192b"
+  ],
+  "related": [
+   "geo.subduction-definition",
+   "geo.mid-ocean-ridge-divergent",
+   "geo.ocean-size-spreading-vs-subduction"
+  ],
+  "misconceptions": [
+   "Weathering or transform motion destroys oceanic crust"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.ocean-size-spreading-vs-subduction",
+  "topic": "geophysics",
+  "title": "Ocean width = spreading vs subduction balance (Atlantic widens, Pacific shrinks)",
+  "vi": "Nếu hút chìm nhanh hơn tách giãn → đại dương thu hẹp. Đại Tây Dương đang mở rộng (ridge), Thái Bình Dương đang thu hẹp (nhiều trench).",
+  "rule": "Subduction rate > spreading rate → ocean shrinks; Atlantic (ridge-dominated) widening, Pacific (trench-ringed) shrinking.",
+  "questionIds": [
+   "353ec91bf6ad",
+   "21857e74aaf5",
+   "f89cbc7b3a6b",
+   "807d56c0d65f",
+   "846cc56de77e",
+   "5a493a965242"
+  ],
+  "related": [
+   "geo.subduction-destroys-oceanic-crust",
+   "geo.mid-ocean-ridge-divergent"
+  ],
+  "misconceptions": [
+   "Atlantic shrinking, Pacific widening (reversed)"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.subduction-definition",
+  "topic": "geophysics",
+  "title": "Subduction: one plate sinks beneath another",
+  "vi": "Hút chìm (subduction) xảy ra khi một mảng chìm xuống dưới mảng khác.",
+  "rule": "Subduction = one (denser, oceanic) plate sinks beneath another.",
+  "questionIds": [
+   "768af3b375ad",
+   "39869fcf52bd",
+   "a13cf3076bd5"
+  ],
+  "related": [
+   "geo.ocean-ocean-convergence",
+   "geo.subduction-destroys-oceanic-crust"
+  ],
+  "misconceptions": [
+   "Subduction = plates sliding past or moving apart"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.three-boundary-types",
+  "topic": "geophysics",
+  "title": "There are 3 types of plate boundaries",
+  "vi": "Có 3 loại ranh giới mảng: convergent (hội tụ), divergent (tách giãn), transform (trượt ngang).",
+  "rule": "3 boundary types: convergent, divergent, transform.",
+  "questionIds": [
+   "f870db509cf1",
+   "197fb79739ff"
+  ],
+  "related": [
+   "geo.convergent-definition",
+   "geo.divergent-definition",
+   "geo.transform-boundary"
+  ],
+  "misconceptions": [
+   "Countless/infinite types"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.convergent-definition",
+  "topic": "geophysics",
+  "title": "Convergent boundary = collision/compression of plates (no later divergence)",
+  "vi": "Ranh giới hội tụ: hai (hoặc nhiều) mảng va chạm, nén ép nhau – KHÔNG có chuyện va chạm rồi tách ra do phản lực.",
+  "rule": "Convergent = two or more plates collide/push together; \"collide then diverge by reaction force\" is false.",
+  "questionIds": [
+   "8f0c804ad1f0",
+   "5d8562c50cd9",
+   "4b38a51b6e74",
+   "852b176d0f35",
+   "69db4d9f70dd",
+   "767157c71498",
+   "601faa5db194",
+   "fa839f77bc76"
+  ],
+  "related": [
+   "geo.convergent-three-types",
+   "geo.divergent-definition"
+  ],
+  "misconceptions": [
+   "Plates collide and then bounce apart"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.convergent-three-types",
+  "topic": "geophysics",
+  "title": "Convergence occurs in 3 settings: ocean–continent, ocean–ocean, continent–continent",
+  "vi": "Hội tụ có 3 kiểu: đại dương–lục địa, đại dương–đại dương, lục địa–lục địa → \"chỉ khi lục địa va chạm\" là FALSE.",
+  "rule": "Convergent types = O–C, O–O, C–C (all three) → \"only when continents collide\" is false.",
+  "questionIds": [
+   "efd35ab3d640",
+   "ad72201a5865",
+   "daed9fe14682",
+   "88c13eb34b9b",
+   "307ae1a2e80b"
+  ],
+  "related": [
+   "geo.convergent-definition",
+   "geo.ocean-ocean-convergence",
+   "geo.andes-ocean-continent",
+   "geo.continental-collision-fold-mountains"
+  ],
+  "misconceptions": [
+   "Convergence only between continents"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.divergent-definition",
+  "topic": "geophysics",
+  "title": "Divergent boundary = plates move apart; magma rises to form new crust",
+  "vi": "Ranh giới tách giãn: hai mảng tách xa nhau, vỏ bị kéo giãn, magma từ manti dâng lên tạo vỏ mới.",
+  "rule": "Divergent = two plates move apart (crustal stretching), mantle magma rises → new crust.",
+  "questionIds": [
+   "cde733de87d6",
+   "18ea0e252a94",
+   "f6fd41975eaf",
+   "7f3f59ae73ad",
+   "9a647a31ca47",
+   "cf865bac3833"
+  ],
+  "related": [
+   "geo.mid-ocean-ridge-divergent",
+   "geo.continental-rifting",
+   "geo.convergent-definition"
+  ],
+  "misconceptions": [
+   "Plates separate due to reaction from a previous collision"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continental-rifting",
+  "topic": "geophysics",
+  "title": "Divergence within continents creates rift valleys (East African Rift, Red Sea)",
+  "vi": "Tách giãn cũng xảy ra trên lục địa: giai đoạn đầu tạo thung lũng tách giãn (rift valley) – vd. East African Rift; Biển Đỏ do mảng châu Phi và Ả Rập tách ra.",
+  "rule": "Continental divergence → rift valley (early stage); East African Rift = divergence; Red Sea = African–Arabian plates separating; divergence is NOT only on ocean floor.",
+  "questionIds": [
+   "39e33933a1b3",
+   "0eba3eb0aa6b",
+   "77054e513712",
+   "71dbd2265261",
+   "465db94d1e2c",
+   "cdacbe670aff",
+   "2a8cf5507682",
+   "3b81e1bfa2bd",
+   "0f15c269b96d"
+  ],
+  "related": [
+   "geo.divergent-definition",
+   "geo.mid-ocean-ridge-divergent"
+  ],
+  "misconceptions": [
+   "Divergent boundaries only occur on the ocean floor",
+   "Red Sea formed by subduction"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.transform-boundary",
+  "topic": "geophysics",
+  "title": "Transform boundary: plates slide past each other (e.g. San Andreas)",
+  "vi": "Ranh giới chuyển dạng (transform): các mảng trượt ngang qua nhau, không tạo cũng không phá huỷ thạch quyển; transform fault hình thành ở đây; vd. đứt gãy San Andreas.",
+  "rule": "Transform = plates slide past each other, lithosphere neither created nor destroyed; transform faults form there; San Andreas Fault = transform.",
+  "questionIds": [
+   "96b4c94b104f",
+   "59bfcb4a2320",
+   "84516fd1acfe",
+   "7a437467061f",
+   "353824d2192d",
+   "2bf6dfe79ce4",
+   "79bf2d316b86",
+   "ced9f37a86ae"
+  ],
+  "related": [
+   "geo.three-boundary-types"
+  ],
+  "misconceptions": [
+   "San Andreas is convergent/subduction"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.ocean-ocean-convergence",
+  "topic": "geophysics",
+  "title": "Ocean–ocean convergence: subduction → deep trench + volcanic island arc",
+  "vi": "Hai mảng đại dương hội tụ: một mảng hút chìm xuống dưới mảng kia → tạo rãnh sâu (trench) và cung đảo núi lửa (volcanic island arc), vd. quần đảo Aleutian.",
+  "rule": "O–O convergence → one plate subducts → deep ocean trench + volcanic island arc (e.g. Aleutian Islands).",
+  "questionIds": [
+   "558cd8b439ca",
+   "ededeaf7bcd3",
+   "2931ba97a920",
+   "bd1796360e33",
+   "c729b3231209",
+   "17bdfcae7cc6",
+   "99936113f7ad",
+   "c45ba204c3db",
+   "cc301ab84e80",
+   "3b1f3e6bd9b7",
+   "03e474690e8c",
+   "039f5e93aa81",
+   "4b44bb18dd41",
+   "cfc9a686a282"
+  ],
+  "related": [
+   "geo.island-arc-definition",
+   "geo.mariana-trench-subduction",
+   "geo.subduction-definition"
+  ],
+  "misconceptions": [
+   "Plates interlock or both uplift",
+   "O–O convergence forms a plateau or mid-ocean ridge"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.island-arc-definition",
+  "topic": "geophysics",
+  "title": "Island arc = chain of volcanic islands along an ocean trench",
+  "vi": "Cung đảo (island arc) là chuỗi đảo hình thành do hoạt động núi lửa dọc theo rãnh đại dương (không phải đảo san hô hay đảo sụt lún).",
+  "rule": "Island arc = chain of islands formed by volcanic activity along an ocean trench.",
+  "questionIds": [
+   "6abef104601f",
+   "e49298543dfd",
+   "4a81ececc44f",
+   "db6eec9e7556",
+   "e8a9957aee1a"
+  ],
+  "related": [
+   "geo.ocean-ocean-convergence",
+   "geo.arcs-at-plate-boundaries"
+  ],
+  "misconceptions": [
+   "Chain of coral islands",
+   "Islands without volcanic activity"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.arcs-at-plate-boundaries",
+  "topic": "geophysics",
+  "title": "Island/volcanic arcs form at active plate boundaries",
+  "vi": "Cung đảo / cung núi lửa hình thành tại ranh giới mảng nơi hoạt động kiến tạo mạnh (không phải giữa đại dương, đồng bằng châu thổ hay nơi thạch quyển mỏng nhất).",
+  "rule": "Island arcs & volcanic arcs form at tectonic plate boundaries with intense tectonic activity.",
+  "questionIds": [
+   "9d73de736597",
+   "4882c7a63e03",
+   "c8c2cad38ad6",
+   "e83dede93acf",
+   "ec4e6b5d82cd",
+   "394e0d243f00",
+   "dce63549765c",
+   "12ce72156fea",
+   "0b0018f80581"
+  ],
+  "related": [
+   "geo.island-arc-definition",
+   "geo.volcanoes-at-plate-boundaries",
+   "geo.hotspot-intraplate"
+  ],
+  "misconceptions": [
+   "Arcs form where the lithosphere is thinnest / mid-ocean / meteorite sites"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.mariana-trench-subduction",
+  "topic": "geophysics",
+  "title": "Mariana Trench formed by subduction at a convergent boundary",
+  "vi": "Rãnh Mariana (sâu nhất thế giới) hình thành tại ranh giới hội tụ: mảng Thái Bình Dương hút chìm dưới mảng khác (Philippine) – KHÔNG phải tách giãn.",
+  "rule": "Mariana Trench = convergent boundary, Pacific Plate subducting beneath another plate (not divergence, hotspot or meteorite).",
+  "questionIds": [
+   "6c983691c5ce",
+   "96c9747df37b",
+   "e2f991915794",
+   "e39dc8ed729a",
+   "c29f25972e3a",
+   "c04c5e6d05f5",
+   "d666afacf451",
+   "016e8b2f9811",
+   "6b677162b13f",
+   "4e5dcc99cbb5",
+   "98d731e34102",
+   "ceb5cfb60ac8",
+   "d5c5ac54fbf4"
+  ],
+  "related": [
+   "geo.ocean-ocean-convergence",
+   "geo.subduction-definition"
+  ],
+  "misconceptions": [
+   "Mariana Trench formed by divergence of Pacific and Philippine plates"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.andes-ocean-continent",
+  "topic": "geophysics",
+  "title": "Andes = ocean–continent convergent boundary (volcanic mountain range)",
+  "vi": "Dãy Andes (Nam Mỹ) là ví dụ hội tụ đại dương–lục địa: núi lửa hình thành dãy núi.",
+  "rule": "Ocean–continent convergence → volcanic mountain range: Andes.",
+  "questionIds": [
+   "a945cf63b032",
+   "a98dc89b2764",
+   "6b256758d789",
+   "b9e747aabfbf"
+  ],
+  "related": [
+   "geo.convergent-three-types",
+   "geo.himalayas-india-eurasia-collision"
+  ],
+  "misconceptions": [
+   "Andes = continent–continent (that is Himalayas)"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.continental-collision-fold-mountains",
+  "topic": "geophysics",
+  "title": "Continent–continent convergence builds high fold-mountain belts",
+  "vi": "Hai mảng lục địa hội tụ → vỏ bị nén ép → hình thành dãy núi uốn nếp cao (fold mountain belts) tại ranh giới hội tụ.",
+  "rule": "C–C convergence → crustal compression → high fold-mountain belts; fold belts = convergent boundaries.",
+  "questionIds": [
+   "b24a85c9c174",
+   "f74f20c5fdf8",
+   "71441fb89c32",
+   "c32b0b1c8aaa"
+  ],
+  "related": [
+   "geo.himalayas-india-eurasia-collision",
+   "geo.vietnam-mountains-convergent"
+  ],
+  "misconceptions": [
+   "Fold mountains form at divergent/transform boundaries"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.himalayas-india-eurasia-collision",
+  "topic": "geophysics",
+  "title": "Himalayas/Everest: continental collision of Indian (Indo-Australian) and Eurasian plates",
+  "vi": "Himalaya và đỉnh Everest hình thành tại ranh giới hội tụ lục địa–lục địa giữa mảng Ấn Độ (Indo-Australian) và Á-Âu; vẫn đang nâng lên do va chạm tiếp diễn; KHÔNG do núi lửa.",
+  "rule": "Himalayas & Everest = C–C convergent boundary, Indo-Australian × Eurasian collision (also Tibetan Plateau); still rising from ongoing collision; not volcanic.",
+  "questionIds": [
+   "a315fb602b04",
+   "3c08c63d1644",
+   "e907d59118d0",
+   "5c348d9457d0",
+   "f69d1985ba9c",
+   "6695fe91bb59",
+   "7a3d89db4a4c",
+   "e2461dc9f59d",
+   "149ab99384be",
+   "4551b0392e72",
+   "7b907d16abe4",
+   "f79b1fe1451e",
+   "24cf94529070"
+  ],
+  "related": [
+   "geo.himalayas-subduction-answer",
+   "geo.continental-collision-fold-mountains",
+   "geo.andes-ocean-continent"
+  ],
+  "misconceptions": [
+   "Everest built by volcanic eruptions",
+   "Himalayas still rising due to sedimentation"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.himalayas-subduction-answer",
+  "topic": "geophysics",
+  "title": "\"Direct cause\" of Himalayas/Everest in LMS = subduction (oceanic Tethys subduction before collision)",
+  "vi": "Khi đề hỏi \"direct cause / formed because of\" và các lựa chọn là núi lửa, tách giãn đáy biển, thiên thạch → chọn Subduction (vỏ đại dương Tethys hút chìm rồi dẫn tới va chạm). Nếu có lựa chọn \"Collision Indo-Australian–Eurasian\" thì chọn collision.",
+  "rule": "Himalaya formation began with subduction of the oceanic part of the Indian plate → when \"collision\" is not offered, the LMS answer is Subduction.",
+  "questionIds": [
+   "97e4d997f95f",
+   "92731db564f6",
+   "27747932d11b",
+   "81789281ffe2",
+   "753277226b44",
+   "256713129226"
+  ],
+  "related": [
+   "geo.himalayas-india-eurasia-collision",
+   "geo.subduction-definition"
+  ],
+  "misconceptions": [
+   "Everest formed by hot-spot volcanism or divergence"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.vietnam-mountains-convergent",
+  "topic": "geophysics",
+  "title": "Vietnam's mountains (Hoang Lien Son, Fansipan, Northwest, Hai Van) come from plate convergence/uplift",
+  "vi": "Núi cao Tây Bắc, dãy Hoàng Liên Sơn (Fansipan), đèo Hải Vân, địa hình bài \"Tây Tiến\", sông Hồng chảy dọc đứt gãy: LMS đều gắn với hội tụ – nén ép và nâng lên do va chạm mảng.",
+  "rule": "Vietnam examples (Hoang Lien Son/Fansipan, NW ranges, Hai Van Pass, Tây Tiến landscape, Red River fault-zone relief) → convergence/compression & uplift (LMS key).",
+  "questionIds": [
+   "cc4a0f9e1726",
+   "08e473466cc1",
+   "62f04a96888f",
+   "792bc0d355f1",
+   "690af3d728ad",
+   "6b211681d125",
+   "3fe6397a9610",
+   "fad55181d95d",
+   "ffd6fd539bd1",
+   "2c3252550e6e"
+  ],
+  "related": [
+   "geo.continental-collision-fold-mountains",
+   "geo.transform-boundary"
+  ],
+  "misconceptions": [
+   "Hai Van Pass formed by river erosion",
+   "Ranges formed by divergence"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [
+   "fad55181d95d",
+   "ffd6fd539bd1"
+  ],
+  "positional": []
+ },
+ {
+  "id": "geo.volcanoes-at-plate-boundaries",
+  "topic": "geophysics",
+  "title": "Volcanoes mostly occur along plate boundaries",
+  "vi": "Núi lửa chủ yếu phân bố dọc ranh giới mảng (không phải sa mạc, đồng bằng, giữa lục địa).",
+  "rule": "Most volcanoes = along plate boundaries (exception: hotspots).",
+  "questionIds": [
+   "1d9fe0021b3f",
+   "73341dbb5f13",
+   "84177dbe871c",
+   "acef60fe41de",
+   "d7d566f7b44a",
+   "faa1a875e992"
+  ],
+  "related": [
+   "geo.hotspot-intraplate",
+   "geo.arcs-at-plate-boundaries"
+  ],
+  "misconceptions": [
+   "Volcanoes occur in deserts because of heat"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.hotspot-intraplate",
+  "topic": "geophysics",
+  "title": "Hot spot = intense volcanism NOT related to plate boundaries (Hawaii)",
+  "vi": "Điểm nóng (hot spot) là vùng núi lửa mạnh trong lòng mảng, không liên quan ranh giới mảng; ví dụ điển hình: quần đảo Hawaii → câu \"Hawaii do hoạt động kiến tạo mảng\" là FALSE theo LMS.",
+  "rule": "Hot spot = volcanic area within a plate, independent of plate boundaries; typical example = Hawaiian Islands → \"Hawaii formed by plate tectonic activity\" = False (LMS).",
+  "questionIds": [
+   "c14d325b9bee",
+   "f7e900c1ebe2",
+   "fd3d3f931f3e",
+   "cef4bd978146",
+   "f91403865b82",
+   "50880b05c3bc",
+   "f8c7e1389f90",
+   "45d9d9f2db7a",
+   "feab7da3ebd4",
+   "1f3d3a3be8e3",
+   "0c37913da11b",
+   "f677345b3616"
+  ],
+  "related": [
+   "geo.volcanoes-at-plate-boundaries",
+   "geo.arcs-at-plate-boundaries"
+  ],
+  "misconceptions": [
+   "Hot spot = warm ocean current region",
+   "Japanese arc or Mariana Trench as hotspot examples"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.magma-source-upper-mantle",
+  "topic": "geophysics",
+  "title": "Magma forms mainly in the (upper) mantle, also in the crust",
+  "vi": "Magma hình thành chủ yếu trong manti (cụ thể là upper mantle), cũng có thể ở vỏ; không ở nhân hay chỉ ở lower mantle.",
+  "rule": "Magma: forms mainly in the mantle → located mainly in the upper mantle; can form in upper mantle AND crust (never core/\"only lower mantle\").",
+  "questionIds": [
+   "56357562757d",
+   "8f339650e614",
+   "d1d4a8b15561",
+   "af20ac4ef542",
+   "b9c13953e608",
+   "21b7fd8bec95",
+   "45d8212f2d2f",
+   "c135872726ba",
+   "c5cbcf5cb4d7",
+   "e17219f4c211",
+   "733630a58c1e",
+   "76e72f43fa5f",
+   "69de20d026a8",
+   "9374f9f434f5"
+  ],
+  "related": [
+   "geo.magma-rises-volcanic-eruption",
+   "geo.subduction-zone-magma-melting",
+   "geo.granitic-magma-continental"
+  ],
+  "misconceptions": [
+   "Magma comes from the outer core"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.magma-rises-volcanic-eruption",
+  "topic": "geophysics",
+  "title": "Mantle magma reaches the surface by volcanic eruption",
+  "vi": "Magma trong manti thường lên mặt đất qua phun trào núi lửa.",
+  "rule": "Mantle magma → surface via volcanic eruptions (not continental drift, deposition, radioactive decay).",
+  "questionIds": [
+   "012e8de7aecf",
+   "0bc412dc1aa4",
+   "94a31083105b",
+   "d33b0d85d13c"
+  ],
+  "related": [
+   "geo.magma-source-upper-mantle"
+  ],
+  "misconceptions": [
+   "Magma rises by continental drift"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.subduction-zone-magma-melting",
+  "topic": "geophysics",
+  "title": "Subduction-zone magma comes from (partial) melting of mantle material",
+  "vi": "Magma ở đới hút chìm hình thành chủ yếu do nóng chảy (từng phần) vật chất manti (nước từ mảng chìm hạ nhiệt độ nóng chảy) – không phải do tăng áp suất.",
+  "rule": "Subduction-zone magma = partial melting of mantle material (water-induced), not increased pressure or weathering.",
+  "questionIds": [
+   "79eaacdad4ba",
+   "9fd48783a9ba",
+   "e65d4666d89f"
+  ],
+  "related": [
+   "geo.magma-source-upper-mantle",
+   "geo.subduction-definition"
+  ],
+  "misconceptions": [
+   "Increased pressure melts rock"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.granitic-magma-continental",
+  "topic": "geophysics",
+  "title": "Granitic magma forms from melting of continental crust material",
+  "vi": "Magma granit hình thành do nóng chảy vật liệu ở/ngay dưới vỏ lục địa (không phải upper mantle dưới vỏ đại dương).",
+  "rule": "Granitic (felsic) magma ← melting of continental-crust material (beneath continental crust).",
+  "questionIds": [
+   "0f8eb17ffd42",
+   "92ac8c656bfa",
+   "8da5361a1f25"
+  ],
+  "related": [
+   "geo.magma-source-upper-mantle"
+  ],
+  "misconceptions": [
+   "Granitic magma from oceanic upper mantle or Earth's core"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.deformation-definition",
+  "topic": "geophysics",
+  "title": "Deformation: change in shape or size of rock; mountains are a result",
+  "vi": "Biến dạng (deformation) là mọi thay đổi về HÌNH DẠNG hoặc KÍCH THƯỚC ban đầu của khối đá do kiến tạo; núi là một kết quả của biến dạng vỏ.",
+  "rule": "Deformation = any change in original shape OR size of a rock body by tectonic forces; mountains result from crustal deformation.",
+  "questionIds": [
+   "c5d6b626fd59",
+   "b3d478618d33"
+  ],
+  "related": [
+   "geo.crust-ductile-and-brittle",
+   "geo.faults-tectonic-origin"
+  ],
+  "misconceptions": [
+   "Deformation = only shape or only size"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.faults-tectonic-origin",
+  "topic": "geophysics",
+  "title": "Faults are produced by plate tectonic activity",
+  "vi": "Đứt gãy (fault) hình thành do hoạt động kiến tạo mảng (không phải băng tan, sụt lún, thực vật).",
+  "rule": "Faults ← plate tectonic stress.",
+  "questionIds": [
+   "810968fb2894",
+   "bd39919d1a88"
+  ],
+  "related": [
+   "geo.deformation-definition",
+   "geo.transform-boundary"
+  ],
+  "misconceptions": [
+   "Faults caused by glacier melting or plants"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.crustal-movements-vertical-horizontal",
+  "topic": "geophysics",
+  "title": "Vertical vs horizontal crustal movements",
+  "vi": "Vận động thẳng đứng: diễn ra chậm trên diện rộng (nâng/hạ). Vận động nằm ngang: theo phương tiếp tuyến, nén ép/kéo giãn vỏ gây dịch chuyển ngang.",
+  "rule": "Vertical movement = slow, over large areas (uplift/subsidence); horizontal movement = tangential, compresses/stretches crust → horizontal displacement.",
+  "questionIds": [
+   "a11fe475fda1",
+   "9afcb7a116a3"
+  ],
+  "related": [
+   "geo.deformation-definition"
+  ],
+  "misconceptions": [
+   "Mixing up vertical and horizontal"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.ore-deposits-plate-boundaries",
+  "topic": "geophysics",
+  "title": "Different plate boundaries host different types of ore/mineral deposits",
+  "vi": "Mỗi loại ranh giới mảng gắn với các loại mỏ khoáng sản khác nhau → TRUE.",
+  "rule": "Ore/mineral deposit types depend on plate-boundary type (e.g. porphyry Cu at subduction, VMS at ridges) → true.",
+  "questionIds": [
+   "02317200ac88",
+   "fb4c082a54cd",
+   "46b645ef09ba",
+   "18656f2e3b6a",
+   "0c205a7fe100",
+   "4d19a7299a72"
+  ],
+  "related": [
+   "min.earth-resources-definition"
+  ],
+  "misconceptions": [],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.earth-resources-definition",
+  "topic": "mineralogy",
+  "title": "Earth resources: geologically formed materials in/on the crust that humans can exploit",
+  "vi": "Tài nguyên Trái Đất là vật chất do quá trình địa chất tạo ra, nằm trong/trên vỏ Trái Đất và con người có thể khai thác, sử dụng → TRUE.",
+  "rule": "Earth resources = matter formed by geological processes, in or on the crust, extractable and usable by humans.",
+  "questionIds": [
+   "e5cd1b7d99ab",
+   "f157ddd21c01",
+   "eae45a7e749a",
+   "77da3bd00904",
+   "7b0eb75ee4f4",
+   "f54b5a71818a"
+  ],
+  "related": [
+   "geo.ore-deposits-plate-boundaries"
+  ],
+  "misconceptions": [],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.crust-aluminum-8pct",
+  "topic": "mineralogy",
+  "title": "Average abundance of aluminum in the crust ≈ 8%",
+  "vi": "Nhôm (Al) chiếm trung bình khoảng 8% vỏ Trái Đất (O ~46%, Si ~28%).",
+  "rule": "Crustal abundance: Al ≈ 8% (O ≈ 46%, Si ≈ 28%, Fe ≈ 5%).",
+  "questionIds": [
+   "3d2dd749e4d5",
+   "733766d3398f",
+   "983b2aef80fe",
+   "bcb8746bbdaf",
+   "e1fe4cacac00"
+  ],
+  "related": [],
+  "misconceptions": [
+   "24% or 32% (confusing with Si/O)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.sedimentary-5pct-crust",
+  "topic": "mineralogy",
+  "title": "Sedimentary rocks ≈ 5% of the crust (by volume)",
+  "vi": "Đá trầm tích chỉ chiếm khoảng 5% thể tích vỏ Trái Đất (dù phủ ~75% bề mặt lục địa) → \"50%\" là FALSE.",
+  "rule": "Sedimentary rocks ≈ 5% of crust volume (they cover ~75% of land surface – distractor).",
+  "questionIds": [
+   "8ab70ee6fc7f",
+   "fb715abc6bd5",
+   "957c7a291594"
+  ],
+  "related": [],
+  "misconceptions": [
+   "~75% or ~50% of the crust"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.coal-not-rock-forming-mineral",
+  "topic": "mineralogy",
+  "title": "Coal is not a common rock-forming mineral",
+  "vi": "Than (coal) là đá trầm tích hữu cơ, không phải khoáng vật tạo đá phổ biến (feldspar, quartz mới là) → FALSE.",
+  "rule": "Coal = organic sedimentary rock, not a mineral; common rock-forming minerals = feldspars, quartz, etc.",
+  "questionIds": [
+   "3e0f9cacd95f"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Coal is a common rock-forming mineral"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-high-tp",
+  "topic": "mineralogy",
+  "title": "High temperature and pressure turn sedimentary rocks into metamorphic rocks",
+  "vi": "Dưới nhiệt độ và áp suất cao, đá trầm tích (và mọi đá) có thể biến thành đá biến chất → TRUE.",
+  "rule": "Any rock (incl. sedimentary) + high T & P (without melting) → metamorphic rock.",
+  "questionIds": [
+   "61e9cd3b2b5b"
+  ],
+  "related": [
+   "min.regional-metamorphism-convergent"
+  ],
+  "misconceptions": [],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.regional-metamorphism-convergent",
+  "topic": "mineralogy",
+  "title": "Regional (dynamothermal) metamorphism occurs mostly at convergent boundaries",
+  "vi": "Biến chất khu vực (dynamothermal) xảy ra chủ yếu ở ranh giới hội tụ: lõi dãy núi, đới hút chìm – KHÔNG phải ranh giới tách giãn.",
+  "rule": "Dynamothermal/regional metamorphism → convergent margins (mountain-belt cores, subduction zones), not divergent.",
+  "questionIds": [
+   "c33bd0c3275e",
+   "67bfaf104d06",
+   "9c9677be09ca"
+  ],
+  "related": [
+   "min.metamorphism-high-tp",
+   "geo.continental-collision-fold-mountains"
+  ],
+  "misconceptions": [
+   "Most dynamothermal metamorphism at divergent boundaries"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.bedding-planes",
+  "topic": "mineralogy",
+  "title": "Bedding planes mark the end of one depositional phase and start of another",
+  "vi": "Mặt phân lớp (bedding plane) trong đá trầm tích đánh dấu sự kết thúc một giai đoạn lắng đọng và bắt đầu giai đoạn mới.",
+  "rule": "Bedding plane = boundary between depositional episodes (end of one, start of next).",
+  "questionIds": [
+   "9c6736a73fe6",
+   "ce60a96c2d68"
+  ],
+  "related": [
+   "surf.geologic-time-scale"
+  ],
+  "misconceptions": [
+   "Bedding planes record magnetic reversals or plate tectonics"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.geologic-time-scale",
+  "topic": "surface",
+  "title": "Geologic Time Scale places geologic events in Earth's history",
+  "vi": "Thang thời gian địa chất là hệ thống để sắp xếp/định vị các sự kiện địa chất trong lịch sử Trái Đất.",
+  "rule": "Geologic Time Scale = framework for placing geologic events in Earth history.",
+  "questionIds": [
+   "1ca1ca352dc3"
+  ],
+  "related": [
+   "min.bedding-planes"
+  ],
+  "misconceptions": [
+   "GTS classifies rocks chemically or predicts evolution"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.weathering-crust",
+  "topic": "surface",
+  "title": "Weathering crust: thin in-situ continental layer, thickness varies",
+  "vi": "Vỏ phong hoá là lớp mỏng ngoài cùng của lục địa hình thành tại chỗ (in situ); độ dày KHÁC nhau tuỳ nơi (khí hậu, đá gốc) → \"giống nhau mọi nơi\" là FALSE.",
+  "rule": "Weathering crust = thin outer continental layer formed in situ; thickness varies with climate/bedrock (not uniform).",
+  "questionIds": [
+   "7d1818edb18b",
+   "6fc878ce1bd0",
+   "9b643d267a15"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Weathering crust has the same thickness everywhere"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.deserts-subtropical-highs",
+  "topic": "atmosphere",
+  "title": "Large deserts lie along the Tropics of Cancer and Capricorn",
+  "vi": "Các hoang mạc lớn phân bố dọc chí tuyến Bắc và Nam (vùng áp cao cận nhiệt, không khí giáng khô) – không phải theo ranh giới mảng.",
+  "rule": "Major deserts ≈ 30°N/S (Tropics of Cancer/Capricorn) under subtropical high pressure (descending dry air).",
+  "questionIds": [
+   "44259fe9e0f0"
+  ],
+  "related": [],
+  "misconceptions": [
+   "Deserts follow plate boundaries or the Equator"
+  ],
+  "diagram": "atmosphere-layers",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]

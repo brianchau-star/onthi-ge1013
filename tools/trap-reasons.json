@@ -1,0 +1,17 @@
+{
+ "_exclude": [
+  "05021286bb73"
+ ],
+ "1b10643543fa": "Sóng S (sóng ngang/cắt) KHÔNG truyền qua chất lỏng → khoa học: False. LMS lại chấm True cho đúng câu chữ này, trong khi các biến thể 05021286bb73, 3624e5cc1dd7 được chấm False.",
+ "8dded1a2631b": "Sóng S KHÔNG truyền qua chất lỏng → khoa học: False. LMS chấm True cho câu chữ này (mâu thuẫn với các biến thể khác được chấm False).",
+ "e9fce8972cb0": "'S-waves cannot propagate through fluids' đúng về khoa học (True). LMS chấm False cho câu chữ này, còn biến thể 25dc7ceec516, 6f97c3310df3 được chấm True.",
+ "fe98a80d222c": "'S-waves cannot travel through fluids' đúng về khoa học (True). LMS chấm False cho câu chữ này, còn biến thể 25dc7ceec516, 6f97c3310df3 được chấm True.",
+ "4d82e725aa26": "Oxy chỉ tham gia phong hoá hoá học (oxy hoá); phong hoá cơ học và hoà tan không cần oxy → câu 'Oxygen does not participate in all weathering processes' về khoa học là True. LMS chấm False.",
+ "56853949ee24": "Oxy chỉ tham gia phong hoá hoá học (oxy hoá); phong hoá cơ học và hoà tan không cần oxy → về khoa học là True. LMS chấm False.",
+ "fad55181d95d": "Đứt gãy sông Hồng chủ yếu là đới trượt bằng (strike-slip shear zone), gián tiếp do va chạm Ấn Độ – Á-Âu → khoa học nghiêng về 'transform/strike-slip'. LMS (giáo trình) chấm 'nén ép hội tụ'.",
+ "ffd6fd539bd1": "Đứt gãy sông Hồng chủ yếu là đới trượt bằng (strike-slip), không phải nén ép hội tụ thuần tuý. LMS (giáo trình) chấm 'hội tụ/nén ép'.",
+ "96bb1535d4b4": "Theo sách giáo khoa chuẩn, phong hoá dạng cầu (spheroidal weathering) do phong hoá HOÁ HỌC; bong tróc dạng tấm (sheeting/unloading exfoliation) mới là cơ học. Giáo trình gộp cả hai thành 'cơ học' → LMS chấm Mechanical.",
+ "ac7ba0f23329": "Theo sách giáo khoa chuẩn, phong hoá dạng cầu chủ yếu do phong hoá hoá học (nên câu này về khoa học có thể đúng). Giáo trình xem 'spheroidal exfoliation' là cơ học → LMS chấm False.",
+ "f748580508b6": "Về vật lý, nhiệt độ thấp làm nguyên tử/phân tử chuyển động chậm và hút nhau mạnh hơn → độ nhớt tăng (đây là lựa chọn 'atoms and molecules move more slowly'). Hàm lượng SiO₂ là yếu tố kiểm soát RIÊNG; magma felsic thường nguội hơn nhưng nguội đi không làm tăng silica. LMS chấm 'nhiều silica'.",
+ "3a0b4ed7f9c4": "Về vật lý, nhiệt độ thấp làm nguyên tử/phân tử chuyển động chậm và hút nhau mạnh hơn → độ nhớt tăng (đây là lựa chọn 'atoms and molecules move more slowly'). Hàm lượng SiO₂ là yếu tố kiểm soát RIÊNG; magma felsic thường nguội hơn nhưng nguội đi không làm tăng silica. LMS chấm 'nhiều silica'."
+}

@@ -1,0 +1,10 @@
+/* Shared visualization tokens — OWNED BY LEAD. Modules use these variables, scoped under .viz-<module>. */
+.viz-host{--v-bg:var(--card,#fff);--v-ink:var(--ink,#1d2330);--v-mute:var(--mute,#6b7280);--v-line:var(--line,#e3e6eb);
+  --v-a:#2f6fdf;--v-b:#d9622b;--v-ok:#15803d;--v-bad:#b91c1c;--v-warn:#a16207;--v-hot:#e4572e;--v-cool:#3a86ff;
+  --v-rock:#8d6e63;--v-water:#4aa3df;--v-magma:#e76f51;--v-crust:#c9a66b;--v-mantle:#e9a23b;--v-core:#d1495b;
+  display:block;max-width:100%;overflow:hidden;color:var(--v-ink);font-size:14px;line-height:1.45}
+.viz-host svg{max-width:100%;height:auto;display:block}
+.viz-host button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--v-line);background:var(--v-bg);border-radius:8px;padding:4px 10px}
+.viz-host .viz-caption{color:var(--v-mute);font-size:12px}
+@media (prefers-color-scheme: dark){.viz-host{--v-a:#7aa7ff;--v-b:#ff9a62;--v-ok:#4ade80;--v-bad:#f87171;--v-rock:#bca59b;--v-crust:#d9bb85}}
+@media (prefers-reduced-motion: reduce){.viz-host *{animation:none!important;transition:none!important}}

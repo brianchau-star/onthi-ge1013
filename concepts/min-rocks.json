@@ -1,0 +1,1327 @@
+[
+ {
+  "id": "min.magma-vs-lava",
+  "topic": "mineralogy",
+  "title": "Magma vs lava",
+  "vi": "Magma là đá nóng chảy dưới mặt đất; khi phun trào (volcanic eruption) lên bề mặt thì gọi là lava.",
+  "rule": "Magma = molten rock BELOW the surface; Lava = molten rock erupted ONTO the surface (reaches surface via volcanic eruption)",
+  "questionIds": [
+   "a44deb49c5c2",
+   "a66795bbd2dd",
+   "e18e79ef2233",
+   "53f102d1b49a",
+   "a37e32d35c43",
+   "f54746afe40e",
+   "5c6cdc414938"
+  ],
+  "related": [
+   "min.igneous-rock-from-magma",
+   "min.intrusive-vs-extrusive"
+  ],
+  "misconceptions": [
+   "Magma and lava are the same word for any molten rock",
+   "Granite/basalt are names of molten rock"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.igneous-rock-from-magma",
+  "topic": "mineralogy",
+  "title": "Igneous rock = solidified magma",
+  "vi": "Magma/lava nguội và đông đặc tạo thành igneous rock (đá magma).",
+  "rule": "Magma cools & solidifies → IGNEOUS rock (not sedimentary, metamorphic, or \"fossil rock\")",
+  "questionIds": [
+   "466982a337ea",
+   "891a1ee43315",
+   "9cae1eeedf26"
+  ],
+  "related": [
+   "min.magma-vs-lava",
+   "min.sedimentary-rock-definition",
+   "min.metamorphism-definition"
+  ],
+  "misconceptions": [
+   "Solidified magma is metamorphic rock"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.sedimentary-rock-definition",
+  "topic": "mineralogy",
+  "title": "Sedimentary rock definition",
+  "vi": "Đá trầm tích hình thành do gắn kết (lithification) vật liệu vụn từ phong hoá cơ học/hoá học và vận chuyển.",
+  "rule": "Sedimentary rock = lithified/consolidated fragments produced by weathering + transport (not solidified magma, not heat/pressure alteration)",
+  "questionIds": [
+   "4c8f1b25f8b9",
+   "fc0e77f965b3"
+  ],
+  "related": [
+   "min.igneous-rock-from-magma",
+   "min.metamorphism-definition",
+   "min.limestone-chemical-sedimentary"
+  ],
+  "misconceptions": [
+   "Sedimentary rock = lava solidified on the surface"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.intrusive-vs-extrusive",
+  "topic": "mineralogy",
+  "title": "Intrusive vs extrusive igneous rocks",
+  "vi": "Đá xâm nhập (intrusive) nguội chậm dưới sâu → tinh thể lớn (phaneritic); đá phun trào (extrusive) nguội nhanh trên bề mặt → hạt mịn (aphanitic) hoặc thuỷ tinh (glassy).",
+  "rule": "Intrusive = underground, SLOW cooling → coarse/large crystals (phaneritic); Extrusive = at surface, RAPID cooling → fine-grained (aphanitic) to glassy",
+  "questionIds": [
+   "1fa774adc863",
+   "27e8080d822f",
+   "3fa52a0e391c",
+   "5d80ec8a52ee",
+   "aa1b6b84b578",
+   "be68453d8251",
+   "5dca14b14458",
+   "8b5f00c4d4bf",
+   "c7cb2b97692b",
+   "27039f8001b2",
+   "5e5932bda8f3",
+   "ccac0b76388d"
+  ],
+  "related": [
+   "min.cooling-rate-crystal-size",
+   "min.phaneritic-texture",
+   "min.igneous-classification-pairs"
+  ],
+  "misconceptions": [
+   "Extrusive rocks form/cool deep underground",
+   "Intrusive rocks are always light-colored",
+   "Rapid cooling gives phaneritic texture"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.cooling-rate-crystal-size",
+  "topic": "mineralogy",
+  "title": "Cooling rate controls crystal size (phaneritic formation)",
+  "vi": "Magma nguội càng chậm/lâu thì tinh thể càng lớn; phaneritic hình thành do nguội chậm cho tinh thể kịp lớn (không phải do nóng chảy lặp lại).",
+  "rule": "Slower/longer cooling → larger crystals; phaneritic texture forms because magma cools SLOWLY, giving crystals time to grow",
+  "questionIds": [
+   "0f69c099c770",
+   "3ad3c9717cae",
+   "5bc29be9204c",
+   "7592d648768c",
+   "f4edc3970c80"
+  ],
+  "related": [
+   "min.intrusive-vs-extrusive",
+   "min.phaneritic-texture",
+   "min.glassy-texture"
+  ],
+  "misconceptions": [
+   "Rapid cooling lets crystals grow large quickly",
+   "Crystals melt and recrystallize repeatedly to become large and pure"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.phaneritic-texture",
+  "topic": "mineralogy",
+  "title": "Phaneritic texture = crystals visible to naked eye",
+  "vi": "Phaneritic: tinh thể đủ lớn để thấy bằng mắt thường (khác aphanitic: không thấy; porphyritic: ban tinh lớn trong nền mịn).",
+  "rule": "Phaneritic = coarse crystals visible with the NAKED EYE (aphanitic = not visible; porphyritic = large crystals in fine groundmass)",
+  "questionIds": [
+   "41111e88ff90",
+   "6f55e61ea6f4",
+   "a6f0ef8e5065",
+   "82e3bb540f68",
+   "a3f6077da3cf",
+   "f30bc94a3b50"
+  ],
+  "related": [
+   "min.porphyritic-texture",
+   "min.cooling-rate-crystal-size",
+   "min.metamorphic-textures"
+  ],
+  "misconceptions": [
+   "Phaneritic = visible only under a microscope",
+   "Phaneritic = large crystals in fine matrix (that is porphyritic)"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.porphyritic-texture",
+  "topic": "mineralogy",
+  "title": "Porphyritic texture = large crystals in fine matrix",
+  "vi": "Porphyritic: ban tinh lớn (phenocrysts) nằm trong nền hạt mịn — do nguội hai giai đoạn.",
+  "rule": "Porphyritic = large crystals (phenocrysts) embedded in a fine-grained matrix/groundmass (two-stage cooling)",
+  "questionIds": [
+   "61a518d65a80",
+   "e0ce4836d704",
+   "fcf25283af44"
+  ],
+  "related": [
+   "min.phaneritic-texture",
+   "min.porphyritic-vs-pyroclastic"
+  ],
+  "misconceptions": [
+   "Calling it phaneritic because some crystals are large"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.porphyritic-vs-pyroclastic",
+  "topic": "mineralogy",
+  "title": "Porphyritic ≠ pyroclastic texture",
+  "vi": "Porphyritic do khoáng vật kết tinh ở nhiệt độ/tốc độ khác nhau (nguội 2 giai đoạn); pyroclastic là mảnh vụn núi lửa từ phun nổ → hai kiến trúc khác bản chất.",
+  "rule": "Crystallizing at different temperatures/rates → PORPHYRITIC (not pyroclastic). Pyroclastic = fragments (ash, tephra) from explosive eruption. They are NOT identical",
+  "questionIds": [
+   "007b70b5a918",
+   "629413abf992",
+   "2d3dd54f6dae",
+   "3c6f78b981ae"
+  ],
+  "related": [
+   "min.porphyritic-texture",
+   "min.explosive-vs-effusive"
+  ],
+  "misconceptions": [
+   "Pyroclastic texture forms from crystallization at different temperatures",
+   "Porphyritic and pyroclastic are the same"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.glassy-texture",
+  "topic": "mineralogy",
+  "title": "Glassy texture = extremely rapid cooling",
+  "vi": "Kiến trúc thuỷ tinh (glassy, vd obsidian) do lava nguội cực nhanh, nguyên tử không kịp sắp xếp thành tinh thể — không phải do magma nhiều nước.",
+  "rule": "Glassy texture forms by very RAPID cooling (quenching) — not because magma contains a lot of water (gas/water → vesicular)",
+  "questionIds": [
+   "79d4c4ce874d",
+   "79ec7286672a"
+  ],
+  "related": [
+   "min.cooling-rate-crystal-size",
+   "min.intrusive-vs-extrusive"
+  ],
+  "misconceptions": [
+   "Glassy texture forms when magma contains much water"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphic-textures",
+  "topic": "mineralogy",
+  "title": "Metamorphic textures: foliated / non-foliated",
+  "vi": "Đá biến chất đặc trưng bởi kiến trúc phân phiến (foliated), phân phiến yếu (weakly foliated) và không phân phiến (non-foliated); phaneritic/porphyritic là của đá magma, bedding là của đá trầm tích.",
+  "rule": "Metamorphic rocks by texture: foliated, weakly foliated, non-foliated. Phaneritic/aphanitic/porphyritic = IGNEOUS; bedding = SEDIMENTARY",
+  "questionIds": [
+   "7c809cc05cd3",
+   "bb839512654b",
+   "fe01e5d5ecbf",
+   "be0ed686402a",
+   "2a0de79f942d"
+  ],
+  "related": [
+   "min.phaneritic-texture",
+   "min.metamorphism-definition"
+  ],
+  "misconceptions": [
+   "Phaneritic texture is characteristic of metamorphic rocks",
+   "Bedding is a metamorphic texture"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.magma-temperature-by-composition",
+  "topic": "mineralogy",
+  "title": "Magma temperature: mafic 1000–1200 °C, felsic 650–800 °C",
+  "vi": "Magma mafic (basaltic) nóng khoảng 1000–1200 °C; magma felsic (acidic) khoảng 650–800 °C.",
+  "rule": "Mafic (basaltic) magma ≈ 1000–1200 °C; Felsic (acidic/granitic) magma ≈ 650–800 °C",
+  "questionIds": [
+   "4e77fd8032a1",
+   "653f3f976a49",
+   "b76396529986",
+   "7d8ad5901984",
+   "8682f6bb9d91",
+   "ab17e6adf83c"
+  ],
+  "related": [
+   "min.temperature-viscosity",
+   "min.silica-viscosity"
+  ],
+  "misconceptions": [
+   "Mixing up the two ranges (felsic hotter)",
+   "500–1000 °C as mafic range"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.silica-viscosity",
+  "topic": "mineralogy",
+  "title": "More SiO₂ → higher viscosity",
+  "vi": "SiO₂ càng cao thì magma càng nhớt (felsic nhớt, mafic loãng). Mafic loãng vì ít SiO₂ và nóng, KHÔNG phải vì Mg, Fe là \"kim loại khử mạnh\".",
+  "rule": "Higher SiO₂ (silica) → higher viscosity. Mafic/ultramafic magma is runny because LOW SiO₂ + high T — not because Mg/Fe are reducing metals",
+  "questionIds": [
+   "6aa1c5162f38",
+   "7c0ed1e3e2f5",
+   "aa0f915317e8",
+   "1be892232697",
+   "b7dc2d1266dc"
+  ],
+  "related": [
+   "min.temperature-viscosity",
+   "min.explosive-vs-effusive",
+   "min.color-silica"
+  ],
+  "misconceptions": [
+   "High viscosity makes explosive eruptions less likely",
+   "Mafic magma has low viscosity because Mg & Fe are strong reducing metals",
+   "SiO₂ raises magma pH"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.temperature-viscosity",
+  "topic": "mineralogy",
+  "title": "Lower magma temperature → higher viscosity",
+  "vi": "Magma càng nguội thì càng nhớt; theo bài giảng, magma nhiệt độ thấp thường giàu SiO₂ (felsic) nên nhớt hơn.",
+  "rule": "Lower temperature → higher viscosity (clear inverse relation). Course reason: low-T magma is usually silica-rich (felsic) → more viscous",
+  "questionIds": [
+   "c503fa6e8507",
+   "c67eca96fb6d",
+   "3a0b4ed7f9c4",
+   "f748580508b6"
+  ],
+  "related": [
+   "min.silica-viscosity",
+   "min.magma-temperature-by-composition"
+  ],
+  "misconceptions": [
+   "Viscosity is random / depends on the plate boundary",
+   "Low-T magma is viscous because it contains more gas"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.explosive-vs-effusive",
+  "topic": "mineralogy",
+  "title": "Explosive vs effusive eruptions",
+  "vi": "Phun nổ (explosive) đặc trưng cho magma trung tính–felsic, độ nhớt cao, nhiều khí; phun tràn (effusive) đặc trưng cho magma ít khí, độ nhớt thấp (mafic).",
+  "rule": "Explosive = intermediate–felsic magma, HIGH viscosity (traps gas); Effusive = LOW gas + LOW viscosity (mafic)",
+  "questionIds": [
+   "24fa1c09241c",
+   "b252a9f9902e",
+   "7b2ca151f649",
+   "53598d12fa0c",
+   "6aa5a797003b"
+  ],
+  "related": [
+   "min.silica-viscosity",
+   "min.gas-pressure-explosive",
+   "min.felsic-cone-volcano"
+  ],
+  "misconceptions": [
+   "Explosive eruptions come from hot mafic magma",
+   "High temperature (not viscosity) causes explosiveness"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.gas-pressure-explosive",
+  "topic": "mineralogy",
+  "title": "Gas + pressure DECREASE → explosive eruption",
+  "vi": "Khí trong magma giãn nở mạnh và gây phun nổ khi áp suất GIẢM (magma đi lên), không phải do áp suất dao động làm khí \"giãn–co liên tục\".",
+  "rule": "Dissolved gas expands violently when pressure DECREASES (magma rises) → explosive eruption. Not pressure increase/fluctuation",
+  "questionIds": [
+   "35deb8d1da3e",
+   "533f80f83d3c",
+   "89636a883be7",
+   "b200448d5c22"
+  ],
+  "related": [
+   "min.explosive-vs-effusive"
+  ],
+  "misconceptions": [
+   "Pressure increase causes explosion",
+   "Gases expand and contract continuously as pressure fluctuates"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.felsic-cone-volcano",
+  "topic": "mineralogy",
+  "title": "Felsic magma → cone-shaped volcano",
+  "vi": "Magma felsic nhớt, phun nổ, tích tụ dốc → núi lửa hình nón (cone/composite); magma basalt loãng → shield volcano.",
+  "rule": "Felsic (viscous) eruption → steep CONE-shaped volcano; fluid basaltic lava → SHIELD volcano",
+  "questionIds": [
+   "554974d289ec",
+   "75d4bc687356",
+   "8cb28afd5ca8"
+  ],
+  "related": [
+   "min.shield-volcano-basalt",
+   "min.explosive-vs-effusive"
+  ],
+  "misconceptions": [
+   "Felsic magma forms shield volcanoes"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.shield-volcano-basalt",
+  "topic": "mineralogy",
+  "title": "Shield volcano (Mauna Loa) = basalt",
+  "vi": "Mauna Loa (Hawaii) là shield volcano, cấu tạo chủ yếu bởi basalt (đá tối màu, mafic).",
+  "rule": "Shield volcanoes such as Mauna Loa (Hawaii) are built of dark, fluid BASALT lava",
+  "questionIds": [
+   "78e4a61029d6",
+   "d348660cd4d9",
+   "e65cdb73ea1b"
+  ],
+  "related": [
+   "min.felsic-cone-volcano",
+   "geo.hotspot-mantle-plume",
+   "min.oceanic-crust-basalt"
+  ],
+  "misconceptions": [
+   "Mauna Loa is andesite/rhyolite"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.oceanic-crust-basalt",
+  "topic": "mineralogy",
+  "title": "Oceanic crust = basalt (divergent boundaries)",
+  "vi": "Magma dâng lên ở ranh giới tách giãn (divergent) tạo basalt → vỏ đại dương chủ yếu là basalt.",
+  "rule": "Magma rising at DIVERGENT boundaries (mid-ocean ridges) forms BASALT → oceanic crust is mostly basalt",
+  "questionIds": [
+   "1546335f9ced",
+   "a9f7630c1564",
+   "e90ea4adaee3",
+   "4a3cf6a412ab",
+   "8938aed2d4f0"
+  ],
+  "related": [
+   "min.continental-crust-granite",
+   "min.mantle-magma-basaltic",
+   "geo.plate-boundaries"
+  ],
+  "misconceptions": [
+   "Oceanic crust is granite or limestone"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.continental-crust-granite",
+  "topic": "mineralogy",
+  "title": "Continental crust = granite",
+  "vi": "Vỏ lục địa chủ yếu là granite (felsic, nhẹ); vỏ đại dương là basalt.",
+  "rule": "Continental crust is mainly GRANITE (felsic); oceanic crust is basalt",
+  "questionIds": [
+   "4a412f202f1b",
+   "66e6cb305126",
+   "b61d5fe72973"
+  ],
+  "related": [
+   "min.oceanic-crust-basalt",
+   "min.granite-minerals"
+  ],
+  "misconceptions": [
+   "Continental crust is basalt"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.mantle-magma-basaltic",
+  "topic": "mineralogy",
+  "title": "Mantle magma is basaltic",
+  "vi": "Theo bài giảng, magma từ manti chủ yếu có thành phần basalt (mafic).",
+  "rule": "Magma generated in the mantle is mainly BASALTIC (mafic) in composition",
+  "questionIds": [
+   "68ce34139ed9",
+   "0f342f5dd175",
+   "542ef0f455ed",
+   "90aff8307781",
+   "c879c94168e1"
+  ],
+  "related": [
+   "min.oceanic-crust-basalt",
+   "min.magma-temperature-by-composition"
+  ],
+  "misconceptions": [
+   "Mantle magma comes from limestone/meteorite rock"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.granite-minerals",
+  "topic": "mineralogy",
+  "title": "Granite minerals: quartz, orthoclase, plagioclase, biotite",
+  "vi": "Granite (felsic) gồm chủ yếu quartz, orthoclase (K-feldspar), plagioclase và biotite.",
+  "rule": "Granite = quartz + orthoclase + plagioclase + biotite (felsic minerals). Olivine/pyroxene = mafic (basalt)",
+  "questionIds": [
+   "660e6dc3d3a4",
+   "a10c8846084f",
+   "fe0f633dd522"
+  ],
+  "related": [
+   "min.basalt-olivine",
+   "min.bowen-sequence",
+   "min.continental-crust-granite"
+  ],
+  "misconceptions": [
+   "Granite contains olivine and pyroxene"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.basalt-olivine",
+  "topic": "mineralogy",
+  "title": "Basalt contains olivine",
+  "vi": "Basalt là đá mafic nên có thể chứa olivine (khoáng vật mafic nhiệt độ cao); quartz, calcite không đặc trưng cho basalt.",
+  "rule": "Basalt (mafic) contains mafic minerals: OLIVINE, pyroxene, Ca-plagioclase — not quartz, calcite, or diamond",
+  "questionIds": [
+   "863c5e90d9e1",
+   "4b8392bde5b0",
+   "dc51fda2a65f"
+  ],
+  "related": [
+   "min.granite-minerals",
+   "min.bowen-sequence"
+  ],
+  "misconceptions": [
+   "Basalt contains quartz"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.color-silica",
+  "topic": "mineralogy",
+  "title": "Lighter colour → more SiO₂",
+  "vi": "Đá magma càng sáng màu thì càng giàu SiO₂ (felsic); tối màu = giàu Mg–Fe (mafic).",
+  "rule": "Lighter-coloured igneous rock → HIGHER SiO₂ (felsic); dark → more Mg–Fe (mafic)",
+  "questionIds": [
+   "9274fce00405",
+   "fcea859341b0"
+  ],
+  "related": [
+   "min.silica-viscosity",
+   "min.igneous-classification-pairs"
+  ],
+  "misconceptions": [
+   "Light colour means more Mg–Fe or hotter magma"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.igneous-classification-pairs",
+  "topic": "mineralogy",
+  "title": "Igneous classification: intrusive ↔ extrusive equivalents",
+  "vi": "Cùng thành phần, khác môi trường: granite ↔ rhyolite (felsic), diorite ↔ andesite (intermediate), gabbro ↔ basalt (mafic). Andesite = đá phun trào trung tính.",
+  "rule": "Same composition, different setting (intrusive ↔ extrusive): granite↔rhyolite (felsic), diorite↔andesite (intermediate), gabbro↔basalt (mafic)",
+  "questionIds": [
+   "175b9db2c58e",
+   "869e88b7ab72",
+   "ce55c604ca60",
+   "014274c4c77d",
+   "fdd26d7d8fc0"
+  ],
+  "related": [
+   "min.intrusive-vs-extrusive",
+   "min.color-silica"
+  ],
+  "misconceptions": [
+   "Andesite is intrusive or felsic",
+   "Granite and basalt have the same composition"
+  ],
+  "diagram": "igneous-texture",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.bowen-definition",
+  "topic": "mineralogy",
+  "title": "Bowen's reaction series = crystallization sequence",
+  "vi": "Bowen's reaction series mô tả thứ tự kết tinh các khoáng vật khi magma nguội dần.",
+  "rule": "Bowen's reaction series = ORDER in which minerals crystallize from cooling magma (not metamorphic recrystallization, cleavage, or hardness)",
+  "questionIds": [
+   "843050195142",
+   "e328bb98ca99"
+  ],
+  "related": [
+   "min.bowen-sequence"
+  ],
+  "misconceptions": [
+   "Bowen's series describes metamorphic recrystallization"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.bowen-sequence",
+  "topic": "mineralogy",
+  "title": "Bowen order: olivine first → pyroxene … quartz last",
+  "vi": "Nhánh không liên tục: olivine kết tinh đầu tiên, phản ứng với magma thành pyroxene → amphibole → biotite; quartz kết tinh cuối cùng.",
+  "rule": "Discontinuous branch: OLIVINE (first, highest T) → PYROXENE → amphibole → biotite; QUARTZ crystallizes LAST (lowest T)",
+  "questionIds": [
+   "a3d6c1095ad6",
+   "d4b6ffa9430d",
+   "980a065a039a",
+   "b6d4b1baf0ae",
+   "4d56dc6cb5de",
+   "846547eccfb6",
+   "ea5db526ee26"
+  ],
+  "related": [
+   "min.bowen-definition",
+   "min.felsic-magma-no-olivine-first",
+   "min.basalt-olivine"
+  ],
+  "misconceptions": [
+   "Quartz crystallizes first",
+   "Quartz is only a metamorphic/recrystallization product",
+   "Olivine reacts to form plagioclase"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.felsic-magma-no-olivine-first",
+  "topic": "mineralogy",
+  "title": "Olivine-first applies to MAFIC magma, not felsic",
+  "vi": "Olivine kết tinh đầu tiên từ magma MAFIC; magma felsic (nghèo Mg–Fe, nguội) không kết tinh olivine trước.",
+  "rule": "Olivine crystallizes first from MAFIC magma; in FELSIC magma olivine does not crystallize first (felsic = low-T end: quartz, K-feldspar)",
+  "questionIds": [
+   "889812a9a854",
+   "b5efe4dd0ef2"
+  ],
+  "related": [
+   "min.bowen-sequence",
+   "min.magma-temperature-by-composition"
+  ],
+  "misconceptions": [
+   "Olivine crystallizes first in every magma"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-definition",
+  "topic": "mineralogy",
+  "title": "Metamorphism = solid-state change in texture AND minerals",
+  "vi": "Biến chất là sự thay đổi kiến trúc và tổ hợp khoáng vật của đá có sẵn do nhiệt độ, áp suất (ở trạng thái rắn) — không nóng chảy thành magma.",
+  "rule": "Metamorphism = changes in TEXTURE + MINERAL assemblage of pre-existing rock by T & P, in the SOLID state; melting into magma is NOT metamorphism",
+  "questionIds": [
+   "7f547bb06883",
+   "a296d22b418d",
+   "ae2e5db8635e",
+   "41da80e0b097"
+  ],
+  "related": [
+   "min.metamorphic-parent-rocks",
+   "min.metamorphism-isochemical",
+   "min.metamorphic-textures"
+  ],
+  "misconceptions": [
+   "Metamorphism includes melting into magma",
+   "Only texture (or only minerals) changes"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": [
+   "7f547bb06883",
+   "a296d22b418d",
+   "ae2e5db8635e"
+  ]
+ },
+ {
+  "id": "min.metamorphic-parent-rocks",
+  "topic": "mineralogy",
+  "title": "Any rock can be metamorphosed (again)",
+  "vi": "Đá biến chất có thể hình thành từ đá magma, đá trầm tích hoặc đá biến chất có sẵn; đá đã biến chất vẫn có thể biến chất lại.",
+  "rule": "Parent rock (protolith) can be igneous, sedimentary OR metamorphic; a metamorphic rock CAN be metamorphosed again",
+  "questionIds": [
+   "2a802ab178bc",
+   "37538e450590",
+   "4c41e20f475c",
+   "80106a8fe752"
+  ],
+  "related": [
+   "min.metamorphism-definition",
+   "min.marble-from-limestone"
+  ],
+  "misconceptions": [
+   "Only igneous rocks can be metamorphosed",
+   "A rock can be metamorphosed only once"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-isochemical",
+  "topic": "mineralogy",
+  "title": "Metamorphic rock keeps parent bulk composition",
+  "vi": "Biến chất xảy ra chủ yếu ở trạng thái rắn nên thành phần hoá học tổng của đá biến chất gần giống đá mẹ.",
+  "rule": "Most metamorphic rocks have overall chemical composition SIMILAR to their parent rock (solid-state; minerals rearrange, bulk chemistry ~unchanged)",
+  "questionIds": [
+   "4e0c607aae39"
+  ],
+  "related": [
+   "min.metamorphism-definition"
+  ],
+  "misconceptions": [
+   "Metamorphism completely changes chemical composition"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-types",
+  "topic": "mineralogy",
+  "title": "Three types: contact, hydrothermal, regional",
+  "vi": "Ba kiểu biến chất chính: tiếp xúc (contact), nhiệt dịch (hydrothermal), khu vực (regional).",
+  "rule": "Main types of metamorphism = CONTACT, HYDROTHERMAL, REGIONAL (not local/total/anomalous; not igneous/sedimentary names)",
+  "questionIds": [
+   "72cfd0b432db",
+   "74716650dbce",
+   "b355121d9054"
+  ],
+  "related": [
+   "min.contact-metamorphism",
+   "min.hydrothermal-metamorphism"
+  ],
+  "misconceptions": [
+   "Local, total and anomalous metamorphism"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.contact-metamorphism",
+  "topic": "mineralogy",
+  "title": "Contact metamorphism = heat from adjacent rock/magma",
+  "vi": "Biến chất tiếp xúc: do nhiệt từ khối đá/magma nóng kế cận.",
+  "rule": "Contact metamorphism = caused by HEAT from nearby/adjacent rock (magma intrusion). Regional = mountain cores & subduction zones",
+  "questionIds": [
+   "26a5f1dcc8f3",
+   "638209ece4d3"
+  ],
+  "related": [
+   "min.metamorphism-types",
+   "min.hydrothermal-metamorphism"
+  ],
+  "misconceptions": [
+   "Contact metamorphism = mountain cores/subduction zones (that is regional)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.hydrothermal-metamorphism",
+  "topic": "mineralogy",
+  "title": "Hydrothermal metamorphism = hot ion-rich fluids",
+  "vi": "Biến chất nhiệt dịch: biến đổi hoá học do nước nóng giàu ion.",
+  "rule": "Hydrothermal metamorphism = CHEMICAL alteration by hot, ion-rich water/fluids",
+  "questionIds": [
+   "791313540de5",
+   "a2778a539681"
+  ],
+  "related": [
+   "min.metamorphism-types",
+   "min.contact-metamorphism",
+   "min.metamorphism-fluids"
+  ],
+  "misconceptions": [
+   "Hydrothermal = heat from adjacent rocks (that is contact)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-temperature",
+  "topic": "mineralogy",
+  "title": "Temperature = most important agent → recrystallization",
+  "vi": "Nhiệt độ là tác nhân quan trọng nhất của biến chất (không phải áp suất); nhiệt gây tái kết tinh tạo khoáng vật mới bền vững hơn.",
+  "rule": "TEMPERATURE is the most important agent of metamorphism (not pressure); it drives RECRYSTALLIZATION into new minerals stable at the new T",
+  "questionIds": [
+   "bde811724c36",
+   "852bb6acc96f",
+   "97197841fe2f"
+  ],
+  "related": [
+   "min.metamorphism-pressure-types",
+   "min.metamorphism-time"
+  ],
+  "misconceptions": [
+   "Pressure is the most important factor",
+   "Temperature melts minerals into magma"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-pressure-types",
+  "topic": "mineralogy",
+  "title": "Pressure types: hydrostatic (isotropic) vs directed (anisotropic)",
+  "vi": "Biến chất có 2 loại áp suất: thuỷ tĩnh (đẳng hướng, isotropic) và định hướng (dị hướng, anisotropic).",
+  "rule": "Hydrostatic = ISOTROPIC (equal all directions); Directed = ANISOTROPIC (→ foliation)",
+  "questionIds": [
+   "5d2fd97e4d0d"
+  ],
+  "related": [
+   "min.metamorphism-temperature",
+   "min.metamorphic-textures"
+  ],
+  "misconceptions": [
+   "Swapping isotropic/anisotropic labels"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-fluids",
+  "topic": "mineralogy",
+  "title": "Metamorphic fluids = solutions",
+  "vi": "Nước, chất bốc và khoáng chất hoà tan trong biến chất gọi chung là fluids (chất lưu) — tức các dung dịch.",
+  "rule": "Water + volatiles + dissolved minerals = FLUIDS (i.e. solutions), which speed up reactions",
+  "questionIds": [
+   "8089f943e52f",
+   "ef49d21d55bc"
+  ],
+  "related": [
+   "min.hydrothermal-metamorphism"
+  ],
+  "misconceptions": [
+   "Fluids are oxidizing/reducing agents"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-time",
+  "topic": "mineralogy",
+  "title": "Time matters: longer metamorphism → coarser grains",
+  "vi": "Thời gian có ảnh hưởng đến biến chất; biến chất càng lâu thì tái kết tinh càng nhiều, hạt càng THÔ (không mịn hơn).",
+  "rule": "Time DOES influence metamorphism; longer duration → more recrystallization → COARSER grains (not finer)",
+  "questionIds": [
+   "d244aa242de4",
+   "ca2aef1e0974"
+  ],
+  "related": [
+   "min.metamorphism-temperature",
+   "min.cooling-rate-crystal-size"
+  ],
+  "misconceptions": [
+   "Time has no influence",
+   "Longer metamorphism breaks minerals into finer grains"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.metamorphism-depth",
+  "topic": "mineralogy",
+  "title": "Metamorphism depth ≈ 10–50 km",
+  "vi": "Biến chất thường xảy ra ở độ sâu khoảng 10–50 km (không chỉ > 50 km).",
+  "rule": "Metamorphism commonly occurs at ~10–50 km depth; NOT only below 50 km",
+  "questionIds": [
+   "27e1a2e15995",
+   "e11a552f479f",
+   "ef4e06a4961a"
+  ],
+  "related": [
+   "min.metamorphism-temperature"
+  ],
+  "misconceptions": [
+   "Metamorphism only occurs deeper than 50 km"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.marble-from-limestone",
+  "topic": "mineralogy",
+  "title": "Marble = metamorphosed limestone",
+  "vi": "Đá vôi (limestone) bị nhiệt độ và áp suất cao biến chất thành đá hoa (marble).",
+  "rule": "Limestone --(heat + pressure)--> MARBLE (both calcite); shale → slate, sandstone → quartzite",
+  "questionIds": [
+   "2ff8a9e3cd68",
+   "56471c03fd70",
+   "b697c63ee4dd",
+   "d43a73d6643b"
+  ],
+  "related": [
+   "min.limestone-calcite",
+   "min.metamorphic-parent-rocks"
+  ],
+  "misconceptions": [
+   "Marble forms from shale or granite"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.ruby-luc-yen-metamorphic",
+  "topic": "mineralogy",
+  "title": "Lục Yên ruby — metamorphic gemstone",
+  "vi": "Ruby (hồng ngọc) Lục Yên (Yên Bái) nổi tiếng, có nguồn gốc biến chất (trong đá hoa).",
+  "rule": "Lục Yên (Yên Bái) is famous for RUBY (corundum) of metamorphic origin (in marble)",
+  "questionIds": [
+   "e7073833edcb"
+  ],
+  "related": [
+   "min.marble-from-limestone"
+  ],
+  "misconceptions": [
+   "Jade/amber from Lục Yên"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.limestone-calcite",
+  "topic": "mineralogy",
+  "title": "Limestone = calcite → cement",
+  "vi": "Đá vôi (limestone) cấu tạo chủ yếu từ calcite (CaCO₃) và là nguyên liệu chính sản xuất xi măng.",
+  "rule": "LIMESTONE = mainly CALCITE (CaCO₃); main raw material for CEMENT. (Marble is also calcite but metamorphic; not the cement answer)",
+  "questionIds": [
+   "3c900c85628c",
+   "919570d22cf6",
+   "a32f955b58a0",
+   "81a09aea0bb6",
+   "aeb7cc77f605",
+   "cbe25ad597bd",
+   "639f3c2e46d2",
+   "9155cb149e20",
+   "dd94888e2ca7"
+  ],
+  "related": [
+   "min.marble-from-limestone",
+   "min.limestone-chemical-sedimentary"
+  ],
+  "misconceptions": [
+   "Marble is the calcite rock used for cement",
+   "Basalt/granite are calcite rocks"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.limestone-chemical-sedimentary",
+  "topic": "mineralogy",
+  "title": "Limestone is a chemical sedimentary rock",
+  "vi": "Đá vôi là đá trầm tích hoá học, hình thành do kết tủa khoáng chất (CaCO₃) trong nước biển — vd vịnh Hạ Long, Phong Nha–Kẻ Bàng; không phải do basalt phun trào.",
+  "rule": "Limestone = CHEMICAL sedimentary rock (precipitation of CaCO₃ in seawater), e.g. Hạ Long Bay, Phong Nha–Kẻ Bàng — not from basaltic magma",
+  "questionIds": [
+   "ab7a31f3f8f7",
+   "ad70dc2c0e7a",
+   "b7a2eb87c724",
+   "085186b92ca6"
+  ],
+  "related": [
+   "min.limestone-calcite",
+   "min.sedimentary-rock-definition",
+   "min.evaporites"
+  ],
+  "misconceptions": [
+   "Limestone is clastic sedimentary or igneous",
+   "Phong Nha limestone came from basalt eruptions"
+  ],
+  "diagram": "rock-cycle",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.evaporites",
+  "topic": "mineralogy",
+  "title": "Evaporites = halite, gypsum from evaporation",
+  "vi": "Evaporite là đá hình thành khi nước biển/hồ bay hơi, kết tủa halite (muối mỏ) hoặc gypsum (thạch cao).",
+  "rule": "Evaporites = rocks precipitated when seawater/lake water EVAPORATES → halite, gypsum",
+  "questionIds": [
+   "7a76aaee18bd",
+   "f48da4a405e4"
+  ],
+  "related": [
+   "min.limestone-chemical-sedimentary",
+   "surf.laterite-groundwater-leaching"
+  ],
+  "misconceptions": [
+   "Evaporites = groundwater infiltration + oxidation (that is laterite)"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.central-highlands-basalt",
+  "topic": "mineralogy",
+  "title": "Central Highlands plateaus = basalt from eruptions",
+  "vi": "Cao nguyên Tây Nguyên (Pleiku, Đắk Nông) cấu tạo chủ yếu bởi basalt, hình thành do hoạt động phun trào núi lửa.",
+  "rule": "Central Highlands of Vietnam (Pleiku, Đắk Nông) plateaus = BASALT formed by volcanic eruptions",
+  "questionIds": [
+   "8b8f2f9ddf71",
+   "b79ab381e41f"
+  ],
+  "related": [
+   "min.oceanic-crust-basalt",
+   "surf.laterite-groundwater-leaching"
+  ],
+  "misconceptions": [
+   "Formed by marine erosion or uplifted metamorphic rock"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.bach-ho-fractured-granite",
+  "topic": "mineralogy",
+  "title": "Bạch Hổ oil field reservoir = fractured granite basement",
+  "vi": "Mỏ dầu Bạch Hổ có đá chứa chính là móng granite nứt nẻ (không phải đá vôi/cát kết như thường gặp).",
+  "rule": "Bạch Hổ (White Tiger) oil field: main reservoir = FRACTURED GRANITE BASEMENT",
+  "questionIds": [
+   "734ee236917b"
+  ],
+  "related": [
+   "surf.aquifer-vs-aquitard"
+  ],
+  "misconceptions": [
+   "Reservoir is limestone/shale"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.laterite-groundwater-leaching",
+  "topic": "surface",
+  "title": "Laterite forms by groundwater leaching",
+  "vi": "Laterit (vd vách laterit Chùa Hội Sơn, chuyến đi TP.HCM – Vũng Tàu) hình thành do quá trình rửa lũa/thấm của nước ngầm, không phải do magma phun trào giàu khí.",
+  "rule": "Laterite = product of GROUNDWATER leaching/percolation (Fe-Al enrichment), e.g. Chùa Hội Sơn cliff — not gas-rich volcanic eruptions",
+  "questionIds": [
+   "4b9956bec00c",
+   "d3fe03ec7b3e",
+   "da14856aef80",
+   "e65c047d801f"
+  ],
+  "related": [
+   "min.evaporites",
+   "surf.weathering"
+  ],
+  "misconceptions": [
+   "Laterite is vesicular mafic volcanic rock reddened by oxidation"
+  ],
+  "diagram": "weathering",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.aquifer-vs-aquitard",
+  "topic": "surface",
+  "title": "Aquifer (sand) vs aquitard (clay)",
+  "vi": "Tầng chứa nước (aquifer) có độ thấm cao như cát thô; tầng cách nước (aquitard) có độ thấm rất thấp như lớp sét.",
+  "rule": "Permeability decides: coarse sand/gravel, fractured rock = AQUIFER (high permeability); CLAY layer = AQUITARD/confining layer (very low permeability)",
+  "questionIds": [
+   "4c85ab77c854",
+   "51b8af79ebab",
+   "5643b694a1f7",
+   "ad0238d5ad8a"
+  ],
+  "related": [
+   "min.bach-ho-fractured-granite"
+  ],
+  "misconceptions": [
+   "Clay is an aquifer",
+   "Fractured granite/basalt is a confining layer"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.hot-spring-volcanic-heat",
+  "topic": "surface",
+  "title": "Hot springs heated by volcanic activity",
+  "vi": "Nguồn nhiệt đốt nóng suối nước nóng là hoạt động núi lửa (magma), không phải Mặt Trời hay ma sát.",
+  "rule": "Hot springs: groundwater heated by VOLCANIC activity / magma (geothermal), not sun or friction",
+  "questionIds": [
+   "6bd1bc461bfe"
+  ],
+  "related": [
+   "geo.hotspot-mantle-plume"
+  ],
+  "misconceptions": [
+   "Heated by friction of moving groundwater"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.cross-cutting-relationships",
+  "topic": "surface",
+  "title": "Principle of cross-cutting relationships",
+  "vi": "Cái cắt qua (đứt gãy, khe nứt, khối xâm nhập magma) trẻ hơn đá bị cắt; nguyên lý áp dụng được cho cả đá magma.",
+  "rule": "Whatever CUTS a rock (fracture, fault, igneous intrusion) is YOUNGER than the rock it cuts; applies to igneous rocks too",
+  "questionIds": [
+   "2d7b8f634ffb",
+   "dbb79566e0c0",
+   "df14a22bbeb6"
+  ],
+  "related": [
+   "surf.principle-of-inclusions",
+   "surf.relative-vs-absolute-dating"
+  ],
+  "misconceptions": [
+   "Cross-cutting cannot be applied to igneous rocks",
+   "Rock and fracture are the same age"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.principle-of-inclusions",
+  "topic": "surface",
+  "title": "Principle of inclusions",
+  "vi": "Mảnh đá (inclusion) nằm trong một lớp đá khác thì già hơn lớp đá chứa nó.",
+  "rule": "Rock FRAGMENTS (inclusions) embedded in another layer are OLDER than the host layer",
+  "questionIds": [
+   "d45f40949ea5",
+   "fa73d9dca371"
+  ],
+  "related": [
+   "surf.cross-cutting-relationships"
+  ],
+  "misconceptions": [
+   "Confusing with cross-cutting (a rock that cuts through another)"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.relative-vs-absolute-dating",
+  "topic": "surface",
+  "title": "Relative dating gives order, not exact age",
+  "vi": "Định tuổi tương đối chỉ xác định thứ tự trước–sau của sự kiện, không cho tuổi chính xác (khác tuổi tuyệt đối).",
+  "rule": "Relative dating = sequence/order of events, NO exact age (absolute dating gives numeric age)",
+  "questionIds": [
+   "c3380017301c"
+  ],
+  "related": [
+   "surf.cross-cutting-relationships",
+   "surf.unconformity"
+  ],
+  "misconceptions": [
+   "Relative dating gives exact ages"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "surf.unconformity",
+  "topic": "surface",
+  "title": "Unconformity indicators",
+  "vi": "Dấu hiệu bất chỉnh hợp: lớp trầm tích nằm trên đá magma/biến chất, hoặc lớp nghiêng bị phủ bởi lớp khác (khoảng gián đoạn trầm tích).",
+  "rule": "Unconformity = gap in the record: sedimentary layers over igneous/metamorphic rock (nonconformity) or over tilted/eroded layers (angular unconformity)",
+  "questionIds": [
+   "8b7ba9c7d316"
+  ],
+  "related": [
+   "surf.relative-vs-absolute-dating"
+  ],
+  "misconceptions": [
+   "Fossils alone indicate an unconformity"
+  ],
+  "diagram": "relative-age",
+  "lmsConflicts": [],
+  "positional": [
+   "8b7ba9c7d316"
+  ]
+ },
+ {
+  "id": "geo.hotspot-mantle-plume",
+  "topic": "geophysics",
+  "title": "Hotspot = volcanism fed by unusually hot mantle plume",
+  "vi": "Hotspot là vùng núi lửa được cấp bởi nguồn manti (mantle plume) nóng bất thường so với manti xung quanh — không chỉ là \"vùng nhiều núi lửa\".",
+  "rule": "Hotspot = volcanic area fed by an underlying mantle source (plume) unusually HOT relative to surrounding mantle (e.g. Hawaii)",
+  "questionIds": [
+   "39af326e4056",
+   "4e816352887c",
+   "ba4d0cfa59a2"
+  ],
+  "related": [
+   "min.shield-volcano-basalt",
+   "geo.volcanic-island-arc"
+  ],
+  "misconceptions": [
+   "Any area with many volcanoes",
+   "Defined by mafic magma temperature"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.volcanic-island-arc",
+  "topic": "geophysics",
+  "title": "Volcanic island arc",
+  "vi": "Cung đảo núi lửa là chuỗi đảo hình thành do hoạt động núi lửa dọc rãnh đại dương (vùng hút chìm đại dương–đại dương).",
+  "rule": "Volcanic island arc = chain of volcanic islands along an oceanic TRENCH (ocean–ocean subduction)",
+  "questionIds": [
+   "f732adbb756f"
+  ],
+  "related": [
+   "geo.hotspot-mantle-plume",
+   "geo.plate-boundaries"
+  ],
+  "misconceptions": [
+   "Island arc = coral reef chain or sunken continent"
+  ],
+  "diagram": "plate-boundaries",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.mantle-classified-by-viscosity",
+  "topic": "geophysics",
+  "title": "Mantle layers classified by viscosity/flow behaviour",
+  "vi": "Trong ngữ cảnh này, manti được phân lớp (lithosphere, asthenosphere, mesosphere) theo độ nhớt và tính chảy (tính chất cơ học), không theo hoá học.",
+  "rule": "Mantle subdivision (lithosphere / asthenosphere / mesosphere) uses VISCOSITY & flow behaviour (mechanical properties), not chemistry",
+  "questionIds": [
+   "02e97966cd2b",
+   "8747ce63bdad",
+   "8ef781f10229",
+   "c11b98d5ee45"
+  ],
+  "related": [
+   "geo.earth-structure"
+  ],
+  "misconceptions": [
+   "Mantle is classified by chemical composition"
+  ],
+  "diagram": "earth-structure",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "geo.vietnam-faults-tectonic",
+  "topic": "geophysics",
+  "title": "Faults in Vietnam are tectonic, not volcanic",
+  "vi": "Đứt gãy ở Việt Nam chủ yếu liên quan đến hoạt động kiến tạo/tạo núi, không phải do núi lửa.",
+  "rule": "Faults in Vietnam are mainly related to TECTONIC (mountain-building) stress, not volcanic formation",
+  "questionIds": [
+   "8aacf5b20eb1"
+  ],
+  "related": [
+   "surf.cross-cutting-relationships"
+  ],
+  "misconceptions": [
+   "Faults mainly form from volcanoes"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "min.diamond-covalent-hardness",
+  "topic": "mineralogy",
+  "title": "Diamond C–C covalent bonds → extreme hardness",
+  "vi": "Liên kết cộng hoá trị bền giữa các nguyên tử carbon trong kim cương tạo độ cứng cực cao (Mohs 10).",
+  "rule": "Strong 3-D covalent C–C bonds in diamond → EXTREMELY HIGH hardness (Mohs 10); graphite (sheets) is slippery",
+  "questionIds": [
+   "a8a808b8f804"
+  ],
+  "related": [
+   "min.mohs-hardness"
+  ],
+  "misconceptions": [
+   "Diamond bonding gives electrical conductivity or slipperiness (that is graphite)"
+  ],
+  "diagram": "mohs",
+  "lmsConflicts": [],
+  "positional": []
+ },
+ {
+  "id": "atm.climate-change-sea-level-rise",
+  "topic": "atmosphere",
+  "title": "Climate change → polar ice melt → sea-level rise",
+  "vi": "Một hệ quả của biến đổi khí hậu là băng cực tan dẫn đến nước biển dâng.",
+  "rule": "Climate change (warming) → melting polar ice → SEA-LEVEL RISE (volcanoes/meteorites are not consequences)",
+  "questionIds": [
+   "218e3e3289c8"
+  ],
+  "related": [
+   "atm.greenhouse-effect"
+  ],
+  "misconceptions": [
+   "Volcanic eruptions are a consequence of climate change"
+  ],
+  "diagram": "none",
+  "lmsConflicts": [],
+  "positional": []
+ }
+]
